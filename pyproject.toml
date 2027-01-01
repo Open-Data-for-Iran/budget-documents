@@ -14,8 +14,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/OD4IR/budget-documents"
-Issues = "https://github.com/OD4IR/budget-documents/issues"
+Repository = "https://github.com/Open-Data-for-Iran/budget-documents"
+Issues = "https://github.com/Open-Data-for-Iran/budget-documents/issues"
 Dataset = "https://huggingface.co/datasets/OD4IR/budget-documents"
 
 [dependency-groups]

@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: OD4IR
 version: "0.1.0"
-repository-code: "https://github.com/OD4IR/budget-documents"
+repository-code: "https://github.com/Open-Data-for-Iran/budget-documents"
 repository: "https://huggingface.co/datasets/OD4IR/budget-documents"
 keywords:
   - Iran

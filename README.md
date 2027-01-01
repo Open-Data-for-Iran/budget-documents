@@ -59,7 +59,7 @@ Use `main_volume_candidates` to find possible budget books. Check `enacted_annex
 
 ## Work with the catalogue
 
-The Git repository contains the source manifests, indexes, reports, documentation and tools. The intended project locations are the [GitHub catalogue](https://github.com/OD4IR/budget-documents) and [Hugging Face dataset](https://huggingface.co/datasets/OD4IR/budget-documents). The Hub distribution includes only approved original files. The catalogue works offline.
+The Git repository contains the source manifests, indexes, reports, documentation and tools. The intended project locations are the [GitHub catalogue](https://github.com/Open-Data-for-Iran/budget-documents) and [Hugging Face dataset](https://huggingface.co/datasets/OD4IR/budget-documents). The Hub distribution includes only approved original files. The catalogue works offline.
 
 See the [CLI and Python API guide](docs/USAGE.md) for installation, filters and examples. To explore the local catalogue, run these commands from a checkout.
 
