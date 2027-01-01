@@ -1,0 +1,179 @@
+schema_version: 1
+fiscal_year: 1369
+kind: law
+source: qavanin
+files:
+- path: 10724126351498848725/gazette.pdf
+  document_id: ir-budget-1369-qavanin-10724126351498848725
+  source_id: '10724126351498848725'
+  title: قانون اصلاح قانون بودجه سال 1369 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/84646.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10724126351498848725
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 90468
+  sha256: a11ca8b013261d554de114ed5b24650889b11268172a78d1ee2713c4cbeedf22
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1369-04-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84646'
+  archive_path: qavanin/10724126351498848725/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10724126351498848725/original.html
+  document_id: ir-budget-1369-qavanin-10724126351498848725
+  source_id: '10724126351498848725'
+  title: قانون اصلاح قانون بودجه سال 1369 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10724126351498848725
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10724126351498848725
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 32781
+  sha256: cca87467aa3ad1c5631e870f455da9b63bd659f9306cbf2548db0b02bcf22354
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1369-04-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84646'
+  archive_path: qavanin/10724126351498848725/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 7506947584402980567/gazette-scans.zip
+  document_id: ir-budget-1369-law
+  source_id: '7506947584402980567'
+  title: قانون بودجه سال 1369 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7506947584402980567
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7506947584402980567
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 530323
+  sha256: 938bae810b9d4a70b612e544dfc32053aa1cf95abf414bd48cbd70abd0116178
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1368-12-28'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84519'
+  bundle_pages: 11
+  bundle_manifest: manifest.yaml
+- path: 7506947584402980567/gazette.pdf
+  document_id: ir-budget-1369-law
+  source_id: '7506947584402980567'
+  title: قانون بودجه سال 1369 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/84519.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7506947584402980567
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 559474
+  sha256: f95e9f5ecd616a5004b3afbcd6bcd18ffa93646d9af8af41ab34ad4a10d20982
+  pdf_pages: 11
+  scan_page: null
+  approved_on: '1368-12-28'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84519'
+  archive_path: qavanin/7506947584402980567/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 7506947584402980567/original.html
+  document_id: ir-budget-1369-law
+  source_id: '7506947584402980567'
+  title: قانون بودجه سال 1369 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7506947584402980567
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7506947584402980567
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 182281
+  sha256: 56d7e7d0827d5354baeb1a88f79b64be7fb2f90a99bb43305977d4fba8c3e8a6
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1368-12-28'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84519'
+  archive_path: qavanin/7506947584402980567/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 981995578100358611/gazette.pdf
+  document_id: ir-budget-1369-supplement
+  source_id: '981995578100358611'
+  title: قانون متمم قانون بودجه سال 1369 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/84632.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=981995578100358611
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 181408
+  sha256: 6525521908a4346f8087119d79a936c5b20040d6ee422791b38962e58c9cdac0
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1369-09-27'
+  authority: مجمع تشخيص مصلحت نظام
+  qavanin_document_id: '84632'
+  archive_path: qavanin/981995578100358611/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 981995578100358611/original.html
+  document_id: ir-budget-1369-supplement
+  source_id: '981995578100358611'
+  title: قانون متمم قانون بودجه سال 1369 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=981995578100358611
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=981995578100358611
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 71048
+  sha256: ac69ef7befd15057afa6a0c110cc99cb3522f9af456d8b7e5e1c4e61d69fb949
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1369-09-27'
+  authority: مجمع تشخيص مصلحت نظام
+  qavanin_document_id: '84632'
+  archive_path: qavanin/981995578100358611/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

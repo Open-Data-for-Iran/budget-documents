@@ -1,0 +1,85 @@
+schema_version: 1
+fiscal_year: 1373
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1373-law
+  source_id: '14294593124468678106'
+  title: قانون بودجه سال 1373 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14294593124468678106
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14294593124468678106
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 1105885
+  sha256: 0e2587f057bf68b283d5f6e242557ce223d6bff6b119a5db8753bb6fe4d9e25e
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1372-12-23'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83403'
+  path: 14294593124468678106/gazette-scans.zip
+  bundle_pages: 20
+  bundle_manifest: manifest.yaml
+- path: 14294593124468678106/letter-scans.zip
+  document_id: ir-budget-1373-law
+  source_id: '14294593124468678106'
+  title: قانون بودجه سال 1373 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14294593124468678106
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14294593124468678106
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 41664
+  sha256: 0cb2ebeac5b105abe0cbad0d826a9c49a66b6b4842839bbae3ff580b30611e73
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1372-12-23'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83403'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 14294593124468678106/original.html
+  document_id: ir-budget-1373-law
+  source_id: '14294593124468678106'
+  title: قانون بودجه سال 1373 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14294593124468678106
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14294593124468678106
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 400067
+  sha256: 575a0be8ae8a04014333f03698cbe7b4517fe3778cd8c01dcac81bdb898bfbd9
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1372-12-23'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83403'
+  archive_path: qavanin/14294593124468678106/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

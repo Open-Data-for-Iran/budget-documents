@@ -1,0 +1,237 @@
+schema_version: 1
+fiscal_year: 1332
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1331-1332-parliament
+  source_id: '15043857847884299386'
+  title: قانون بودجه سال هاي 1331 و 1332 مجلس شوراي ملي
+  document_type: parliament_budget
+  category: Parliament only
+  scope: Institution
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15043857847884299386
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15043857847884299386
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 123386
+  sha256: d187ee8aa562d13048e51b241da7ed45c6287f4e7f1df505a91cbeb7337f8400
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1331-12-17'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113249'
+  path: 15043857847884299386/gazette-scans.zip
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- path: 15043857847884299386/letter-scans.zip
+  document_id: ir-budget-1331-1332-parliament
+  source_id: '15043857847884299386'
+  title: قانون بودجه سال هاي 1331 و 1332 مجلس شوراي ملي
+  document_type: parliament_budget
+  category: Parliament only
+  scope: Institution
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15043857847884299386
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15043857847884299386
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 59891
+  sha256: 6da9967c8b57aa5e87b80a012395beda2058acb16f448a1d2b3eae1ab024da50
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1331-12-17'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113249'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 15043857847884299386/original.html
+  document_id: ir-budget-1331-1332-parliament
+  source_id: '15043857847884299386'
+  title: قانون بودجه سال هاي 1331 و 1332 مجلس شوراي ملي
+  document_type: parliament_budget
+  category: Parliament only
+  scope: Institution
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15043857847884299386
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15043857847884299386
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 116603
+  sha256: 576f75075961498ad971627b4318eec4632ff25519463ad4490abf94a343fad2
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1331-12-17'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113249'
+  archive_path: qavanin/15043857847884299386/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1332-qavanin-2777755607675649543
+  source_id: '2777755607675649543'
+  title: لايحه قانوني پرداخت حقوق و كمك و ساير مخارج كشور بابت فروردين ماه 1332
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1332-02-10'
+  authority: نخست وزير (مصدق)
+  qavanin_document_id: '175955'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2777755607675649543
+  path: 2777755607675649543/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=2777755607675649543
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 56871
+  sha256: 8f630c6c2d464f6f4cd2a37cfacc110940e55f4a14cc955a2450a9f28bb5bcfd
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1332-qavanin-2777755607675649543
+  source_id: '2777755607675649543'
+  title: لايحه قانوني پرداخت حقوق و كمك و ساير مخارج كشور بابت فروردين ماه 1332
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1332-02-10'
+  authority: نخست وزير (مصدق)
+  qavanin_document_id: '175955'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2777755607675649543
+  path: 2777755607675649543/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/175955.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 65841
+  sha256: 002dd724460185c9e363e83923d31e28f8ca9c1925d93c930a1cfdd9f4d4ffa0
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/2777755607675649543/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1332-qavanin-2777755607675649543
+  source_id: '2777755607675649543'
+  title: لايحه قانوني پرداخت حقوق و كمك و ساير مخارج كشور بابت فروردين ماه 1332
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1332-02-10'
+  authority: نخست وزير (مصدق)
+  qavanin_document_id: '175955'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2777755607675649543
+  path: 2777755607675649543/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=2777755607675649543
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24799
+  sha256: 6200eb57ce97c58bf503254d0bc49aca939530b0032ed5390f3b80695b33ce15
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/2777755607675649543/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1332-law
+  source_id: '8102406677374282184'
+  title: لايحه قانوني اجراي ماده واحده مصوب كميسيون بودجه مجلس شورايملي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1332-03-11'
+  authority: نخست وزير (مصدق)
+  qavanin_document_id: '176513'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8102406677374282184
+  path: 8102406677374282184/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8102406677374282184
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 642762
+  sha256: 4120564a15050bc917d71d4bedb0e565f40d387c777a1da43b6cb10b81937b4e
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 18
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1332-law
+  source_id: '8102406677374282184'
+  title: لايحه قانوني اجراي ماده واحده مصوب كميسيون بودجه مجلس شورايملي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1332-03-11'
+  authority: نخست وزير (مصدق)
+  qavanin_document_id: '176513'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8102406677374282184
+  path: 8102406677374282184/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/176513.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 668432
+  sha256: 37ecabc65ddd984b5ded471751a9d918b9763f0f676d692c68e9034ef9d0faa4
+  pdf_pages: 18
+  scan_page: null
+  archive_path: qavanin/8102406677374282184/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1332-law
+  source_id: '8102406677374282184'
+  title: لايحه قانوني اجراي ماده واحده مصوب كميسيون بودجه مجلس شورايملي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1332-03-11'
+  authority: نخست وزير (مصدق)
+  qavanin_document_id: '176513'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8102406677374282184
+  path: 8102406677374282184/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8102406677374282184
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 106393
+  sha256: eebc2f0cd1281859e0fcf8ea900ec6d39a0672c3f99109ac2acc1f202fa01ca5
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/8102406677374282184/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,97 @@
+schema_version: 1
+fiscal_year: 1392
+kind: circular
+source: mporg
+files:
+- source_id: 98f2551c-1c8f-4517-b548-b56af998da0f
+  document_id: ir-budget-1392-circular-annex-1
+  annex_number: 1
+  annex_number_source: publication_id
+  title: بخشنامه بودجه سال 1392 - ضوابط مالي ناظر بر تهيه و تنظيم بودجه
+  document_type: circular_annex
+  category: Circular annex 1
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=98f2551c-1c8f-4517-b548-b56af998da0f
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/675f7b6d-4931-4dfb-96f8-7d7314423c77/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 118014
+  sha256: 5f7b2e2358a6a557de5290f0cd413c01f8899ed2767ee665c5a07f6e8aef7065
+  pdf_pages: 7
+  archive_path: mporg/98f2551c-1c8f-4517-b548-b56af998da0f/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Original official circular archive; main circular
+    not linked.
+  path: 98f2551c-1c8f-4517-b548-b56af998da0f/original.pdf
+- source_id: 78c40742-e23e-47cb-b7f6-2fd736cd4493
+  document_id: ir-budget-1392-circular-annex-2
+  annex_number: 2
+  annex_number_source: publication_id
+  title: بخشنامه بودجه سال 1392 - دستورالعمل تهيه و تنظيم بودجه دستگاه‌هاي اجرايي ملي و استاني
+  document_type: circular_annex
+  category: Circular annex 2
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=78c40742-e23e-47cb-b7f6-2fd736cd4493
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/675f7b6d-4931-4dfb-96f8-7d7314423c77/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 217296
+  sha256: 2ae91c1d5d50d8dcd28658ff2ef242ce8107fd316eec87c10172639049a7ac35
+  pdf_pages: 15
+  archive_path: mporg/78c40742-e23e-47cb-b7f6-2fd736cd4493/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Original official circular archive; main circular
+    not linked.
+  path: 78c40742-e23e-47cb-b7f6-2fd736cd4493/original.pdf
+- source_id: 38607e55-57bc-4d84-ad0e-7779dc982f21
+  document_id: ir-budget-1392-circular-annex-3
+  annex_number: 3
+  annex_number_source: publication_id
+  title: بخشنامه بودجه سال 1392 - دستورالعمل تهيه و تنظيم بودجه شركت‌هاي دولتي
+  document_type: circular_annex
+  category: Circular annex 3
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=38607e55-57bc-4d84-ad0e-7779dc982f21
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/675f7b6d-4931-4dfb-96f8-7d7314423c77/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 621987
+  sha256: 3b197f45e8e12124015d5be1a9c2984af9af54c16050466a13a57db493aa2bd8
+  pdf_pages: 103
+  archive_path: mporg/38607e55-57bc-4d84-ad0e-7779dc982f21/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Original official circular archive; main circular
+    not linked.
+  path: 38607e55-57bc-4d84-ad0e-7779dc982f21/original.pdf
+- source_id: ff7f9899-7bf9-4034-8622-bae5aff3f9c9
+  document_id: ir-budget-1392-circular-annex-4
+  annex_number: 4
+  annex_number_source: publication_id
+  title: بخشنامه بودجه سال 1392 - دستورالعمل بودجه‌ريزي عملياتي- موضوع ماده 219 قانون برنامه پنجم توسعه
+  document_type: circular_annex
+  category: Circular annex 4
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=ff7f9899-7bf9-4034-8622-bae5aff3f9c9
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/675f7b6d-4931-4dfb-96f8-7d7314423c77/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 298890
+  sha256: 14129e22db9ba138ea56b49a3841999ed1405fe89d58da64b830bf5abb711486
+  pdf_pages: 23
+  archive_path: mporg/ff7f9899-7bf9-4034-8622-bae5aff3f9c9/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Original official circular archive; main circular
+    not linked.
+  path: ff7f9899-7bf9-4034-8622-bae5aff3f9c9/original.pdf

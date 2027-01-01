@@ -1,0 +1,134 @@
+schema_version: 1
+fiscal_year: 1379
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1379-law
+  source_id: '12871403094706207362'
+  title: قانون بودجه سال 1379 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12871403094706207362
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12871403094706207362
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 1058490
+  sha256: ddb941bcf92ceb1f51e6cedf33098adf34f4b2f251de50d10ff6bcf740e86d50
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1378-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85386'
+  path: 12871403094706207362/gazette-scans.zip
+  bundle_pages: 21
+  bundle_manifest: manifest.yaml
+- path: 12871403094706207362/letter-scans.zip
+  document_id: ir-budget-1379-law
+  source_id: '12871403094706207362'
+  title: قانون بودجه سال 1379 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12871403094706207362
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12871403094706207362
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 9989
+  sha256: 2867e530a6f09c1569612cc3cd8d9c65f8541e5791a634c3d89f4259d3e3c12f
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1378-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85386'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 12871403094706207362/original.html
+  document_id: ir-budget-1379-law
+  source_id: '12871403094706207362'
+  title: قانون بودجه سال 1379 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12871403094706207362
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12871403094706207362
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 411343
+  sha256: 7be0346b0d6e23a8b81c6946b11bfab9a8de3af2fd7ee6a4f6a762f926388d16
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1378-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85386'
+  archive_path: qavanin/12871403094706207362/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 3118403276842822409/letter.pdf
+  document_id: ir-budget-1379-qavanin-3118403276842822409
+  source_id: '3118403276842822409'
+  title: قانون اصلاح قانون بودجه سال 1379 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/85578.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3118403276842822409
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 65297
+  sha256: 8aee43f41b6c3bb53da1c415a6d4094e588069c3ba6bd3a70af3620b92b6a058
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1379-12-09'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85578'
+  archive_path: qavanin/3118403276842822409/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 3118403276842822409/original.html
+  document_id: ir-budget-1379-qavanin-3118403276842822409
+  source_id: '3118403276842822409'
+  title: قانون اصلاح قانون بودجه سال 1379 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3118403276842822409
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3118403276842822409
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 27324
+  sha256: 9851d3272cc629624aabc41d14b47765701c99673a77b4c738dbb931990f3832
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1379-12-09'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85578'
+  archive_path: qavanin/3118403276842822409/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

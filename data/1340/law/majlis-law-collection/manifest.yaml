@@ -1,0 +1,34 @@
+schema_version: 1
+fiscal_year: 1340
+kind: law
+source: majlis-law-collection
+files:
+- path: 1340-annual-law-scan-scan1340/document.pdf
+  document_id: ir-budget-1340-law
+  source_id: 1340-annual-law-scan-scan1340
+  title: Majlis_Melli_21_Vol_2.pdf, PDF pp. 139–181
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_21_Vol_2.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: law_book_excerpt
+  format: pdf
+  bytes: 3761773
+  sha256: 86a0fa6ab2d105d9e66848ed7789a8913f2942b2a9230260eb46bc1af22d58bf
+  pdf_pages: 43
+  archive_path: wikimedia/1340-annual-law-scan-scan1340/document.pdf
+  availability_evidence: Full parent PDF now archived in Khazen; excerpt-to-parent page correspondence verified.
+  scan_page: null
+  parent_pdf_filename: Majlis_Melli_21_Vol_2.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/0/08/Majlis_Melli_21_Vol_2.pdf
+  parent_pdf_sha256: 80d21f6a0d9577b3cccf3ff08d9ba53e715b3b91c77108630b5b0cce589ead95
+  parent_pdf_pages: 139-181
+  parent_page_verification: All specified physical PDF pages match the archived parent rendered at 36 dpi grayscale (same
+    dimensions and pixels); page ranges are 1-based inclusive.
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/0/08/Majlis_Melli_21_Vol_2.pdf

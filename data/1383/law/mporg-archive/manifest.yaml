@@ -1,0 +1,74 @@
+schema_version: 1
+fiscal_year: 1383
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1383-p1.pdf
+  document_id: ir-budget-1383-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1383-gbud1383-p1
+  title: قانون بودجه سال 1383 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 16489695
+  sha256: c94e3592af6dcff36cc08cd82b7ad6a7d180924cfe579beb490be777ea476b39
+  pdf_pages: 104
+  archive_path: mporg-library/1383-gbud1383-p1/GBUD1383-p1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1383-p2.pdf
+  document_id: ir-budget-1383-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1383-gbud1383-p2
+  title: قانون بودجه سال 1383 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 12784245
+  sha256: 11d076aaabff1897d9aaa4f49c61d841674c084540d99e538f3d0ee1fc3c0462
+  pdf_pages: 98
+  archive_path: mporg-library/1383-gbud1383-p2/GBUD1383-p2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1383-p3__R.pdf
+  document_id: ir-budget-1383-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1383-gbud1383-p3-r
+  title: قانون بودجه سال 1383 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 18981937
+  sha256: 3592a649261ce8b74632f430bd47f41e94dd78ff47a565fcbc067a4f3b455fc4
+  pdf_pages: 399
+  archive_path: mporg-library/1383-gbud1383-p3-r/GBUD1383-p3__R.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.

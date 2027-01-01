@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1303
+kind: law
+source: mashruteh
+files:
+- path: 1303-text/extracted.html
+  document_id: ir-budget-1303-law
+  source_id: 1303-text
+  title: قانون بودجه مملکتی سنه ۱۳۰۳ خورشیدی - مشروطه
+  document_type: budget_law
+  category: Law text
+  scope: National
+  edition: First
+  language: fa
+  source_url: https://mashruteh.info/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D9%88%D8%AF%D8%AC%D9%87_%D9%85%D9%85%D9%84%DA%A9%D8%AA%DB%8C_%D8%B3%D9%86%D9%87_%DB%B1%DB%B3%DB%B0%DB%B3_%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF%DB%8C
+  source_page: https://mashruteh.info/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D9%88%D8%AF%D8%AC%D9%87_%D9%85%D9%85%D9%84%DA%A9%D8%AA%DB%8C_%D8%B3%D9%86%D9%87_%DB%B1%DB%B3%DB%B0%DB%B3_%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF%DB%8C
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 9003
+  sha256: 3147e7137aea98e4335195bd3dd2745e79261cb8ce72212307e984c2ed020519
+  pdf_pages: null
+  archive_path: mashruteh/1303-text/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

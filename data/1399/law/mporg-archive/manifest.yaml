@@ -1,0 +1,147 @@
+schema_version: 1
+fiscal_year: 1399
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1399-P1.pdf
+  document_id: ir-budget-1399-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1399-gbud1399-p1
+  title: قانون بودجه سال 1399 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2339907
+  sha256: 2488204fee0e43b2beb7b56454532dcf4c680cb5ae5f72d67830cc69836b6d9d
+  pdf_pages: 256
+  archive_path: mporg-library/1399-gbud1399-p1/GBUD1399-P1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1399-P2.pdf
+  document_id: ir-budget-1399-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1399-gbud1399-p2
+  title: قانون بودجه سال 1399 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2346839
+  sha256: 2c58a2888e7dfe8743f19d4f4a3a19ee86878eaae317c57a64b2b6456a873b25
+  pdf_pages: 282
+  archive_path: mporg-library/1399-gbud1399-p2/GBUD1399-P2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1399-P3.pdf
+  document_id: ir-budget-1399-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1399-gbud1399-p3
+  title: قانون بودجه سال 1399 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2255826
+  sha256: 34f76ba96f87419a24e3b989592b7fc8b1b0ec1fa52288cfb2aa99c8c7a79c35
+  pdf_pages: 234
+  archive_path: mporg-library/1399-gbud1399-p3/GBUD1399-P3.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-04-part-01/GBUD1399-P4-1.pdf
+  document_id: ir-budget-1399-law-annex-4
+  annex_number: 4
+  part_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1399-gbud1399-p4-1
+  title: قانون بودجه سال 1399 کل کشور - پیوست 4 - بخش 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 3089831
+  sha256: df6e72d197a3a2fc48610f043d15b5e327b1f16993d7b47afd4712d7f59f9ba4
+  pdf_pages: 346
+  archive_path: mporg-library/1399-gbud1399-p4-1/GBUD1399-P4-1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-04-part-02/GBUD1399-P4-2.pdf
+  document_id: ir-budget-1399-law-annex-4
+  annex_number: 4
+  part_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1399-gbud1399-p4-2
+  title: قانون بودجه سال 1399 کل کشور - پیوست 4 - بخش 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 3739805
+  sha256: 7423aa9b9a5133d739fe18d6978b389144d22c50af29714e1d0997bb798adea6
+  pdf_pages: 410
+  archive_path: mporg-library/1399-gbud1399-p4-2/GBUD1399-P4-2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main/document.pdf
+  document_id: ir-budget-1399-law
+  source_id: 1399-law-datahub
+  title: قانون بودجه سال 1399 کل کشور - ماده واحده
+  document_type: budget_law
+  category: Law and main budget tables
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 2441732
+  sha256: 7056d145218eed3d5f3785cbceca05ce43c7a0e9f11b5e3b5a8646f195f9be8d
+  pdf_pages: 274
+  archive_path: irdatahub/1399-law-datahub/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1399-gbud1399-madevahede, SHA-256 4a2c998d8d12b1f6e59b1e1562f5a6029fbd8f5c4ee0c69b350033efa531ed20.
+    All 274 aligned pages match at low-resolution grid mean absolute pixel difference <=1; public source preserves the full
+    PBO volume. Grouped under mporg-archive as a PBO-origin publication; the acquisition mirror is recorded separately, and
+    the original MPORG URL/history is not verified.
+  retrieval_source: irdatahub
+  retrieval_url: https://files.irdatahub.com/BUDGET/1399/BUDGET-1399.pdf

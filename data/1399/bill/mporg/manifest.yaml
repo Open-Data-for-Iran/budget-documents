@@ -1,0 +1,135 @@
+schema_version: 1
+fiscal_year: 1399
+kind: bill
+source: mporg
+files:
+- path: 0221cc15-82ad-41f2-a805-efc17357a4a9/original.pdf
+  document_id: ir-budget-1399-bill
+  source_id: 0221cc15-82ad-41f2-a805-efc17357a4a9
+  title: لایحه بودجه سال 1399 کل کشور — ماده واحده و جداول کلان منابع و مصارف بودجه
+  document_type: budget_bill
+  category: Bill
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=0221cc15-82ad-41f2-a805-efc17357a4a9
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 2247180
+  sha256: be562ce50edcecd6976fd220384e48c995a8070e744ab81c3604173bf454560d
+  pdf_pages: 279
+  archive_path: mporg/0221cc15-82ad-41f2-a805-efc17357a4a9/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20200805021711id_/https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+- path: 4ff6951f-291a-478c-9f9f-b1eb482c509b/original.pdf
+  document_id: ir-budget-1399-bill-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 4ff6951f-291a-478c-9f9f-b1eb482c509b
+  title: 'لایحه بودجه سال 1399 کل کشور — پیوست شماره دو: درآمدها و واگذاری دارایی‌های سرمایه‌ای و مالی'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=4ff6951f-291a-478c-9f9f-b1eb482c509b
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 1935990
+  sha256: 8c19a2c460862530e55773cc23379d028d3904ae8fdaf461b41bf21f1a74753a
+  pdf_pages: 277
+  archive_path: mporg/4ff6951f-291a-478c-9f9f-b1eb482c509b/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20200805021711id_/https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+- path: 739d0d14-cfc2-4448-9d43-797a39c980ed/original.pdf
+  document_id: ir-budget-1399-bill-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 739d0d14-cfc2-4448-9d43-797a39c980ed
+  title: 'لایحه بودجه سال 1399 کل کشور — پیوست شماره سه: بودجه شرکت‌های دولتی، بانک‌ها و مؤسسات انتفاعی وابسته به دولت'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=739d0d14-cfc2-4448-9d43-797a39c980ed
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 12065268
+  sha256: 7f51b2c7021526095e934bf2b74a75e50e05a3ad3805367fc753c6dfc9159f5e
+  pdf_pages: 232
+  archive_path: mporg/739d0d14-cfc2-4448-9d43-797a39c980ed/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20200805021711id_/https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+- path: 78f69e85-7de5-4284-b9ed-ad753638c062/original.pdf
+  document_id: ir-budget-1399-bill-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 78f69e85-7de5-4284-b9ed-ad753638c062
+  title: 'لایحه بودجه سال 1399 کل کشور — پیوست شماره یک: اعتبار طرح‌های تملک دارایی‌های سرمایه‌ای'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=78f69e85-7de5-4284-b9ed-ad753638c062
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 2284244
+  sha256: f4d3642abd634a58112fc58c50b2b22fdaf39d0a14bfa8f0c754b79040333b01
+  pdf_pages: 250
+  archive_path: mporg/78f69e85-7de5-4284-b9ed-ad753638c062/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20200805021711id_/https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+- path: 96cb7b57-b3c0-4cc8-b414-862342cfea9b/original.pdf
+  document_id: ir-budget-1399-bill-annex-4-part-1
+  annex_number: 4
+  parent_document_id: ir-budget-1399-bill-annex-4
+  part_number: 1
+  annex_number_source: raw_metadata
+  source_id: 96cb7b57-b3c0-4cc8-b414-862342cfea9b
+  title: 'لایحه بودجه سال 1399 کل کشور — پیوست شماره چهار (قسمت اول): اعتبارات هزینه‌ای دستگاه‌های اجرایی بر حسب برنامه، فعالیت
+    و بهای تمام شده'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=96cb7b57-b3c0-4cc8-b414-862342cfea9b
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 2363986
+  sha256: e4e7d70370e7961b78d1dca37754069580fcbc73f67f7c2e2bbeaf1c99a05bf4
+  pdf_pages: 332
+  archive_path: mporg/96cb7b57-b3c0-4cc8-b414-862342cfea9b/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20200805021711id_/https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+- path: aa206753-26b6-4356-9369-f098513e4ed3/original.pdf
+  document_id: ir-budget-1399-bill-annex-4-part-2
+  annex_number: 4
+  parent_document_id: ir-budget-1399-bill-annex-4
+  part_number: 2
+  annex_number_source: raw_metadata
+  source_id: aa206753-26b6-4356-9369-f098513e4ed3
+  title: 'لایحه بودجه سال 1399 کل کشور — پیوست شماره چهار (قسمت دوم): اعتبارات هزینه‌ای دستگاه‌های اجرایی بر حسب برنامه، فعالیت
+    و بهای تمام شده'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=aa206753-26b6-4356-9369-f098513e4ed3
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 3010384
+  sha256: 2751612d7abb507aaa74b580da01ec83aedb675275dddeee157026723b98a0b5
+  pdf_pages: 400
+  archive_path: mporg/aa206753-26b6-4356-9369-f098513e4ed3/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20200805021711id_/https://mporg.ir/Portal/View/Page.aspx?PageId=37cd6f7f-f233-4584-9c0c-fbd09ccfb3ba&t=51

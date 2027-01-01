@@ -1,0 +1,278 @@
+schema_version: 1
+fiscal_year: 1354
+kind: law
+source: majlis-law-collection
+files:
+- path: 1354-law-section-01-majlis-melli-23-14-1/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-01-majlis-melli-23-14-1
+  source_id: 1354-law-section-01-majlis-melli-23-14-1
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت اول ماده واحده و تبصره‌ها
+  document_type: law_section
+  category: Law section 01
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_1.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 9588146
+  sha256: 7eee6ab492d6b7e989b34e54e171d7bb38b46f28c8815ef9c7055395cd7ceb51
+  pdf_pages: 16
+  archive_path: wikimedia/1354-law-section-01-majlis-melli-23-14-1/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 1
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Majlis_Melli_23_14_1.pdf
+- path: 1354-law-section-02-majlis-melli-23-14-2/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-02-majlis-melli-23-14-2
+  source_id: 1354-law-section-02-majlis-melli-23-14-2
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت دوم جداول خلاصه
+  document_type: law_section
+  category: Law section 02
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_2.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 2223399
+  sha256: 66986d02ba658961fcf6efeac6b02b9a68540f7f183ad077d641ff028d479a81
+  pdf_pages: 8
+  archive_path: wikimedia/1354-law-section-02-majlis-melli-23-14-2/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 2
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/e/e9/Majlis_Melli_23_14_2.pdf
+- path: 1354-law-section-03-majlis-melli-23-14-3/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-03-majlis-melli-23-14-3
+  source_id: 1354-law-section-03-majlis-melli-23-14-3
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت سوم درآمدها و سایر منابع نامین اعتبار
+  document_type: law_section
+  category: Law section 03
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_3.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 7004424
+  sha256: 0408b7b9db98990dd8c2923252d3d3963ee9e5c729db317395f8967616f43f27
+  pdf_pages: 18
+  archive_path: wikimedia/1354-law-section-03-majlis-melli-23-14-3/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 3
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/0/07/Majlis_Melli_23_14_3.pdf
+- path: 1354-law-section-04-majlis-melli-23-14-4/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-04-majlis-melli-23-14-4
+  source_id: 1354-law-section-04-majlis-melli-23-14-4
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت چهارم اعتبارات بر حسب دستگاه‌ها و ردیف‌ها
+  document_type: law_section
+  category: Law section 04
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_4.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 12540088
+  sha256: dee27ddc5a295af7313af49d049c4764a5f35f24b4a6d52c7aab4546bf5bdcb9
+  pdf_pages: 30
+  archive_path: wikimedia/1354-law-section-04-majlis-melli-23-14-4/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 4
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/4/4a/Majlis_Melli_23_14_4.pdf
+- path: 1354-law-section-05-majlis-melli-23-14-5/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-05-majlis-melli-23-14-5
+  source_id: 1354-law-section-05-majlis-melli-23-14-5
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت پنجم اعتبارات دستگاه‌ها و ردیف‌ها بر حسب برنامه و مواد
+    هزینه
+  document_type: law_section
+  category: Law section 05
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_5.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 81027932
+  sha256: c002c596a05136763d36e6eb0e21fb728362c966b75796c94a29ec1640ce3141
+  pdf_pages: 136
+  archive_path: wikimedia/1354-law-section-05-majlis-melli-23-14-5/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 5
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Majlis_Melli_23_14_5.pdf
+- path: 1354-law-section-06-majlis-melli-23-14-6/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-06-majlis-melli-23-14-6
+  source_id: 1354-law-section-06-majlis-melli-23-14-6
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت ششم اعتبارات بر حسب امور، فصل و برنامه
+  document_type: law_section
+  category: Law section 06
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_6.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 33229137
+  sha256: b3d9e96d39f669d1dfe1c12482e7a5f1920d9f1aec40a786e78dc885d3d41856
+  pdf_pages: 58
+  archive_path: wikimedia/1354-law-section-06-majlis-melli-23-14-6/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 6
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/3/33/Majlis_Melli_23_14_6.pdf
+- path: 1354-law-section-07-majlis-melli-23-14-7/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-07-majlis-melli-23-14-7
+  source_id: 1354-law-section-07-majlis-melli-23-14-7
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت هفتم توزیع اعتبارات جاری وزارت آموزش و پرورش در مناطق
+  document_type: law_section
+  category: Law section 07
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_7.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 33673371
+  sha256: b0f403efe9719ddd3cdbc334b707e4fab4cf13a74d5b83da466a13a28046a4be
+  pdf_pages: 72
+  archive_path: wikimedia/1354-law-section-07-majlis-melli-23-14-7/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 7
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Majlis_Melli_23_14_7.pdf
+- path: 1354-law-section-08-majlis-melli-23-14-8/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-08-majlis-melli-23-14-8
+  source_id: 1354-law-section-08-majlis-melli-23-14-8
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت هشتم اعتبارات طرح‌های خاص ناحیه‌ای استان‌ها و فرمانداری‌های
+    کل
+  document_type: law_section
+  category: Law section 08
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_8.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 5417827
+  sha256: ac5e19db0b2ac0252ba472f27a12845143462ee5c7c9d79c1f13046e9643bd13
+  pdf_pages: 9
+  archive_path: wikimedia/1354-law-section-08-majlis-melli-23-14-8/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 8
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/f/f1/Majlis_Melli_23_14_8.pdf
+- path: 1354-law-section-09-majlis-melli-23-14-9/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-09-majlis-melli-23-14-9
+  source_id: 1354-law-section-09-majlis-melli-23-14-9
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت نهم عملکرد بودجه شرکت‌های دولتی و موسسات انتفاعی وابسته
+    به دولت
+  document_type: law_section
+  category: Law section 09
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_9.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 27878141
+  sha256: ed568e31ce64347fcfe48e3d099ed31e9e89fac5e26b7e45b269b966035890d0
+  pdf_pages: 31
+  archive_path: wikimedia/1354-law-section-09-majlis-melli-23-14-9/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 9
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/0/09/Majlis_Melli_23_14_9.pdf
+- path: 1354-law-section-10-majlis-melli-23-14-10/document.pdf
+  document_id: ir-budget-1354-wikimedia-1354-law-section-10-majlis-melli-23-14-10
+  source_id: 1354-law-section-10-majlis-melli-23-14-10
+  title: قانون بودجه اصلاحی سال ۱۳۵۳ و بودجه سال ۱۳۵۴ کل کشور - قسمت دهم بودجه سایر موسسات
+  document_type: law_section
+  category: Law section 10
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_23_14_10.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 16560321
+  sha256: 0dd0b43ed97eeac6a8c2f382a5f27e6c03c0bd351956214bcbf8e9ebfc8bdedf
+  pdf_pages: 29
+  archive_path: wikimedia/1354-law-section-10-majlis-melli-23-14-10/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL. Volumes 13 and 15 printed index entry 541 assigns the entire volume 14 to this combined 1354 and revised 1353 budget.
+  scan_page: null
+  parent_document_id: ir-budget-1354-law
+  part_number: 10
+  approved_on: '1353-11-15'
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/4/43/Majlis_Melli_23_14_10.pdf

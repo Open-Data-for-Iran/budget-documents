@@ -1,0 +1,81 @@
+schema_version: 1
+fiscal_year: 1352
+kind: law
+source: qavanin
+files:
+- path: 10756657757736159574/gazette-scans.zip
+  document_id: ir-budget-1352-law
+  source_id: '10756657757736159574'
+  title: بودجه سال 1352 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10756657757736159574
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10756657757736159574
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 400913
+  sha256: d40cb0d6f06545837133cbc7e9328961ae09560781f981e32b39646fb021d422
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1351-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84866'
+  bundle_pages: 7
+  bundle_manifest: manifest.yaml
+- path: 10756657757736159574/gazette.pdf
+  document_id: ir-budget-1352-law
+  source_id: '10756657757736159574'
+  title: بودجه سال 1352 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/84866.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10756657757736159574
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 465509
+  sha256: e90912272830bcd9f4ea4faa0a0336df16833cb11e4767493a8e10d725a1ee40
+  pdf_pages: 7
+  scan_page: null
+  approved_on: '1351-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84866'
+  archive_path: qavanin/10756657757736159574/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10756657757736159574/original.html
+  document_id: ir-budget-1352-law
+  source_id: '10756657757736159574'
+  title: بودجه سال 1352 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10756657757736159574
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10756657757736159574
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 116757
+  sha256: 653391607f47873ad4151b665990034b70361b70b15f1136f1c82026d0631cb8
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1351-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84866'
+  archive_path: qavanin/10756657757736159574/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

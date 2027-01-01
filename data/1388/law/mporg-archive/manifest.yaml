@@ -1,0 +1,97 @@
+schema_version: 1
+fiscal_year: 1388
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1388-P1.pdf
+  document_id: ir-budget-1388-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1388-gbud1388-p1
+  title: قانون بودجه سال 1388 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2020881
+  sha256: e855e273c2c00d3041c3f3b06f057027a72215e06505be1e930052476e1fadc4
+  pdf_pages: 369
+  archive_path: mporg-library/1388-gbud1388-p1/GBUD1388-P1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1388-P2.pdf
+  document_id: ir-budget-1388-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1388-gbud1388-p2
+  title: قانون بودجه سال 1388 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1424008
+  sha256: e50c6dae166a9e9af3ec916343daa0a825f19057f4a931795e051aecbeaeb55e
+  pdf_pages: 293
+  archive_path: mporg-library/1388-gbud1388-p2/GBUD1388-P2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1388-P3.pdf
+  document_id: ir-budget-1388-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1388-gbud1388-p3
+  title: قانون بودجه سال 1388 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 955984
+  sha256: 0a1c7e3cc1b3982da1a9c7668a5c2b527dd166d06f0903c844006b995b035a90
+  pdf_pages: 109
+  archive_path: mporg-library/1388-gbud1388-p3/GBUD1388-P3.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main/GBUD1388.pdf
+  document_id: ir-budget-1388-law
+  source_id: 1388-gbud1388
+  title: قانون بودجه سال 1388 کل کشور
+  document_type: budget_law
+  category: Law and main budget tables
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown. Copied byte-for-byte from BudgetIR raw archive.
+  role: publication
+  format: pdf
+  bytes: 1172434
+  sha256: d9e48a7ccd48926519c2e581a0efdc847551e5980a5ff44d5fd5f0f0d06b2e2f
+  pdf_pages: 215
+  archive_path: mporg-library/1388-gbud1388/GBUD1388.pdf
+  availability_evidence: Contributor reports the original historical files are now out of reach; library portal URL is known,
+    individual download URL unverified. The 215-page public Iran Data Portal copy aligns page-for-page visually but is raster-only;
+    this original has non-trivial embedded text on 208 pages, making it a materially useful native-text representation. Retain
+    the native original.

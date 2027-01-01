@@ -1,0 +1,29 @@
+schema_version: 1
+fiscal_year: 1350
+kind: law
+source: majlis-law-collection
+files:
+- path: 1350-annual-law-scan-majlis-melli-22-vol-11/document.pdf
+  document_id: ir-budget-1350-law
+  source_id: 1350-annual-law-scan-majlis-melli-22-vol-11
+  title: قانون بودجه سال ۱۳۵۰ کل کشور
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_22_Vol_11.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 162676859
+  sha256: 947551a3545f81473ff4fe744d9c90b866bc8f074df4cb57bae78f9ae7526059
+  pdf_pages: 268
+  archive_path: mashruteh/1350-annual-law-scan-majlis-melli-22-vol-11/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/8/80/Majlis_Melli_22_Vol_11.pdf

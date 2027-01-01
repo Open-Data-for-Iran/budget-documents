@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1365
+kind: law
+source: mporg-archive
+files:
+- path: main/GBod1365.pdf
+  document_id: ir-budget-1365-law
+  source_id: 1365-gbod1365
+  title: قانون بودجه سال 1365 کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 17073551
+  sha256: bf59fcdf3d834589c15816f5581ab8b06d948a40eb67ebef2ea9da97a6dfc6c1
+  pdf_pages: 421
+  archive_path: mporg-library/1365-gbod1365/GBod1365.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.

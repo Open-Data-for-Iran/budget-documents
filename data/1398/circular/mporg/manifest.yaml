@@ -1,0 +1,175 @@
+schema_version: 1
+fiscal_year: 1398
+kind: circular
+source: mporg
+files:
+- source_id: 2c6bb74e-6444-40f2-b019-46e431a4ab0d
+  document_id: ir-budget-1398-circular-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1398 - ضوابط مالي ناظر بر تنظيم بودجه سال 1398 كل كشور
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=2c6bb74e-6444-40f2-b019-46e431a4ab0d
+  source_page: https://www.mporg.ir/home/wid/news/id/94848/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 2c6bb74e-6444-40f2-b019-46e431a4ab0d/original.pdf
+  format: pdf
+  role: publication
+  sha256: 8a246792dfd6acd514dbcc9c40f2dbeacf5b7e3fdae70c6f6b84de4e41fea6f5
+  bytes: 242007
+  pdf_pages: 8
+  archive_path: mporg/2c6bb74e-6444-40f2-b019-46e431a4ab0d/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- path: 2f651a62-7636-4c7b-8306-2d9574b40e3a/original.pdf
+  document_id: ir-budget-1398-circular
+  source_id: 2f651a62-7636-4c7b-8306-2d9574b40e3a
+  title: بخشنامه بودجه سال 1398 كل كشور (به انضمام پیوست‌ها)
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=2f651a62-7636-4c7b-8306-2d9574b40e3a
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=a36d67e8-ae33-4ced-89a3-90f07098892c
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 6120758
+  sha256: 6bd8f49833e4edcbb0bb2d294bf3dd64431a6fcc51d7de32a7096a062f7dcc1e
+  pdf_pages: 328
+  archive_path: mporg/2f651a62-7636-4c7b-8306-2d9574b40e3a/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20190302214426id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=a36d67e8-ae33-4ced-89a3-90f07098892c
+- source_id: 54608629-1347-4c74-aac6-cc1d87671998
+  document_id: ir-budget-1398-circular-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1398 - برنامه زمان بندي تهيه و تنظيم لايحه بودجه سال 1398 كل كشور
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=54608629-1347-4c74-aac6-cc1d87671998
+  source_page: https://www.mporg.ir/home/wid/news/id/94848/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 54608629-1347-4c74-aac6-cc1d87671998/original.pdf
+  format: pdf
+  role: publication
+  sha256: 4861c3d7c86953137e9b56291d56a90e69281b05586de81af302788c5aacc2b7
+  bytes: 253286
+  pdf_pages: 1
+  archive_path: mporg/54608629-1347-4c74-aac6-cc1d87671998/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- source_id: 5795a93a-5835-43dc-8fef-2faaaad315b9
+  document_id: ir-budget-1398-circular-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1398 - دستورالعمل تهيه و تنظيم بودجه دستگاه هاي اجرايي ملي و استاني
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=5795a93a-5835-43dc-8fef-2faaaad315b9
+  source_page: https://www.mporg.ir/home/wid/news/id/94848/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 5795a93a-5835-43dc-8fef-2faaaad315b9/original.pdf
+  format: pdf
+  role: publication
+  sha256: 7c4a611e5d1300fafbb39cadce21766efd3539f0d1e17487043fbf2ff0eddf0a
+  bytes: 752819
+  pdf_pages: 17
+  archive_path: mporg/5795a93a-5835-43dc-8fef-2faaaad315b9/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- source_id: 5bbe0132-392a-491d-9488-848925c5f95a
+  document_id: ir-budget-1398-circular-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1398 - دستورالعمل جامع بودجه ريزي مبتني بر عملكرد در چارچوب ميانمدت مخارج دولتي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=5bbe0132-392a-491d-9488-848925c5f95a
+  source_page: https://www.mporg.ir/home/wid/news/id/94848/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 5bbe0132-392a-491d-9488-848925c5f95a/original.pdf
+  format: pdf
+  role: publication
+  sha256: bce4781332ab4c425ea8446bb0b69b1d0c906893ea61698b779f34bf419211b4
+  bytes: 1704707
+  pdf_pages: 88
+  archive_path: mporg/5bbe0132-392a-491d-9488-848925c5f95a/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- source_id: 87773547-7038-4b0c-838d-5f644203fc2d
+  document_id: ir-budget-1398-circular-annex-ceilings
+  title: بخشنامه بودجه سال 1398 - سقف اعتبارات هزينه اي و تملك دارايي هاي سرمايه اي بر حسب امور و فصول
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=87773547-7038-4b0c-838d-5f644203fc2d
+  source_page: https://www.mporg.ir/home/wid/news/id/94848/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 87773547-7038-4b0c-838d-5f644203fc2d/original.pdf
+  format: pdf
+  role: publication
+  sha256: 5b28d0308bf1ae67eb4e7a731e556d5cb888b3a2ae09197e80cb8d10cf68c7e4
+  bytes: 55874
+  pdf_pages: 2
+  archive_path: mporg/87773547-7038-4b0c-838d-5f644203fc2d/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established. Separate
+    ceilings table linked from annual circular; no unique ordinal asserted.
+- source_id: e4df271f-ebdc-4ef5-abe3-7ade5fdd37ca
+  document_id: ir-budget-1398-circular-annex-5
+  annex_number: 5
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1398 - دستورالعمل تهيه و تنظيم بودجه شركت هاي دولتي، بانك ها و موسسات انتفاعي وابسته به دولت
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=e4df271f-ebdc-4ef5-abe3-7ade5fdd37ca
+  source_page: https://www.mporg.ir/home/wid/news/id/94848/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: e4df271f-ebdc-4ef5-abe3-7ade5fdd37ca/original.pdf
+  format: pdf
+  role: publication
+  sha256: 4f1f58b0236068398fc5bbc197478dac16ffea0f209d35f0784f431752612f6b
+  bytes: 3057227
+  pdf_pages: 154
+  archive_path: mporg/e4df271f-ebdc-4ef5-abe3-7ade5fdd37ca/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- source_id: fc1f26cb-119f-465b-9cfb-207c4a368ae0
+  document_id: ir-budget-1398-circular
+  title: بخشنامه بودجه سال 1398 کل کشور
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=fc1f26cb-119f-465b-9cfb-207c4a368ae0
+  source_page: https://www.mporg.ir/home/wid/news/id/94848/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: fc1f26cb-119f-465b-9cfb-207c4a368ae0/original.pdf
+  format: pdf
+  role: publication
+  sha256: 2495e4c02704318f6b9872aa1f2c4291b1d55e1d443e6a512af95002a28cd997
+  bytes: 6947333
+  pdf_pages: 9
+  archive_path: mporg/fc1f26cb-119f-465b-9cfb-207c4a368ae0/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.

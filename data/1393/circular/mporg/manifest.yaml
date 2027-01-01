@@ -1,0 +1,108 @@
+schema_version: 1
+fiscal_year: 1393
+kind: circular
+source: mporg
+files:
+- source_id: 1c960a73-c246-43b0-990b-89bf4d0dc731
+  document_id: ir-budget-1393-circular-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1393 - 3.دستورالعمل تهيه و تنظيم بودجه شركتهاي دولتي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=1c960a73-c246-43b0-990b-89bf4d0dc731
+  source_page: https://www.mporg.ir/home/wid/news/id/83ce81d7-9df6-4925-8c80-5770bcf9dedc/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 1c960a73-c246-43b0-990b-89bf4d0dc731/original.pdf
+  format: pdf
+  role: publication
+  sha256: 35b972ebd40118de4fe1d512525a2d7eb5ee45a76c994c078a73415484be7f1f
+  bytes: 354944
+  pdf_pages: 46
+  archive_path: mporg/1c960a73-c246-43b0-990b-89bf4d0dc731/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 1d3c9bfe-eb09-4d39-b95c-0ce781724cc2
+  document_id: ir-budget-1393-circular-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1393 - 2.دستورالعمل ناظر بر تهيه و تنظيم بودجه دستگاه هاي اجرايي ملي و استاني
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=1d3c9bfe-eb09-4d39-b95c-0ce781724cc2
+  source_page: https://www.mporg.ir/home/wid/news/id/83ce81d7-9df6-4925-8c80-5770bcf9dedc/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 1d3c9bfe-eb09-4d39-b95c-0ce781724cc2/original.pdf
+  format: pdf
+  role: publication
+  sha256: 9c7206703c70b47143a1fabd1f18be4e5f07f0bf00c37fc631d64071749e2065
+  bytes: 350450
+  pdf_pages: 23
+  archive_path: mporg/1d3c9bfe-eb09-4d39-b95c-0ce781724cc2/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 60b9f218-efae-402b-84d8-dfa9665f6280
+  document_id: ir-budget-1393-circular-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1393 - 4.دستورالعمل بودجه ريزي مبتني بر عملكرد موضوع ماده(219) قانون برنامه پنجم توسعه
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=60b9f218-efae-402b-84d8-dfa9665f6280
+  source_page: https://www.mporg.ir/home/wid/news/id/83ce81d7-9df6-4925-8c80-5770bcf9dedc/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 60b9f218-efae-402b-84d8-dfa9665f6280/original.pdf
+  format: pdf
+  role: publication
+  sha256: 71b99e3e3095edf7e723af82d84aba442f64056a9e54e9e20d31249a69864b32
+  bytes: 1210496
+  pdf_pages: 29
+  archive_path: mporg/60b9f218-efae-402b-84d8-dfa9665f6280/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 6b6e8e9d-6528-4500-a3a1-5d8cfee6d367
+  document_id: ir-budget-1393-circular-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1393 - 1.ضوابط مالي ناظر بر تهيه بودجه
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=6b6e8e9d-6528-4500-a3a1-5d8cfee6d367
+  source_page: https://www.mporg.ir/home/wid/news/id/83ce81d7-9df6-4925-8c80-5770bcf9dedc/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 6b6e8e9d-6528-4500-a3a1-5d8cfee6d367/original.pdf
+  format: pdf
+  role: publication
+  sha256: 14d8efe11c9750a091f910024941b560439e5c7bba70f57447162b391f2122de
+  bytes: 152999
+  pdf_pages: 9
+  archive_path: mporg/6b6e8e9d-6528-4500-a3a1-5d8cfee6d367/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 8041feb3-527f-45b8-b156-b57fef00b458
+  document_id: ir-budget-1393-circular
+  title: بخشنامه بودجه سال 1393 کل کشور
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=8041feb3-527f-45b8-b156-b57fef00b458
+  source_page: https://www.mporg.ir/home/wid/news/id/0815a1f4-2b91-4dce-b5c4-1bfc840f1b12/اطلاعات-جديد
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 8041feb3-527f-45b8-b156-b57fef00b458/original.pdf
+  format: pdf
+  role: publication
+  sha256: 3722d9e6aa4cf22178a9c62a37f93aa9511d261b6bb1cecb3322119f08c78ebe
+  bytes: 412857
+  pdf_pages: 15
+  archive_path: mporg/8041feb3-527f-45b8-b156-b57fef00b458/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.

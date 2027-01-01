@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1392
+kind: law
+source: qavanin
+files:
+- path: 17319510078215672561/gazette-scans.zip
+  document_id: ir-budget-1392-law
+  source_id: '17319510078215672561'
+  title: قانون بودجه سال 1392 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17319510078215672561
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17319510078215672561
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 1010507
+  sha256: 8303ebc823f073cd1a375885e312db6f698158cec0ff345d73ec569c49f1c29b
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1392-03-19'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '185062'
+  bundle_pages: 16
+  bundle_manifest: manifest.yaml
+- path: 17319510078215672561/gazette.pdf
+  document_id: ir-budget-1392-law
+  source_id: '17319510078215672561'
+  title: قانون بودجه سال 1392 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/185062.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17319510078215672561
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 1176911
+  sha256: 51abf5c87d61ee2a0b30e8a7ac86adf213fea44bef2452fe3ca5e8d1e34328bc
+  pdf_pages: 16
+  scan_page: null
+  approved_on: '1392-03-19'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '185062'
+  archive_path: qavanin/17319510078215672561/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 17319510078215672561/original.html
+  document_id: ir-budget-1392-law
+  source_id: '17319510078215672561'
+  title: قانون بودجه سال 1392 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17319510078215672561
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17319510078215672561
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 302886
+  sha256: 4ba3d2913743cfa3a7a4070aed29a9f9c9561fadcc44fdb0da0de5342a1557fc
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1392-03-19'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '185062'
+  archive_path: qavanin/17319510078215672561/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 3569321609822522443/gazette.pdf
+  document_id: ir-budget-1392-qavanin-3569321609822522443
+  source_id: '3569321609822522443'
+  title: قانون اصلاح قانون بودجه سال 1392 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/215899.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3569321609822522443
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 602926
+  sha256: 2e83be1cad48f98f5e5233b2b45c66678b71c709f1f4e2a28f019394fe4a87ab
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1392-09-05'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '215899'
+  archive_path: qavanin/3569321609822522443/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 3569321609822522443/original.html
+  document_id: ir-budget-1392-qavanin-3569321609822522443
+  source_id: '3569321609822522443'
+  title: قانون اصلاح قانون بودجه سال 1392 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3569321609822522443
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3569321609822522443
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 31239
+  sha256: d84236cf45847b96e343b48b63130ae748de4ca381f1921b002afa76bd8ffc26
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1392-09-05'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '215899'
+  archive_path: qavanin/3569321609822522443/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

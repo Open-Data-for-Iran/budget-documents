@@ -1,0 +1,81 @@
+schema_version: 1
+fiscal_year: 1367
+kind: law
+source: qavanin
+files:
+- path: 434822782505970352/gazette-scans.zip
+  document_id: ir-budget-1367-law
+  source_id: '434822782505970352'
+  title: قانون بودجه سال 1367 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=434822782505970352
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=434822782505970352
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 881776
+  sha256: 404c4cf4a87661e228e14b0ef09dd017df7e92875853d38a51dbbca60f545479
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1366-12-18'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84629'
+  bundle_pages: 17
+  bundle_manifest: manifest.yaml
+- path: 434822782505970352/gazette.pdf
+  document_id: ir-budget-1367-law
+  source_id: '434822782505970352'
+  title: قانون بودجه سال 1367 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/84629.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=434822782505970352
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 1042268
+  sha256: 66dbccdbd63d965ae25751b2701cba0e233037c84c048ac0abfe55a16113e352
+  pdf_pages: 17
+  scan_page: null
+  approved_on: '1366-12-18'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84629'
+  archive_path: qavanin/434822782505970352/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 434822782505970352/original.html
+  document_id: ir-budget-1367-law
+  source_id: '434822782505970352'
+  title: قانون بودجه سال 1367 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=434822782505970352
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=434822782505970352
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 312708
+  sha256: 8f83b5ec4a5ad164a581ad85c60f0670e2f4af88dab590e85c61c38b450d27b7
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1366-12-18'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84629'
+  archive_path: qavanin/434822782505970352/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

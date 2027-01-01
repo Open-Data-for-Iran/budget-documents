@@ -1,0 +1,194 @@
+schema_version: 1
+fiscal_year: 1394
+kind: circular
+source: mporg
+files:
+- source_id: 2ec5b3b6-0a2e-4235-aec7-b493acdef612
+  document_id: ir-budget-1394-circular-annex-4-supplement-1
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1394 - ضميمه1 پيوست شماره4- دستورالعمل هزينه يابي فعاليتها
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=2ec5b3b6-0a2e-4235-aec7-b493acdef612
+  source_page: https://www.mporg.ir/home/wid/news/id/1ca4f9be-8cd4-441e-a8a8-abcc22a4bfef/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 2ec5b3b6-0a2e-4235-aec7-b493acdef612/original.pdf
+  format: pdf
+  role: publication
+  sha256: 8ec610c6ac293e2422b19adab3e76422bcb6fca7d9eb690f460fa4d529eedfee
+  bytes: 181608
+  pdf_pages: 6
+  archive_path: mporg/2ec5b3b6-0a2e-4235-aec7-b493acdef612/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 39ba320e-21f4-41d0-8ebe-db32bcc5a783
+  document_id: ir-budget-1394-circular-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1394 - پيوست شماره4- دستورالعمل تهيه و تنظيم بودجه دستگاه هاي اجرايي ملي و استاني شامل دستورالعمل
+    هاي ساماندهي طرح هاي تملك دارايي هاي سرمايه اي، هزينه يابي فعاليتها و طبقه بندي اقتصادي هزينه ها
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=39ba320e-21f4-41d0-8ebe-db32bcc5a783
+  source_page: https://www.mporg.ir/home/wid/news/id/1ca4f9be-8cd4-441e-a8a8-abcc22a4bfef/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 39ba320e-21f4-41d0-8ebe-db32bcc5a783/original.pdf
+  format: pdf
+  role: publication
+  sha256: b57d6737964dee44d30b09ab7b47e69ab64ba1a5c7f07102e71a775f06cef80f
+  bytes: 616830
+  pdf_pages: 20
+  archive_path: mporg/39ba320e-21f4-41d0-8ebe-db32bcc5a783/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 4c48b794-778d-433c-aa4a-88538cdd0627
+  document_id: ir-budget-1394-circular-annex-6
+  annex_number: 6
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1394 - پيوست شماره6- دستورالعمل تهيه و تنظيم بودجه شركتهاي دولتي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=4c48b794-778d-433c-aa4a-88538cdd0627
+  source_page: https://www.mporg.ir/home/wid/news/id/1ca4f9be-8cd4-441e-a8a8-abcc22a4bfef/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 4c48b794-778d-433c-aa4a-88538cdd0627/original.pdf
+  format: pdf
+  role: publication
+  sha256: 9408a92c8753a88acc9635ef53dde02aeff4939fa08baf5894cb4b1f1ce414f7
+  bytes: 799663
+  pdf_pages: 107
+  archive_path: mporg/4c48b794-778d-433c-aa4a-88538cdd0627/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 5e79138a-f44f-41cb-9b7a-780a7b18c401
+  document_id: ir-budget-1394-circular-annex-4-supplement-2
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1394 - ضميمه2 پيوست شماره4- دستورالعمل طبقه بندي اقتصادي هزينه ها
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=5e79138a-f44f-41cb-9b7a-780a7b18c401
+  source_page: https://www.mporg.ir/home/wid/news/id/1ca4f9be-8cd4-441e-a8a8-abcc22a4bfef/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 5e79138a-f44f-41cb-9b7a-780a7b18c401/original.pdf
+  format: pdf
+  role: publication
+  sha256: 2c19f3a1d965521db805dcc9e9c832ade379844846a70752adff0669c263851d
+  bytes: 456268
+  pdf_pages: 25
+  archive_path: mporg/5e79138a-f44f-41cb-9b7a-780a7b18c401/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 80db0c1d-0d88-4343-baa2-8cecc84b7757
+  document_id: ir-budget-1394-circular-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1394 - پيوست شماره 3 ـ ضوابط مالي ناظر بر تنظيم بودجه
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=80db0c1d-0d88-4343-baa2-8cecc84b7757
+  source_page: https://www.mporg.ir/home/wid/news/id/1ca4f9be-8cd4-441e-a8a8-abcc22a4bfef/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 80db0c1d-0d88-4343-baa2-8cecc84b7757/original.pdf
+  format: pdf
+  role: publication
+  sha256: 12c2a3c18473608519f3d60fed6fecee24707414477bacef93a45d4d14d96bb1
+  bytes: 318774
+  pdf_pages: 5
+  archive_path: mporg/80db0c1d-0d88-4343-baa2-8cecc84b7757/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 81a14db9-4be8-4635-9854-bcc0ee157669
+  document_id: ir-budget-1394-circular-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1394 - پيوست شماره 1 ـ سقف اعتبارات هزينه اي و تملك دارايي هاي سرمايه اي از محل درآمدهاي عمومي
+    برحسب امور و فصل
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=81a14db9-4be8-4635-9854-bcc0ee157669
+  source_page: https://www.mporg.ir/home/wid/news/id/1ca4f9be-8cd4-441e-a8a8-abcc22a4bfef/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 81a14db9-4be8-4635-9854-bcc0ee157669/original.pdf
+  format: pdf
+  role: publication
+  sha256: 6aa09c3e4a9e1b03f56c2e6508052bf0b2a6ff06de7b0bc00230d8ad70556ffc
+  bytes: 146417
+  pdf_pages: 1
+  archive_path: mporg/81a14db9-4be8-4635-9854-bcc0ee157669/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 9324c927-bdb0-482a-addd-259a92669d52
+  document_id: ir-budget-1394-circular-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1394 - پيوست شماره 2 ـ برنامه زمان بندي تهيه و تنظيم لايحه بودجه سال 1394 كل كشور
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=9324c927-bdb0-482a-addd-259a92669d52
+  source_page: https://www.mporg.ir/home/wid/news/id/1ca4f9be-8cd4-441e-a8a8-abcc22a4bfef/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 9324c927-bdb0-482a-addd-259a92669d52/original.pdf
+  format: pdf
+  role: publication
+  sha256: a66044f775c2ca9a39a0f482bedd8fe2c73ca0387edbf88315cc05accfd28ed6
+  bytes: 169828
+  pdf_pages: 1
+  archive_path: mporg/9324c927-bdb0-482a-addd-259a92669d52/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: b918af1c-3a2a-4180-b5af-e27d2b7e274a
+  document_id: ir-budget-1394-circular-annex-5
+  annex_number: 5
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1394 - پيوست شماره5- دستورالعمل تهيه و تنظيم برنامه سالانه
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=b918af1c-3a2a-4180-b5af-e27d2b7e274a
+  source_page: https://www.mporg.ir/home/wid/news/id/1ca4f9be-8cd4-441e-a8a8-abcc22a4bfef/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: b918af1c-3a2a-4180-b5af-e27d2b7e274a/original.pdf
+  format: pdf
+  role: publication
+  sha256: 03184f439535346838d3e7c4f6e5b65fa66f270ddd32bee8e8b1ce29d9215f4c
+  bytes: 423084
+  pdf_pages: 13
+  archive_path: mporg/b918af1c-3a2a-4180-b5af-e27d2b7e274a/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: d9e8f3ef-6040-4a0d-90a7-a96cf0f09c27
+  document_id: ir-budget-1394-circular
+  title: بخشنامه بودجه سال 1394 کل کشور
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=d9e8f3ef-6040-4a0d-90a7-a96cf0f09c27
+  source_page: https://www.mporg.ir/home/wid/news/id/1ca4f9be-8cd4-441e-a8a8-abcc22a4bfef/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: d9e8f3ef-6040-4a0d-90a7-a96cf0f09c27/original.pdf
+  format: pdf
+  role: publication
+  sha256: f6dafb5816071784c34a461288da32f0aab6ee88925f5a5f12d22067d399559e
+  bytes: 6103836
+  pdf_pages: 12
+  archive_path: mporg/d9e8f3ef-6040-4a0d-90a7-a96cf0f09c27/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.

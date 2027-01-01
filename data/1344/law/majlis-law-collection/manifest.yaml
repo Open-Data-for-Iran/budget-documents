@@ -1,0 +1,29 @@
+schema_version: 1
+fiscal_year: 1344
+kind: law
+source: majlis-law-collection
+files:
+- path: 1344-annual-law-scan-budget-1344/document.pdf
+  document_id: ir-budget-1344-law
+  source_id: 1344-annual-law-scan-budget-1344
+  title: قانون بودجه سال ۱۳۴۴ کل کشور - جلد چهارم
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Budget_1344.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 15364573
+  sha256: bfeef66f50f39287569ec154c5f458bcd9286e183926f052cfe0a3313b2fa54d
+  pdf_pages: 200
+  archive_path: wikimedia/1344-annual-law-scan-budget-1344/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/a/a5/Budget_1344.pdf

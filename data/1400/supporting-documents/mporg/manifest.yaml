@@ -1,0 +1,121 @@
+schema_version: 1
+fiscal_year: 1400
+kind: supporting-documents
+source: mporg
+files:
+- path: 431c2ee6-4550-48ad-96d0-cc2df778c54a/original.pdf
+  document_id: ir-budget-1400-support-431c2ee6-4550-48ad-96d0-cc2df778c54a
+  source_id: 431c2ee6-4550-48ad-96d0-cc2df778c54a
+  title: لایحه بودجه سال 1400 کل کشور — مباني اقتصادي، اجتماعي و فرهنگي و برنامه سالانه دستگاه‌هاي اجرايي بودجه سال 1400 كل
+    كشور (جلد دوم)
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=431c2ee6-4550-48ad-96d0-cc2df778c54a
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 21392886
+  sha256: 25b49424c353ab69d5ee250ac60a9c9fb34f5fc82626fe55392f1c2749dc80e6
+  pdf_pages: 692
+  archive_path: mporg/431c2ee6-4550-48ad-96d0-cc2df778c54a/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20201202090548id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+- path: 52d3c4dd-3716-4196-8f7e-294a2b20ba35/original.pdf
+  document_id: ir-budget-1400-support-52d3c4dd-3716-4196-8f7e-294a2b20ba35
+  source_id: 52d3c4dd-3716-4196-8f7e-294a2b20ba35
+  title: لایحه بودجه سال 1400 کل کشور — برنامه مشاركت عمومي و خصوصي دولت در سال 1400- قسمت دوم (كاربرگ‌هاي معرفي پروژه‌ها)
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=52d3c4dd-3716-4196-8f7e-294a2b20ba35
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 12458249
+  sha256: 377310230b6396fde043233f62f02d9c94ee00f3f0d82559f16f94db05ee3459
+  pdf_pages: 870
+  archive_path: mporg/52d3c4dd-3716-4196-8f7e-294a2b20ba35/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20201202090548id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+- path: 56c8fb0a-ec16-4433-adb2-f64eabb2dc75/original.pdf
+  document_id: ir-budget-1400-support-56c8fb0a-ec16-4433-adb2-f64eabb2dc75
+  source_id: 56c8fb0a-ec16-4433-adb2-f64eabb2dc75
+  title: لایحه بودجه سال 1400 کل کشور — مباني اقتصادي، اجتماعي و فرهنگي و برنامه سالانه دستگاه‌هاي اجرايي بودجه سال 1400 كل
+    كشور (جلد اول)
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=56c8fb0a-ec16-4433-adb2-f64eabb2dc75
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 19976171
+  sha256: b7bcbc09e655e5b1e0ba48dfe6de3e7531d542827833226f2593b8b19a0993df
+  pdf_pages: 910
+  archive_path: mporg/56c8fb0a-ec16-4433-adb2-f64eabb2dc75/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20201202090548id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+- path: 5c5acffb-049a-41ed-bfbe-1a2f598f75bf/original.pdf
+  document_id: ir-budget-1400-support-5c5acffb-049a-41ed-bfbe-1a2f598f75bf
+  source_id: 5c5acffb-049a-41ed-bfbe-1a2f598f75bf
+  title: لایحه بودجه سال 1400 کل کشور — گزارش بودجه استان‌ها
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=5c5acffb-049a-41ed-bfbe-1a2f598f75bf
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 5627243
+  sha256: 335df6b2be791dfe111a51bc27dc92b0d6341da0ec78d2190ef527768d96b9a5
+  pdf_pages: 448
+  archive_path: mporg/5c5acffb-049a-41ed-bfbe-1a2f598f75bf/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20201202090548id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+- path: df84be97-7ec5-439d-b353-c5de06950160/original.pdf
+  document_id: ir-budget-1400-support-df84be97-7ec5-439d-b353-c5de06950160
+  source_id: df84be97-7ec5-439d-b353-c5de06950160
+  title: لایحه بودجه سال 1400 کل کشور — گزارش برنامه‌هاي توليد و اشتغال (برپايه سياست‌هاي كلي اقتصاد مقاومتي)
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=df84be97-7ec5-439d-b353-c5de06950160
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 2868554
+  sha256: 7c07bc7ce11cd11ff30bf3ea660b9f9236c5fd7a65c473cfcd3bec3ecff4c32b
+  pdf_pages: 92
+  archive_path: mporg/df84be97-7ec5-439d-b353-c5de06950160/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20201202090548id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+- path: fbc3de9b-6695-4203-a3c9-04e59cf9f531/original.pdf
+  document_id: ir-budget-1400-support-fbc3de9b-6695-4203-a3c9-04e59cf9f531
+  source_id: fbc3de9b-6695-4203-a3c9-04e59cf9f531
+  title: لایحه بودجه سال 1400 کل کشور — برنامه مشاركت عمومي و خصوصي دولت در سال 1400- قسمت اول
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=fbc3de9b-6695-4203-a3c9-04e59cf9f531
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 3655828
+  sha256: 96dec17ffeb3abbce2dfcfed5b191013e90993a7c58837a2cbec5a5c7f1a3258
+  pdf_pages: 176
+  archive_path: mporg/fbc3de9b-6695-4203-a3c9-04e59cf9f531/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20201202090548id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc

@@ -1,0 +1,178 @@
+schema_version: 1
+fiscal_year: 1382
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1382-p1.pdf
+  document_id: ir-budget-1382-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1382-gbud1382-p1
+  title: قانون بودجه سال 1382 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 7190227
+  sha256: 5dc84288f6ff990b98ed12f48988de12b443704c585f0fd89729b942bcaba205
+  pdf_pages: 93
+  archive_path: mporg-library/1382-gbud1382-p1/GBUD1382-p1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1382-p2.pdf
+  document_id: ir-budget-1382-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1382-gbud1382-p2
+  title: قانون بودجه سال 1382 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 7624418
+  sha256: 9f398c795873ff9a04e783a685d28f505e6980808f3c180a2417e6480dd8d924
+  pdf_pages: 81
+  archive_path: mporg-library/1382-gbud1382-p2/GBUD1382-p2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1382-p3__R.pdf
+  document_id: ir-budget-1382-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1382-gbud1382-p3-r
+  title: قانون بودجه سال 1382 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 9080947
+  sha256: 7208519cfcd47ebbd16b442be8c001e7a0ba4f6a3b10910972f4c18d35e66e76
+  pdf_pages: 292
+  archive_path: mporg-library/1382-gbud1382-p3-r/GBUD1382-p3__R.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main-part-01/GBUD1382__R_Part1.pdf
+  document_id: ir-budget-1382-law-main-part-1
+  source_id: 1382-gbud1382-r-part1
+  title: قانون بودجه سال 1382 کل کشور - بخش 1
+  document_type: law_section
+  category: Main budget volume part 1
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown. Copied byte-for-byte from BudgetIR raw archive.
+  role: budget_law_section
+  format: pdf
+  bytes: 14063480
+  sha256: e27d31a70cff25dd847a0cf4e23f57e76b3d151e1fc61cdf29753f726211ee50
+  pdf_pages: 280
+  archive_path: mporg-library/1382-gbud1382-r-part1/GBUD1382__R_Part1.pdf
+  availability_evidence: 'Contributor reports the original historical files are now out of reach; library portal URL is known,
+    individual download URL unverified. Printed title: 1382 national budget, single article, clauses, main tables and resources/expenditures.
+    Approval date printed 1381-12-11. Part 1 ends at printed p. 285.'
+  parent_document_id: ir-budget-1382-law
+  part_number: 1
+  approved_on: '1381-12-11'
+  authority: Islamic Consultative Assembly
+- path: main-part-02/GBUD1382__R_Part2.pdf
+  document_id: ir-budget-1382-law-main-part-2
+  source_id: 1383-gbud1382-r-part2
+  title: قانون بودجه سال 1382 کل کشور - بخش 2
+  document_type: law_section
+  category: Main budget volume part 2
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown. Copied byte-for-byte from BudgetIR raw archive.
+  role: budget_law_section
+  format: pdf
+  bytes: 27821071
+  sha256: ba86d4a62e38945e0961146b03ddd7769861646389a6b06a3ef29160edcc841e
+  pdf_pages: 280
+  archive_path: mporg-library/1383-gbud1382-r-part2/GBUD1382__R_Part2.pdf
+  availability_evidence: Contributor reports the original historical files are now out of reach; library portal URL is known,
+    individual download URL unverified. Printed headers show 1382; folder/source identifier 1383 is historical misfiling.
+    First/last printed pages 286 and 569; continues part 1.
+  parent_document_id: ir-budget-1382-law
+  part_number: 2
+  approved_on: '1381-12-11'
+  authority: Islamic Consultative Assembly
+- path: main-part-03/GBUD1382__R_Part3.pdf
+  document_id: ir-budget-1382-law-main-part-3
+  source_id: 1383-gbud1382-r-part3
+  title: قانون بودجه سال 1382 کل کشور - بخش 3
+  document_type: law_section
+  category: Main budget volume part 3
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown. Copied byte-for-byte from BudgetIR raw archive.
+  role: budget_law_section
+  format: pdf
+  bytes: 24267373
+  sha256: a9c04a6d81acb03ef2920693f889c96059bd83879510cef6a84ebe0daf3dc584
+  pdf_pages: 280
+  archive_path: mporg-library/1383-gbud1382-r-part3/GBUD1382__R_Part3.pdf
+  availability_evidence: Contributor reports the original historical files are now out of reach; library portal URL is known,
+    individual download URL unverified. Printed headers show 1382; folder/source identifier 1383 is historical misfiling.
+    First/last printed pages 570 and 851; continues part 2.
+  parent_document_id: ir-budget-1382-law
+  part_number: 3
+  approved_on: '1381-12-11'
+  authority: Islamic Consultative Assembly
+- path: main-part-04/GBUD1382__R_Part4.pdf
+  document_id: ir-budget-1382-law-main-part-4
+  source_id: 1383-gbud1382-r-part4
+  title: قانون بودجه سال 1382 کل کشور - بخش 4
+  document_type: law_section
+  category: Main budget volume part 4
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown. Copied byte-for-byte from BudgetIR raw archive.
+  role: budget_law_section
+  format: pdf
+  bytes: 20550830
+  sha256: 7c0b5e5c128df59003e6848945f1dc0fc399dc294cfdc37f0ac3ccd934c2b6d3
+  pdf_pages: 272
+  archive_path: mporg-library/1383-gbud1382-r-part4/GBUD1382__R_Part4.pdf
+  availability_evidence: Contributor reports the original historical files are now out of reach; library portal URL is known,
+    individual download URL unverified. Printed headers show 1382; folder/source identifier 1383 is historical misfiling.
+    Begins printed p. 852, continues part 3; final page shows total expenditure.
+  parent_document_id: ir-budget-1382-law
+  part_number: 4
+  approved_on: '1381-12-11'
+  authority: Islamic Consultative Assembly

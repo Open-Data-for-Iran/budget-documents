@@ -1,0 +1,25 @@
+schema_version: 1
+fiscal_year: 1395
+kind: law
+source: mporg
+files:
+- path: 19326b8a-5c8e-44f9-b988-cff2e3cf8035/original.pdf
+  document_id: ir-budget-1395-law
+  source_id: 19326b8a-5c8e-44f9-b988-cff2e3cf8035
+  title: قانون بودجه سال ۱۳۹۵ کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=19326b8a-5c8e-44f9-b988-cff2e3cf8035
+  source_page: null
+  acquisition: direct portal download 2026-12-31; archived Web capture; identified from PDF title page
+  role: publication
+  format: pdf
+  bytes: 958877
+  sha256: bcc76504629313bf87b623e864c67d41180699e428958ba3d5e0617a5f00f9b4
+  pdf_pages: 59
+  archive_path: mporg/19326b8a-5c8e-44f9-b988-cff2e3cf8035/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; no archived referring page; identified from PDF title
+    page

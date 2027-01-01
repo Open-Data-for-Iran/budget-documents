@@ -1,0 +1,112 @@
+schema_version: 1
+fiscal_year: 1393
+kind: law
+source: mporg
+files:
+- path: 4de30504-a441-4b9f-83ac-b65f66ac28de/original.pdf
+  document_id: ir-budget-1393-law-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  source_id: 4de30504-a441-4b9f-83ac-b65f66ac28de
+  title: قانون بودجه سال 1393 کل کشور - پیوست 4
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=4de30504-a441-4b9f-83ac-b65f66ac28de
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=bd3f5fbe-85f3-44d4-bf1e-c71abe568504
+  acquisition: direct portal download 2027-01-01; verified byte-identical to archived library PDF
+  role: publication
+  format: pdf
+  bytes: 1605532
+  sha256: ebfe35c68cf0a843659067d9eefd80a4109978da4e1d2ca308ceaf664cce5733
+  pdf_pages: 362
+  archive_path: mporg/4de30504-a441-4b9f-83ac-b65f66ac28de/original.pdf
+  availability_evidence: Live official MPORG PDF downloaded 2027-01-01 and SHA-256 verified identical to historical library
+    archive mporg-library/1393-gbud1393-p4/GBUD1393-P4.pdf; original library-specific URL and acquisition date unknown.
+- path: 4f442393-07d9-47fd-a3a1-91a40cbf4ccb/original.pdf
+  document_id: ir-budget-1393-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 4f442393-07d9-47fd-a3a1-91a40cbf4ccb
+  title: قانون بودجه سال 1393 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=4f442393-07d9-47fd-a3a1-91a40cbf4ccb
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=bd3f5fbe-85f3-44d4-bf1e-c71abe568504
+  acquisition: direct portal download 2027-01-01; verified byte-identical to archived library PDF
+  role: publication
+  format: pdf
+  bytes: 1031440
+  sha256: 1956ab5e6c1aa18ac6eee54b443d59bb6bdcc833ec96408e3b2f57232681be6f
+  pdf_pages: 72
+  archive_path: mporg/4f442393-07d9-47fd-a3a1-91a40cbf4ccb/original.pdf
+  availability_evidence: Live official MPORG PDF downloaded 2027-01-01 and SHA-256 verified identical to historical library
+    archive mporg-library/1393-gbud1393-p3/GBUD1393-P3.pdf; original library-specific URL and acquisition date unknown.
+- path: 5470c50c-0405-411d-863f-f83af4f0ad6c/original.pdf
+  document_id: ir-budget-1393-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 5470c50c-0405-411d-863f-f83af4f0ad6c
+  title: قانون بودجه سال 1393 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=5470c50c-0405-411d-863f-f83af4f0ad6c
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=bd3f5fbe-85f3-44d4-bf1e-c71abe568504
+  acquisition: direct portal download 2027-01-01; verified byte-identical to archived library PDF
+  role: publication
+  format: pdf
+  bytes: 1843613
+  sha256: 518c93acf771ae63ac07533fbe0725ba77d58eb90f7ffba8c918f2b0474c521e
+  pdf_pages: 254
+  archive_path: mporg/5470c50c-0405-411d-863f-f83af4f0ad6c/original.pdf
+  availability_evidence: Live official MPORG PDF downloaded 2027-01-01 and SHA-256 verified identical to historical library
+    archive mporg-library/1393-gbud1393-p1/GBUD1393-P1.pdf; original library-specific URL and acquisition date unknown.
+- path: 641e08b8-29ae-4a26-a3fd-35ce46e407be/original.pdf
+  document_id: ir-budget-1393-law
+  source_id: 641e08b8-29ae-4a26-a3fd-35ce46e407be
+  title: قانون بودجه سال ۱۳۹۳ کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=641e08b8-29ae-4a26-a3fd-35ce46e407be
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=bd3f5fbe-85f3-44d4-bf1e-c71abe568504
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 2079105
+  sha256: e05f83f5020d4a1acac12704f1f239f6471141874c3b3bf30ecd0ac50402945d
+  pdf_pages: 262
+  archive_path: mporg/641e08b8-29ae-4a26-a3fd-35ce46e407be/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20150916201711id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=bd3f5fbe-85f3-44d4-bf1e-c71abe568504
+- path: ea1e31c3-d9e3-4f13-93be-240a994f374b/original.pdf
+  document_id: ir-budget-1393-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: ea1e31c3-d9e3-4f13-93be-240a994f374b
+  title: قانون بودجه سال 1393 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=ea1e31c3-d9e3-4f13-93be-240a994f374b
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=bd3f5fbe-85f3-44d4-bf1e-c71abe568504
+  acquisition: direct portal download 2027-01-01; verified byte-identical to archived library PDF
+  role: publication
+  format: pdf
+  bytes: 1149651
+  sha256: 35e01886f8fe12d2a9ecdefec532ae15d757a8857538af562c7f870002b2d999
+  pdf_pages: 180
+  archive_path: mporg/ea1e31c3-d9e3-4f13-93be-240a994f374b/original.pdf
+  availability_evidence: Live official MPORG PDF downloaded 2027-01-01 and SHA-256 verified identical to historical library
+    archive mporg-library/1393-gbud1393-p2/GBUD1393-P2.pdf; original library-specific URL and acquisition date unknown.

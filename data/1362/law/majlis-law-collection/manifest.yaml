@@ -1,0 +1,197 @@
+schema_version: 1
+fiscal_year: 1362
+kind: law
+source: majlis-law-collection
+files:
+- path: islamic-majlis-01-p376/document.pdf
+  document_id: ir-budget-1362-law
+  source_id: islamic-majlis-01-p376
+  title: قانون بودجه سال ۱۳۶۲ کل کشور
+  document_type: budget_law
+  category: Annual law
+  scope: National
+  edition: Second printing
+  language: fa
+  source_url: null
+  approved_on: '1361-12-26'
+  authority: Islamic Consultative Assembly
+  source_page: https://commons.wikimedia.org/wiki/File:%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_(%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3)_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  acquisition: Extracted without rasterizing from the user-downloaded SHA-1 verified Commons parent law book.
+  format: pdf
+  role: law_book_excerpt
+  bytes: 641837
+  sha256: 3bda3754983ac5ad761406179737f660cb489677df58bbf3ac152300783bdc88
+  pdf_pages: 31
+  parent_pdf_filename: مجموعه_قوانین_اولین_دوره_مجلس_شورای_اسلامی_(۷_خرداد_۱۳۵۹_تا_۶_خرداد_۱۳۶۳)_-_اداره_کل_امور_فرهنگی_و_روابط_عمومی_مجلس_شورای_اسلامی.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  parent_pdf_sha256: bc1bad99f4e07f3ceeec77251501b10cc12880c2459ca7ef91ed8fb24caf79bb
+  parent_pdf_pages: 474-504
+  parent_page_verification: Extracted original PDF pages using PyMuPDF; all page dimensions and grayscale pixel bytes equal
+    to parent at 36 dpi. Printed law start and ending page checked against contents.
+  archive_path: wikimedia/islamic-majlis-01-p376/document.pdf
+  availability_evidence: Printed subject and chronological indexes checked against source pages; printed pages 376-406, physical
+    PDF pages 474-504. Full original scan pages retained; adjacent laws may share boundary pages. Not a claim that external
+    annexes are present.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+- path: islamic-majlis-01-p529/document.pdf
+  document_id: ir-budget-1362-wikimedia-islamic-majlis-01-p529
+  source_id: islamic-majlis-01-p529
+  title: قانون راجع به حذف آخر تبصره ۳۳ قانون بودجه سال ۱۳۶۲
+  document_type: amendment
+  category: Amendment
+  scope: National
+  edition: Second printing
+  language: fa
+  source_url: null
+  approved_on: '1362-07-10'
+  authority: Islamic Consultative Assembly
+  source_page: https://commons.wikimedia.org/wiki/File:%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_(%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3)_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  acquisition: Extracted without rasterizing from the user-downloaded SHA-1 verified Commons parent law book.
+  format: pdf
+  role: law_book_excerpt
+  bytes: 20832
+  sha256: 11587836e064bef48cf5fc53cd4444d0cfdc47ab48810197fe3dedda448d38c4
+  pdf_pages: 1
+  parent_pdf_filename: مجموعه_قوانین_اولین_دوره_مجلس_شورای_اسلامی_(۷_خرداد_۱۳۵۹_تا_۶_خرداد_۱۳۶۳)_-_اداره_کل_امور_فرهنگی_و_روابط_عمومی_مجلس_شورای_اسلامی.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  parent_pdf_sha256: bc1bad99f4e07f3ceeec77251501b10cc12880c2459ca7ef91ed8fb24caf79bb
+  parent_pdf_pages: '627'
+  parent_page_verification: Extracted original PDF pages using PyMuPDF; all page dimensions and grayscale pixel bytes equal
+    to parent at 36 dpi. Printed law start and ending page checked against contents.
+  archive_path: wikimedia/islamic-majlis-01-p529/document.pdf
+  availability_evidence: Printed subject and chronological indexes checked against source pages; printed pages 529, physical
+    PDF pages 627. Full original scan pages retained; adjacent laws may share boundary pages. Not a claim that external annexes
+    are present.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+- path: islamic-majlis-01-p577/document.pdf
+  document_id: ir-budget-1362-supplement
+  source_id: islamic-majlis-01-p577
+  title: قانون متمم بودجه سال ۱۳۶۲ کل کشور
+  document_type: supplementary_law
+  category: Supplementary law
+  scope: National
+  edition: Second printing
+  language: fa
+  source_url: null
+  approved_on: '1362-12-11'
+  authority: Islamic Consultative Assembly
+  source_page: https://commons.wikimedia.org/wiki/File:%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_(%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3)_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  acquisition: Extracted without rasterizing from the user-downloaded SHA-1 verified Commons parent law book.
+  format: pdf
+  role: law_book_excerpt
+  bytes: 30725
+  sha256: 4b967fc132a6c9446361ea8d8730a91c82ff6fae2e2ec6c29e0b8e9127907622
+  pdf_pages: 3
+  parent_pdf_filename: مجموعه_قوانین_اولین_دوره_مجلس_شورای_اسلامی_(۷_خرداد_۱۳۵۹_تا_۶_خرداد_۱۳۶۳)_-_اداره_کل_امور_فرهنگی_و_روابط_عمومی_مجلس_شورای_اسلامی.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  parent_pdf_sha256: bc1bad99f4e07f3ceeec77251501b10cc12880c2459ca7ef91ed8fb24caf79bb
+  parent_pdf_pages: 675-677
+  parent_page_verification: Extracted original PDF pages using PyMuPDF; all page dimensions and grayscale pixel bytes equal
+    to parent at 36 dpi. Printed law start and ending page checked against contents.
+  archive_path: wikimedia/islamic-majlis-01-p577/document.pdf
+  availability_evidence: Printed subject and chronological indexes checked against source pages; printed pages 577-579, physical
+    PDF pages 675-677. Full original scan pages retained; adjacent laws may share boundary pages. Not a claim that external
+    annexes are present.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+- path: islamic-majlis-01-p643/document.pdf
+  document_id: ir-budget-1362-wikimedia-islamic-majlis-01-p643
+  source_id: islamic-majlis-01-p643
+  title: قانون موارد معافیت بند ۲ تبصره ۸۵ قانون بودجه سال ۱۳۶۲
+  document_type: amendment
+  category: Amendment
+  scope: National
+  edition: Second printing
+  language: fa
+  source_url: null
+  approved_on: '1363-02-02'
+  authority: Islamic Consultative Assembly
+  source_page: https://commons.wikimedia.org/wiki/File:%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_(%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3)_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  acquisition: Extracted without rasterizing from the user-downloaded SHA-1 verified Commons parent law book.
+  format: pdf
+  role: law_book_excerpt
+  bytes: 42809
+  sha256: a2dc3b039a32be9bebb4392bfa4e3c346d622c04ab1c4ce336488a869984aae7
+  pdf_pages: 2
+  parent_pdf_filename: مجموعه_قوانین_اولین_دوره_مجلس_شورای_اسلامی_(۷_خرداد_۱۳۵۹_تا_۶_خرداد_۱۳۶۳)_-_اداره_کل_امور_فرهنگی_و_روابط_عمومی_مجلس_شورای_اسلامی.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  parent_pdf_sha256: bc1bad99f4e07f3ceeec77251501b10cc12880c2459ca7ef91ed8fb24caf79bb
+  parent_pdf_pages: 741-742
+  parent_page_verification: Extracted original PDF pages using PyMuPDF; all page dimensions and grayscale pixel bytes equal
+    to parent at 36 dpi. Printed law start and ending page checked against contents.
+  archive_path: wikimedia/islamic-majlis-01-p643/document.pdf
+  availability_evidence: Printed subject and chronological indexes checked against source pages; printed pages 643-644, physical
+    PDF pages 741-742. Full original scan pages retained; adjacent laws may share boundary pages. Not a claim that external
+    annexes are present.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+- path: islamic-majlis-02-p018/document.pdf
+  document_id: ir-budget-1362-wikimedia-islamic-majlis-02-p018
+  source_id: islamic-majlis-02-p018
+  title: قانون تفسیر قانونی تبصره ۸۲ قانون بودجه سال ۱۳۶۲
+  document_type: amendment
+  category: Amendment
+  scope: National
+  edition: Second printing
+  language: fa
+  source_url: null
+  approved_on: '1363-05-11'
+  authority: Islamic Consultative Assembly
+  source_page: https://commons.wikimedia.org/wiki/File:%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%AF%D9%88%D9%85%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_(%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B7)_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  acquisition: Extracted without rasterizing from the user-downloaded SHA-1 verified Commons parent law book.
+  format: pdf
+  role: law_book_excerpt
+  bytes: 91412
+  sha256: 17448f323222371fe26fec5694405de14ba5047e8c8e7af664145fd84eb1ab39
+  pdf_pages: 1
+  parent_pdf_filename: مجموعه_قوانین_دومین_دوره_مجلس_شورای_اسلامی_(۷_خرداد_۱۳۶۳_تا_۶_خرداد_۱۳۶۷)_-_اداره_کل_فرهنگی_و_روابط_عمومی_مجلس_شورای_اسلامی.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/8/83/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%AF%D9%88%D9%85%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B7%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  parent_pdf_sha256: 586723801339382a032ec9cc99c2934209179f6f5c71d4e1ca64f532382e6e6f
+  parent_pdf_pages: '92'
+  parent_page_verification: Extracted original PDF pages using PyMuPDF; all page dimensions and grayscale pixel bytes equal
+    to parent at 36 dpi. Printed law start and ending page checked against contents.
+  archive_path: wikimedia/islamic-majlis-02-p018/document.pdf
+  availability_evidence: Printed subject and chronological indexes checked against source pages; printed pages 18, physical
+    PDF pages 92. Full original scan pages retained; adjacent laws may share boundary pages. Not a claim that external annexes
+    are present. Budget interpretation.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/8/83/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%AF%D9%88%D9%85%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B7%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+- path: islamic-majlis-02-p211/document.pdf
+  document_id: ir-budget-1362-wikimedia-islamic-majlis-02-p211
+  source_id: islamic-majlis-02-p211
+  title: قانون استفساریه قانونی تبصره ۳ قانون متمم بودجه سال ۱۳۶۲
+  document_type: amendment
+  category: Amendment
+  scope: National
+  edition: Second printing
+  language: fa
+  source_url: null
+  approved_on: '1364-09-07'
+  authority: Islamic Consultative Assembly
+  source_page: https://commons.wikimedia.org/wiki/File:%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%AF%D9%88%D9%85%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_(%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B7)_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  acquisition: Extracted without rasterizing from the user-downloaded SHA-1 verified Commons parent law book.
+  format: pdf
+  role: law_book_excerpt
+  bytes: 91496
+  sha256: d200f84f42d8960eef47b297e7fa355d961b3c2677a6d4cfa49d5dad4c54b95d
+  pdf_pages: 1
+  parent_pdf_filename: مجموعه_قوانین_دومین_دوره_مجلس_شورای_اسلامی_(۷_خرداد_۱۳۶۳_تا_۶_خرداد_۱۳۶۷)_-_اداره_کل_فرهنگی_و_روابط_عمومی_مجلس_شورای_اسلامی.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/8/83/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%AF%D9%88%D9%85%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B7%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  parent_pdf_sha256: 586723801339382a032ec9cc99c2934209179f6f5c71d4e1ca64f532382e6e6f
+  parent_pdf_pages: '285'
+  parent_page_verification: Extracted original PDF pages using PyMuPDF; all page dimensions and grayscale pixel bytes equal
+    to parent at 36 dpi. Printed law start and ending page checked against contents.
+  archive_path: wikimedia/islamic-majlis-02-p211/document.pdf
+  availability_evidence: Printed subject and chronological indexes checked against source pages; printed pages 211, physical
+    PDF pages 285. Full original scan pages retained; adjacent laws may share boundary pages. Not a claim that external annexes
+    are present. Budget interpretation.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/8/83/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%AF%D9%88%D9%85%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B7%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf

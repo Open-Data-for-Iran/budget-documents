@@ -1,0 +1,13 @@
+# Only source manifests belong in the Git catalogue.
+/data/**
+!/data/**/
+!/data/**/manifest.yaml
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.cache/
+.DS_Store
+Thumbs.db

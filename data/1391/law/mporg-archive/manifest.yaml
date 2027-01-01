@@ -1,0 +1,121 @@
+schema_version: 1
+fiscal_year: 1391
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1391-P1.pdf
+  document_id: ir-budget-1391-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1391-gbud1391-p1
+  title: قانون بودجه سال 1391 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 3582536
+  sha256: 7dc747dc96de8e7fb3ba0276e6f115713b0ad9a8429693365162090323047af0
+  pdf_pages: 283
+  archive_path: mporg-library/1391-gbud1391-p1/GBUD1391-P1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1391-P2.pdf
+  document_id: ir-budget-1391-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1391-gbud1391-p2
+  title: قانون بودجه سال 1391 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 3367199
+  sha256: 006b2b5e67ece13dfc3c271fa7e46d0d62b396f19c5f89262ce0e92ef66a6f55
+  pdf_pages: 283
+  archive_path: mporg-library/1391-gbud1391-p2/GBUD1391-P2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1391-P3.pdf
+  document_id: ir-budget-1391-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1391-gbud1391-p3
+  title: قانون بودجه سال 1391 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2162173
+  sha256: 45ec6a5326d6475e5480ed021546b892f814926ef33ccf125a5f2121b6e7fd5a
+  pdf_pages: 99
+  archive_path: mporg-library/1391-gbud1391-p3/GBUD1391-P3.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-04/GBUD1391-P4.pdf
+  document_id: ir-budget-1391-law-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  source_id: 1391-gbud1391-p4
+  title: قانون بودجه سال 1391 کل کشور - پیوست 4
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2575223
+  sha256: 96f2c956a0124f868dfab2968bf7ca21f5d801f81449bd6bc12f7091d6d2a2c1
+  pdf_pages: 169
+  archive_path: mporg-library/1391-gbud1391-p4/GBUD1391-P4.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main/document.pdf
+  document_id: ir-budget-1391-law
+  source_id: 1391-annual-budget-syracuse
+  title: قانون بودجه سال 1391 کل کشور
+  document_type: budget_law
+  category: Law and main budget tables
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 3927654
+  sha256: a39ce73aa7e98f1f261f675ea1813a05e65b5adee4f5c6769225b2d03c867f40
+  pdf_pages: 236
+  archive_path: iran-data-portal/1391-annual-budget-syracuse/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1391-gbud1391, SHA-256 a39ce73aa7e98f1f261f675ea1813a05e65b5adee4f5c6769225b2d03c867f40.
+    Byte-identical public copy of the archived PBO budget law and main tables. Grouped under mporg-archive as a PBO-origin
+    publication; the acquisition mirror is recorded separately, and the original MPORG URL/history is not verified.
+  retrieval_source: iran-data-portal
+  retrieval_url: https://irandataportal.syr.edu/wp-content/uploads/budget-1391.pdf

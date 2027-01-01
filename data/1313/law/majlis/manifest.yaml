@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1313
+kind: law
+source: majlis
+files:
+- path: 92978/extracted.html
+  document_id: ir-budget-1313-supplement
+  source_id: '92978'
+  title: قانون متمم بودجه سال ۱۳۱۳ مملکتی
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/92978
+  source_page: https://rc.majlis.ir/fa/law/show/92978
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 29387
+  sha256: 81a04ce996a6d9f4bf08249406bdf754e9ce3bb8d70eeca4936be8ad4f597c8d
+  pdf_pages: null
+  archive_path: majlis/92978/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

@@ -1,0 +1,29 @@
+schema_version: 1
+fiscal_year: 1348
+kind: law
+source: majlis-law-collection
+files:
+- path: 1348-annual-law-scan-majlis-melli-22-vol-6/document.pdf
+  document_id: ir-budget-1348-law
+  source_id: 1348-annual-law-scan-majlis-melli-22-vol-6
+  title: قانون بودجه ۱۳۴۸ کل کشور
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_22_Vol_6.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 150678124
+  sha256: 7a8cb2f49cf2deedfab6e5c9c6e55c4da384295570d76b70e405744611da1772
+  pdf_pages: 293
+  archive_path: mashruteh/1348-annual-law-scan-majlis-melli-22-vol-6/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/8/87/Majlis_Melli_22_Vol_6.pdf

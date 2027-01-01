@@ -1,0 +1,24 @@
+schema_version: 1
+fiscal_year: 1401
+kind: supporting-documents
+source: mporg
+files:
+- path: 545eef0c-82a7-40ac-be00-a37233326d52/original.pdf
+  document_id: ir-budget-1401-bill-supplementary-information
+  source_id: 545eef0c-82a7-40ac-be00-a37233326d52
+  title: اطلاعات تکمیلی لایحه بودجه سال ۱۴۰۱ کل کشور
+  document_type: supplementary_information
+  category: Supplementary information
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=545eef0c-82a7-40ac-be00-a37233326d52
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 2483081
+  sha256: 4972e4e8284b79cdaff83b724dd505091f44997a6b35ba10353288f050eaac32
+  pdf_pages: 285
+  archive_path: mporg/545eef0c-82a7-40ac-be00-a37233326d52/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20220524204858id_/https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5

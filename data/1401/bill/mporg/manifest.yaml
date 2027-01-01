@@ -1,0 +1,109 @@
+schema_version: 1
+fiscal_year: 1401
+kind: bill
+source: mporg
+files:
+- path: 17bcdfaf-76ea-4494-a08f-288f2e94b67c/original.pdf
+  document_id: ir-budget-1401-bill-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 17bcdfaf-76ea-4494-a08f-288f2e94b67c
+  title: 'لایحه بودجه سال 1401 کل کشور — پیوست شماره دو: درآمدها و واگذاری دارایی‌های سرمایه‌ای و مالی'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=17bcdfaf-76ea-4494-a08f-288f2e94b67c
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 1636176
+  sha256: 407f5c99224ca96bd481eff0ad106c1211d592666f73527411f69eb6aaa02644
+  pdf_pages: 203
+  archive_path: mporg/17bcdfaf-76ea-4494-a08f-288f2e94b67c/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20220524204858id_/https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5
+- path: 71d0645d-6975-44cb-ae12-5237efe15c00/original.pdf
+  document_id: ir-budget-1401-bill-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 71d0645d-6975-44cb-ae12-5237efe15c00
+  title: 'لایحه بودجه سال 1401 کل کشور — پیوست شماره یک: اعتبار طرح‌های تملک دارایی‌های سرمایه‌ای'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=71d0645d-6975-44cb-ae12-5237efe15c00
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 1859379
+  sha256: 8cb68b7e4a283e81ba69faf0b00dd16f842b719f4d7ebefd5d20b0c21376d188
+  pdf_pages: 157
+  archive_path: mporg/71d0645d-6975-44cb-ae12-5237efe15c00/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20220524204858id_/https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5
+- path: b7f56034-00bc-48cb-8852-87678f5168dc/original.pdf
+  document_id: ir-budget-1401-bill-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: b7f56034-00bc-48cb-8852-87678f5168dc
+  title: 'لایحه بودجه سال 1401 کل کشور — پیوست شماره سه: بودجه شرکت‌های دولتی، بانک‌ها و مؤسسات انتفاعی
+    وابسته به دولت'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=b7f56034-00bc-48cb-8852-87678f5168dc
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 1898866
+  sha256: 9aab0c8e44be615748a87ae1623b119b72ceb46736e4593acbbb1eb3c7d2d421
+  pdf_pages: 228
+  archive_path: mporg/b7f56034-00bc-48cb-8852-87678f5168dc/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20220524204858id_/https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5
+- path: eb29f9f2-e69b-45d1-bd78-ebd4df511831/original.pdf
+  document_id: ir-budget-1401-bill
+  source_id: eb29f9f2-e69b-45d1-bd78-ebd4df511831
+  title: لایحه بودجه سال 1401 کل کشور — ماده واحده و جداول کلان منابع و مصارف بودجه
+  document_type: budget_bill
+  category: Bill
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=eb29f9f2-e69b-45d1-bd78-ebd4df511831
+  source_page: https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 4355122
+  sha256: 59fd0fd3698eb7ae5a1f6c37303b8267292abffcacb2c50e6cbd5a534314bd28
+  pdf_pages: 289
+  archive_path: mporg/eb29f9f2-e69b-45d1-bd78-ebd4df511831/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20220524204858id_/https://mporg.ir/Portal/View/Page.aspx?PageId=eb18ca99-34b4-47e0-a21a-d0ee207055f5
+- source_id: 8be0ab07-5c24-43a5-ba04-16e39e00ca77
+  document_id: ir-budget-1401-bill
+  title: لایحه بودجه سال 1401 کل کشور - ماده واحده
+  document_type: budget_bill
+  category: Bill
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=8be0ab07-5c24-43a5-ba04-16e39e00ca77
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=4ce60551-a025-41f7-b14b-7f7a6c19b3c9
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 4119319
+  sha256: 85f957e15056a69770f950c1ad55fbdff1a9a65d02b399e0f80c9ba8c3e704b6
+  pdf_pages: 288
+  archive_path: mporg/8be0ab07-5c24-43a5-ba04-16e39e00ca77/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Exact original from live provincial MPORG page;
+    replaces archive-only publication placement.
+  path: 8be0ab07-5c24-43a5-ba04-16e39e00ca77/original.pdf

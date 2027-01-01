@@ -1,0 +1,27 @@
+schema_version: 1
+fiscal_year: 1347
+kind: supporting-documents
+source: wikimedia
+files:
+- path: 1347-signature-page-budget1347shah/document.pdf
+  document_id: ir-budget-1347-wikimedia-1347-signature-page-budget1347shah
+  source_id: 1347-signature-page-budget1347shah
+  title: قانون بودجه ۱۳۴۷ به توشیح محمدرضا شاه پهلوی رسید
+  document_type: signature_page
+  category: Signature page
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Budget1347shah.pdf
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 299680
+  sha256: a961f3ec5ade169cb013ebe16d34df220125972cb40597abbc4b3787a6bfb7f0
+  pdf_pages: 1
+  archive_path: wikimedia/1347-signature-page-budget1347shah/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Supporting evidence only; not classified
+    as an annual budget law.
+  scan_page: null

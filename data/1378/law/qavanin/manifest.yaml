@@ -1,0 +1,236 @@
+schema_version: 1
+fiscal_year: 1378
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1378-qavanin-17489870563809485017
+  source_id: '17489870563809485017'
+  title: قانون الحاق يك جزء به بند ( الف ) تبصره ( 2 ) قانون بودجه سال 1378 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1378-08-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85256'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17489870563809485017
+  path: 17489870563809485017/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17489870563809485017
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 50717
+  sha256: 482f7e8a9847b489f0935884a6fcc5319e367f8dbc3ef84bec75f32cec2c83dd
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1378-qavanin-17489870563809485017
+  source_id: '17489870563809485017'
+  title: قانون الحاق يك جزء به بند ( الف ) تبصره ( 2 ) قانون بودجه سال 1378 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1378-08-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85256'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17489870563809485017
+  path: 17489870563809485017/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17489870563809485017
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 41720
+  sha256: cf9b357516c2d79313ec0e157794878b3974a066295214c107771f1e4294a944
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 3
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1378-qavanin-17489870563809485017
+  source_id: '17489870563809485017'
+  title: قانون الحاق يك جزء به بند ( الف ) تبصره ( 2 ) قانون بودجه سال 1378 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1378-08-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85256'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17489870563809485017
+  path: 17489870563809485017/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/85256.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 44606
+  sha256: 672a7bd483fffc4e73efd343ef62c991c5b7cda3eff97cb209a06537f37f280c
+  pdf_pages: 3
+  scan_page: null
+  archive_path: qavanin/17489870563809485017/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1378-qavanin-17489870563809485017
+  source_id: '17489870563809485017'
+  title: قانون الحاق يك جزء به بند ( الف ) تبصره ( 2 ) قانون بودجه سال 1378 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1378-08-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85256'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17489870563809485017
+  path: 17489870563809485017/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17489870563809485017
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 27061
+  sha256: 67ecc8c5cab4f0f474c540cfec8b1e0c499af426f9455a45572c59c4c5dbd845
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/17489870563809485017/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1378-law
+  source_id: '4263625655320850818'
+  title: قانون بودجه سال 1378 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4263625655320850818
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4263625655320850818
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 1258401
+  sha256: 8d9a5ff0ad5ff6cce0c180377539d7457f7c64a36d7ee7e465da8a9017a46858
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1377-11-13'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84568'
+  path: 4263625655320850818/gazette-scans.zip
+  bundle_pages: 25
+  bundle_manifest: manifest.yaml
+- path: 4263625655320850818/letter-scans.zip
+  document_id: ir-budget-1378-law
+  source_id: '4263625655320850818'
+  title: قانون بودجه سال 1378 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4263625655320850818
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4263625655320850818
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 11674
+  sha256: 5c2c1dcf970049241d44f58278a2c5994b4103a9234b03a8c9a648dd403f5eec
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1377-11-13'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84568'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 4263625655320850818/original.html
+  document_id: ir-budget-1378-law
+  source_id: '4263625655320850818'
+  title: قانون بودجه سال 1378 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4263625655320850818
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4263625655320850818
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 491187
+  sha256: 6570d4ac862e364ee5f46796284204d5c5837f5575ac6a7f28e514b9aaf11ebd
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1377-11-13'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84568'
+  archive_path: qavanin/4263625655320850818/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 7850413011880391884/gazette.pdf
+  document_id: ir-budget-1378-qavanin-7850413011880391884
+  source_id: '7850413011880391884'
+  title: قانون اصلاح قانون بودجه سال 1378 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/85349.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7850413011880391884
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 115532
+  sha256: c693f21f585ccb6004a30c4b205f91657d924f4db5fd4abcb40a811c454e8fb6
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1378-11-03'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85349'
+  archive_path: qavanin/7850413011880391884/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 7850413011880391884/original.html
+  document_id: ir-budget-1378-qavanin-7850413011880391884
+  source_id: '7850413011880391884'
+  title: قانون اصلاح قانون بودجه سال 1378 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7850413011880391884
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7850413011880391884
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 30565
+  sha256: 1d92858d743c6dda5c27cbb272052a9f693033e3426a7bd3326f35157d4b54f6
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1378-11-03'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85349'
+  archive_path: qavanin/7850413011880391884/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: false

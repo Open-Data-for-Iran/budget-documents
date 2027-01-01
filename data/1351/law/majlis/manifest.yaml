@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1351
+kind: law
+source: majlis
+files:
+- path: 96883/extracted.html
+  document_id: ir-budget-1351-supplement
+  source_id: '96883'
+  title: قانون متمم بودجه سال ۱۳۵۱ کل کشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/96883
+  source_page: https://rc.majlis.ir/fa/law/show/96883
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 15858
+  sha256: 90a745a187da2a3f146eb4eba33f680f6a12818cc82049f6b9682d6ceb68f426
+  pdf_pages: null
+  archive_path: majlis/96883/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

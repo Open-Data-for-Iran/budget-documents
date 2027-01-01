@@ -1,0 +1,107 @@
+schema_version: 1
+fiscal_year: 1304
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1304-qavanin-1118203825647002951
+  source_id: '1118203825647002951'
+  title: تصويب بودجه مملكتي
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1304-05-03'
+  authority: هيات وزيران
+  qavanin_document_id: '191533'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1118203825647002951
+  path: 1118203825647002951/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1118203825647002951
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 27647
+  sha256: 6c623bbeb6420e06473f793e266cfa0bf9b43cad9b9fc6c023afffb78e0a6ebb
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1304-qavanin-1118203825647002951
+  source_id: '1118203825647002951'
+  title: تصويب بودجه مملكتي
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1304-05-03'
+  authority: هيات وزيران
+  qavanin_document_id: '191533'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1118203825647002951
+  path: 1118203825647002951/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/191533.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 32463
+  sha256: 167545520f6fa7d42aa8b72329281d9dc2d528ed8f618a61182cd9728d854172
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/1118203825647002951/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1304-qavanin-1118203825647002951
+  source_id: '1118203825647002951'
+  title: تصويب بودجه مملكتي
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1304-05-03'
+  authority: هيات وزيران
+  qavanin_document_id: '191533'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1118203825647002951
+  path: 1118203825647002951/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1118203825647002951
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23063
+  sha256: c1d1960acda3678afcd034606379a10f922431e67b17ae4794b17a5fa2f86d21
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/1118203825647002951/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 4695551137910309055/original.html
+  document_id: ir-budget-1304-law
+  source_id: '4695551137910309055'
+  title: ‌قانون بودجه سنه 1304 مملكتي ‌
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4695551137910309055
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4695551137910309055
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 83918
+  sha256: 6f7139bffeb65dc1e2954b73fb8c7988e1837101c9891a9e0dab6ccca1a4ba7a
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1304-11-21'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115940'
+  archive_path: qavanin/4695551137910309055/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

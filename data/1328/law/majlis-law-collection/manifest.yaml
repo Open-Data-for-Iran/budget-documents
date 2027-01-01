@@ -1,0 +1,34 @@
+schema_version: 1
+fiscal_year: 1328
+kind: law
+source: majlis-law-collection
+files:
+- path: 1328-annual-law-scan-scan1328/document.pdf
+  document_id: ir-budget-1328-law
+  source_id: 1328-annual-law-scan-scan1328
+  title: Majlis_Melli_15.pdf, PDF pp. 401–427
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_15.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: law_book_excerpt
+  format: pdf
+  bytes: 1212727
+  sha256: 73d84a539e615922839d31d9e6875efda5fd9dd746cf0eef2d05c6e71f724abe
+  pdf_pages: 27
+  archive_path: mashruteh/1328-annual-law-scan-scan1328/document.pdf
+  availability_evidence: Full parent PDF now archived in Khazen; excerpt-to-parent page correspondence verified.
+  scan_page: null
+  parent_pdf_filename: Majlis_Melli_15.pdf
+  parent_pdf_url: https://mashruteh.org/wiki/images/a/a4/Majlis_Melli_15.pdf
+  parent_pdf_sha256: 4c7f8b3fff8d3e4c73cb28a2ffc34000875760a5a39a22fe03d2c47a37d7c6a5
+  parent_pdf_pages: 401-427
+  parent_page_verification: All specified physical PDF pages match the archived parent rendered at 36 dpi grayscale (same
+    dimensions and pixels); page ranges are 1-based inclusive.
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/a/a4/Majlis_Melli_15.pdf

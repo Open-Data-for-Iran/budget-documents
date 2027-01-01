@@ -1,0 +1,47 @@
+schema_version: 1
+fiscal_year: 1362
+kind: law
+source: majlis
+files:
+- path: 90683/extracted.html
+  document_id: ir-budget-1362-law
+  source_id: '90683'
+  title: قانون بودجه سال ۱۳۶۲ کل کشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/90683
+  source_page: https://rc.majlis.ir/fa/law/show/90683
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 133793
+  sha256: ac730f3bfa39f2e0114a8d7298c1c6e7bbfb490b5010e697f757c181aebb01d1
+  pdf_pages: null
+  archive_path: majlis/90683/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false
+- path: 90862/extracted.html
+  document_id: ir-budget-1362-supplement
+  source_id: '90862'
+  title: قانون متمم بودجه سال ۱۳۶۲ کل کشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/90862
+  source_page: https://rc.majlis.ir/fa/law/show/90862
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2247
+  sha256: 46f48f8b7e7fcbe22e62aef6e70fdf907a158a845df2ee7be1e01b2d8b3a65d2
+  pdf_pages: null
+  archive_path: majlis/90862/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

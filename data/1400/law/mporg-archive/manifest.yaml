@@ -1,0 +1,53 @@
+schema_version: 1
+fiscal_year: 1400
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD 1400_P1.pdf
+  document_id: ir-budget-1400-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1400-gbud-1400-p1
+  title: قانون بودجه سال 1400 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2102766
+  sha256: 2206378fb5fe1dbef2b0714e588b1693071fd5c27f6a9c178ea2e7fbd4fb02df
+  pdf_pages: 266
+  archive_path: mporg-library/1400-gbud-1400-p1/GBUD 1400_P1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main/document.pdf
+  document_id: ir-budget-1400-law
+  source_id: 1400-law-datahub
+  title: قانون بودجه سال 1400 کل کشور - ماده واحده
+  document_type: budget_law
+  category: Law and main budget tables
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 3067473
+  sha256: 6c65a9ad08abf49a573373662b6a1247091090f4a94b4fa7578571193fa6fd38
+  pdf_pages: 426
+  archive_path: irdatahub/1400-law-datahub/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1400-gbud-1400-madeh-vahedeh, SHA-256 72322aaea1f8ac50be7d0ddb5c915998241f265196d01e173336410fe7a584b9.
+    All 422 library pages align to public pages 3-424 with grid MAE <=1; public counterpart is longer and includes original
+    covers. Grouped under mporg-archive as a PBO-origin publication; the acquisition mirror is recorded separately, and the
+    original MPORG URL/history is not verified.
+  retrieval_source: irdatahub
+  retrieval_url: https://files.irdatahub.com/BUDGET/1400/BUDGET-1400.pdf

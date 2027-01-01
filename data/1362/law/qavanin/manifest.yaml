@@ -1,0 +1,134 @@
+schema_version: 1
+fiscal_year: 1362
+kind: law
+source: qavanin
+files:
+- path: 15806678759655421065/gazette.pdf
+  document_id: ir-budget-1362-supplement
+  source_id: '15806678759655421065'
+  title: قانون متمم بودجه سال 1362 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/111833.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15806678759655421065
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 39733
+  sha256: dab0d7cbbdc07abd76b64127b4388bdf62ae3d6b75131b4bc840dc7b40598251
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1362-12-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '111833'
+  archive_path: qavanin/15806678759655421065/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 15806678759655421065/original.html
+  document_id: ir-budget-1362-supplement
+  source_id: '15806678759655421065'
+  title: قانون متمم بودجه سال 1362 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15806678759655421065
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15806678759655421065
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 32344
+  sha256: 9be29b6b63acd4916dd534bbb5a961d0d8245a64fc65830bcc0edb81fd88909d
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1362-12-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '111833'
+  archive_path: qavanin/15806678759655421065/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1362-law
+  source_id: '16359543413699363050'
+  title: قانون بودجه سال 1362 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=16359543413699363050
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16359543413699363050
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 602550
+  sha256: b2ab2a018e7f56d7f90452ef1f05c7a8553a3f2ed88f7faff1a6a350b516e5ff
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1361-12-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83601'
+  path: 16359543413699363050/gazette-scans.zip
+  bundle_pages: 12
+  bundle_manifest: manifest.yaml
+- path: 16359543413699363050/letter-scans.zip
+  document_id: ir-budget-1362-law
+  source_id: '16359543413699363050'
+  title: قانون بودجه سال 1362 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=16359543413699363050
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16359543413699363050
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 44343
+  sha256: 016b1e365ac4f867cd45ee5777f122435b8124c6283039d3e1103ef3eca48533
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1361-12-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83601'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 16359543413699363050/original.html
+  document_id: ir-budget-1362-law
+  source_id: '16359543413699363050'
+  title: قانون بودجه سال 1362 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=16359543413699363050
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16359543413699363050
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 340363
+  sha256: c378ad53de43e53cf04543b38ff5a31458398d4f8d527e4888e5bc8c8abfc98a
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1361-12-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83601'
+  archive_path: qavanin/16359543413699363050/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

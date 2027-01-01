@@ -1,0 +1,29 @@
+schema_version: 1
+fiscal_year: 1349
+kind: law
+source: majlis-law-collection
+files:
+- path: 1349-annual-law-scan-majlis-melli-22-vol-9/document.pdf
+  document_id: ir-budget-1349-law
+  source_id: 1349-annual-law-scan-majlis-melli-22-vol-9
+  title: قانون بودجه ۱۳۴۹ کل کشور
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_22_Vol_9.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 49445815
+  sha256: 07169bfb0708941a224bfadb852cf8577be78606fc33927c9abd50b8e2ffb373
+  pdf_pages: 368
+  archive_path: wikimedia/1349-annual-law-scan-majlis-melli-22-vol-9/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/9/91/Majlis_Melli_22_Vol_9.pdf

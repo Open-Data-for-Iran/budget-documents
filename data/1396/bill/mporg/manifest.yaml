@@ -1,0 +1,108 @@
+schema_version: 1
+fiscal_year: 1396
+kind: bill
+source: mporg
+files:
+- path: 090d1f85-8f30-41e2-a3b6-487cc11f6d21/original.pdf
+  document_id: ir-budget-1396-bill-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 090d1f85-8f30-41e2-a3b6-487cc11f6d21
+  title: 'لایحه بودجه سال 1396 کل کشور — پیوست شماره دو: درآمدها و واگذاری دارایی‌های سرمایه‌ای و مالی'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=090d1f85-8f30-41e2-a3b6-487cc11f6d21
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 6453172
+  sha256: 08efd0dd27f31c8b521b98fd15e9d003f00de9a2f613f0555b0a46eaf3462ead
+  pdf_pages: 244
+  archive_path: mporg/090d1f85-8f30-41e2-a3b6-487cc11f6d21/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20161207155253id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501
+- path: 4fff0fae-4939-4f03-927a-00546f1cdc4c/original.pdf
+  document_id: ir-budget-1396-bill
+  source_id: 4fff0fae-4939-4f03-927a-00546f1cdc4c
+  title: لایحه بودجه سال 1396 کل کشور — ماده واحده و جداول کلان منابع و مصارف بودجه
+  document_type: budget_bill
+  category: Bill
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=4fff0fae-4939-4f03-927a-00546f1cdc4c
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 6968963
+  sha256: 2ef2a7837c3cab6f5ba50df6862132c8fd51b7d12e93fcdb380175ae90e4b59b
+  pdf_pages: 250
+  archive_path: mporg/4fff0fae-4939-4f03-927a-00546f1cdc4c/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20161207155253id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501
+- path: 698c98e6-743d-49ad-8885-d23ccf2d1448/original.pdf
+  document_id: ir-budget-1396-bill-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 698c98e6-743d-49ad-8885-d23ccf2d1448
+  title: 'لایحه بودجه سال 1396 کل کشور — پیوست شماره یک: اعتبار طرح‌های تملک دارایی‌های سرمایه‌ای'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=698c98e6-743d-49ad-8885-d23ccf2d1448
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 7203530
+  sha256: 85926502ec65133e5f91ef5843007cb2660b3410fc20e458f175e0132ef96f4c
+  pdf_pages: 296
+  archive_path: mporg/698c98e6-743d-49ad-8885-d23ccf2d1448/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20161207155253id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501
+- path: d6e494e0-dc1c-451d-8d50-a325ea5e6a9e/original.pdf
+  document_id: ir-budget-1396-bill-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  source_id: d6e494e0-dc1c-451d-8d50-a325ea5e6a9e
+  title: 'لایحه بودجه سال 1396 کل کشور — پیوست شماره چهار: اعتبارات هزینه‌ای و تملک دارایی‌های سرمایه‌ای بر حسب برنامه و فعالیت'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=d6e494e0-dc1c-451d-8d50-a325ea5e6a9e
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 11455546
+  sha256: af69ba7afa67a48e4f943d70698fcdae6a3d33125b64ee45f4ba917370a50ac9
+  pdf_pages: 1118
+  archive_path: mporg/d6e494e0-dc1c-451d-8d50-a325ea5e6a9e/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20161207155253id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501
+- path: eac72e82-57d6-4c9c-86e4-a62a7dff9e58/original.pdf
+  document_id: ir-budget-1396-bill-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: eac72e82-57d6-4c9c-86e4-a62a7dff9e58
+  title: 'لایحه بودجه سال 1396 کل کشور — پیوست شماره سه: بودجه شرکت‌های دولتی، بانک‌ها و مؤسسات انتفاعی وابسته به دولت'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=eac72e82-57d6-4c9c-86e4-a62a7dff9e58
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 6314374
+  sha256: 65d6dc260bbc4ab12991187edaabbaa71263b8c7f415d5a806e7e30a8aba9891
+  pdf_pages: 80
+  archive_path: mporg/eac72e82-57d6-4c9c-86e4-a62a7dff9e58/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20161207155253id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=53c97db7-9f2d-4017-ac5d-82d072ee5501

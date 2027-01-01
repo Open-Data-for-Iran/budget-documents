@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1357
+kind: law
+source: mashruteh
+files:
+- path: 1357-annual-law-text-roy2537/extracted.html
+  document_id: ir-budget-1357-law
+  source_id: 1357-annual-law-text-roy2537
+  title: قانون بودجه سال ۲۵۳۷ کل کشور - مشروطه
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://mashruteh.info/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D9%88%D8%AF%D8%AC%D9%87_%D8%B3%D8%A7%D9%84_%DB%B2%DB%B5%DB%B3%DB%B7_%DA%A9%D9%84_%DA%A9%D8%B4%D9%88%D8%B1
+  source_page: https://mashruteh.info/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D9%88%D8%AF%D8%AC%D9%87_%D8%B3%D8%A7%D9%84_%DB%B2%DB%B5%DB%B3%DB%B7_%DA%A9%D9%84_%DA%A9%D8%B4%D9%88%D8%B1
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 46849
+  sha256: 65117a300735ea6b5df957e7f8f87ed9d04eb138ed17972f41055770930fa2b5
+  pdf_pages: null
+  archive_path: mashruteh/1357-annual-law-text-roy2537/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

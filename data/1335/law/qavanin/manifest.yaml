@@ -1,0 +1,81 @@
+schema_version: 1
+fiscal_year: 1335
+kind: law
+source: qavanin
+files:
+- path: 13519344584369141001/gazette-scans.zip
+  document_id: ir-budget-1335-law
+  source_id: '13519344584369141001'
+  title: قانون بودجه سال 1335 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=13519344584369141001
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13519344584369141001
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 254202
+  sha256: c2ca839f27dc7a746b786be8faaed2544df3145b845c8d32c4c0632280a075f3
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1335-01-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113426'
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- path: 13519344584369141001/gazette.pdf
+  document_id: ir-budget-1335-law
+  source_id: '13519344584369141001'
+  title: قانون بودجه سال 1335 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/113426.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13519344584369141001
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 317009
+  sha256: 956a9aaae7f64812a3743233fa0b4643e7d2d130d0989f19639a3ece106decce
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1335-01-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113426'
+  archive_path: qavanin/13519344584369141001/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 13519344584369141001/original.html
+  document_id: ir-budget-1335-law
+  source_id: '13519344584369141001'
+  title: قانون بودجه سال 1335 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=13519344584369141001
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13519344584369141001
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 87204
+  sha256: c95eb52c5cc78dcdf62ccce0caa2d1b408f2aceba1b0626619745018cc5297af
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1335-01-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113426'
+  archive_path: qavanin/13519344584369141001/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

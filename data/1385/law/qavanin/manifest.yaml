@@ -1,0 +1,240 @@
+schema_version: 1
+fiscal_year: 1385
+kind: law
+source: qavanin
+files:
+- path: 14793373827502442390/letter.pdf
+  document_id: ir-budget-1385-qavanin-14793373827502442390
+  source_id: '14793373827502442390'
+  title: قانون اصلاح قانون بودجه سال 1385كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/116782.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14793373827502442390
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 31430
+  sha256: 8a5277c8f6be722573a999111b00cdbad8f1ac6e604da0c8633a1e6775bedfb7
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1385-12-12'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '116782'
+  archive_path: qavanin/14793373827502442390/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 14793373827502442390/original.html
+  document_id: ir-budget-1385-qavanin-14793373827502442390
+  source_id: '14793373827502442390'
+  title: قانون اصلاح قانون بودجه سال 1385كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14793373827502442390
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14793373827502442390
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 32520
+  sha256: 48169927d4710821377c0c98db5efa81d4051d82a00d4688d443471e17170905
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1385-12-12'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '116782'
+  archive_path: qavanin/14793373827502442390/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1385-qavanin-18056896342601951682
+  source_id: '18056896342601951682'
+  title: قانون الحاق يك تبصره به قانون اصلاح جداول شماره (4) و (8) قانون برنامه چهارم توسعه اقتصادي، اجتماعي و فرهنگي جمهوري
+    اسلامي ايران و قانون بودجه سال 1385 كل كشور به منظور اختصاص دو درصد (2%) از درآمد حاصل از صادرات نفت خام و گاز طبيعي به
+    استانهاي نفت خيز و گازخيز و شهرستانها و بخشهاي محروم كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1386-09-21'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '36082'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18056896342601951682
+  path: 18056896342601951682/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=18056896342601951682
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 23512
+  sha256: 96ce66ac38f65a53a08e395f55978b24aaa57336e25c9e699a3303618c1aab6c
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1385-qavanin-18056896342601951682
+  source_id: '18056896342601951682'
+  title: قانون الحاق يك تبصره به قانون اصلاح جداول شماره (4) و (8) قانون برنامه چهارم توسعه اقتصادي، اجتماعي و فرهنگي جمهوري
+    اسلامي ايران و قانون بودجه سال 1385 كل كشور به منظور اختصاص دو درصد (2%) از درآمد حاصل از صادرات نفت خام و گاز طبيعي به
+    استانهاي نفت خيز و گازخيز و شهرستانها و بخشهاي محروم كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1386-09-21'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '36082'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18056896342601951682
+  path: 18056896342601951682/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=18056896342601951682
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 147893
+  sha256: c7aeefe4801fe3a5a2a8b9a58d97ca4e5ab0d22cba257b35dbf6a55c05d63184
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 3
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1385-qavanin-18056896342601951682
+  source_id: '18056896342601951682'
+  title: قانون الحاق يك تبصره به قانون اصلاح جداول شماره (4) و (8) قانون برنامه چهارم توسعه اقتصادي، اجتماعي و فرهنگي جمهوري
+    اسلامي ايران و قانون بودجه سال 1385 كل كشور به منظور اختصاص دو درصد (2%) از درآمد حاصل از صادرات نفت خام و گاز طبيعي به
+    استانهاي نفت خيز و گازخيز و شهرستانها و بخشهاي محروم كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1386-09-21'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '36082'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18056896342601951682
+  path: 18056896342601951682/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/36082.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 153203
+  sha256: fa1c521bdf08a1396faa5bdab761d1ed2a9e836d6c3d1a2fb6e4b900a09f5605
+  pdf_pages: 3
+  scan_page: null
+  archive_path: qavanin/18056896342601951682/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1385-qavanin-18056896342601951682
+  source_id: '18056896342601951682'
+  title: قانون الحاق يك تبصره به قانون اصلاح جداول شماره (4) و (8) قانون برنامه چهارم توسعه اقتصادي، اجتماعي و فرهنگي جمهوري
+    اسلامي ايران و قانون بودجه سال 1385 كل كشور به منظور اختصاص دو درصد (2%) از درآمد حاصل از صادرات نفت خام و گاز طبيعي به
+    استانهاي نفت خيز و گازخيز و شهرستانها و بخشهاي محروم كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1386-09-21'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '36082'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18056896342601951682
+  path: 18056896342601951682/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=18056896342601951682
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 30111
+  sha256: a7dd028f82374e6c359e6de6796dd0518c660055dd1c48684c561708c176c956
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/18056896342601951682/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 8520229257304361610/gazette-scans.zip
+  document_id: ir-budget-1385-law
+  source_id: '8520229257304361610'
+  title: قانون بودجه سال 1385 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8520229257304361610
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8520229257304361610
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 1051524
+  sha256: 256eb3cbae7f7b5178f67a23bdd9ac3155ae40888e19fe31f4e933d4aae0ad36
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1384-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '87759'
+  bundle_pages: 21
+  bundle_manifest: manifest.yaml
+- path: 8520229257304361610/gazette.pdf
+  document_id: ir-budget-1385-law
+  source_id: '8520229257304361610'
+  title: قانون بودجه سال 1385 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/87759.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8520229257304361610
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 1231119
+  sha256: 37f409412ec771ae3aba6d7858963111cc5c93710e45feb78f4a3d0c1c8c780b
+  pdf_pages: 21
+  scan_page: null
+  approved_on: '1384-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '87759'
+  archive_path: qavanin/8520229257304361610/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 8520229257304361610/original.html
+  document_id: ir-budget-1385-law
+  source_id: '8520229257304361610'
+  title: قانون بودجه سال 1385 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8520229257304361610
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8520229257304361610
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 412953
+  sha256: 9345ffe0c00ad9b57acc6e76bb0beef54871dee18001242a8e1da7821b43bd14
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1384-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '87759'
+  archive_path: qavanin/8520229257304361610/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

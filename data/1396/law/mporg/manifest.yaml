@@ -1,0 +1,24 @@
+schema_version: 1
+fiscal_year: 1396
+kind: law
+source: mporg
+files:
+- path: 1f90f363-73d1-440c-9653-15bab4060039/original.pdf
+  document_id: ir-budget-1396-law
+  source_id: 1f90f363-73d1-440c-9653-15bab4060039
+  title: قانون بودجه سال ۱۳۹۶ کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=1f90f363-73d1-440c-9653-15bab4060039
+  source_page: https://mporg.ir/85ac77c8-d7dd-4bd9-a42a-a650c897b58f/wid/22efdbe0-1e84-433f-95f3-0ac4d8d137d4/id/eab409bb-5ce9-488c-ac36-c18b5b7c6300/
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 2460671
+  sha256: 2ad7b51250fbd56dfb6ee4cbe71f6aa76c651d9bc08cb7e5d9240f165f243680
+  pdf_pages: 104
+  archive_path: mporg/1f90f363-73d1-440c-9653-15bab4060039/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20190825211403id_/https://mporg.ir/85ac77c8-d7dd-4bd9-a42a-a650c897b58f/wid/22efdbe0-1e84-433f-95f3-0ac4d8d137d4/id/eab409bb-5ce9-488c-ac36-c18b5b7c6300/

@@ -1,0 +1,179 @@
+schema_version: 1
+fiscal_year: 1398
+kind: law
+source: mporg
+files:
+- path: 0bd5201c-507b-4e77-b83f-5e008f95cf4c/original.pdf
+  document_id: ir-budget-1398-law
+  source_id: 0bd5201c-507b-4e77-b83f-5e008f95cf4c
+  title: قانون بودجه سال ۱۳۹۸ کل کشور — ماده واحده و جداول کلان منابع و مصارف بودجه
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=0bd5201c-507b-4e77-b83f-5e008f95cf4c
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 2668796
+  sha256: f687416717b2b4905b7761a566c010cbf5440a5bca5d09509a6af25ae5419359
+  pdf_pages: 376
+  archive_path: mporg/0bd5201c-507b-4e77-b83f-5e008f95cf4c/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: 0d17e028-8199-485d-b457-85edfd00211c/original.pdf
+  document_id: ir-budget-1398-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 0d17e028-8199-485d-b457-85edfd00211c
+  title: 'قانون بودجه سال ۱۳۹۸ کل کشور — پیوست شماره یک: اعتبار طرح‌های تملک دارایی‌های سرمایه‌ای'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=0d17e028-8199-485d-b457-85edfd00211c
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 2204612
+  sha256: 14501300b3c77da9f80e002b512594d33505a966cdc5cbb8fe6031a55a256692
+  pdf_pages: 279
+  archive_path: mporg/0d17e028-8199-485d-b457-85edfd00211c/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: 369c62e2-974d-4315-b232-7603c460277d/original.pdf
+  document_id: ir-budget-1398-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 369c62e2-974d-4315-b232-7603c460277d
+  title: 'قانون بودجه سال ۱۳۹۸ کل کشور — پیوست شماره دو: درآمدها و واگذاری دارایی‌های سرمایه‌ای و مالی'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=369c62e2-974d-4315-b232-7603c460277d
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 3289459
+  sha256: e539c5bcbb27503bf8d7ad89970c6966f6155e05af5a599fb5fbf870065d0a27
+  pdf_pages: 372
+  archive_path: mporg/369c62e2-974d-4315-b232-7603c460277d/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: 60c61c8e-626b-4645-89eb-6fe9874219d2/original.pdf
+  document_id: ir-budget-1398-law-annex-4-part-1
+  annex_number: 4
+  parent_document_id: ir-budget-1398-law-annex-4
+  part_number: 1
+  annex_number_source: raw_metadata
+  source_id: 60c61c8e-626b-4645-89eb-6fe9874219d2
+  title: 'قانون بودجه سال ۱۳۹۸ کل کشور — پیوست شماره چهار (بخش اول): اعتبارات هزینه‌ای دستگاه‌های اجرایی بر حسب برنامه، فعالیت
+    و بهای تمام شده'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=60c61c8e-626b-4645-89eb-6fe9874219d2
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 26127845
+  sha256: 6cd7c620a1ef8f4985ee61179699c1d4c560438ce3c3ee2208784c90ae87e5b1
+  pdf_pages: 496
+  archive_path: mporg/60c61c8e-626b-4645-89eb-6fe9874219d2/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: 6e85a59e-2278-4afd-abe3-4ba0d0026467/original.pdf
+  document_id: ir-budget-1398-law
+  source_id: 6e85a59e-2278-4afd-abe3-4ba0d0026467
+  title: قانون بودجه سال ۱۳۹۸ کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=6e85a59e-2278-4afd-abe3-4ba0d0026467
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=27db527b-4594-4685-a895-5216ef15202f
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 7218572
+  sha256: 6df0cf3a5b4922f0397e4eb8ca7b18853e13830bea88c33ab5f462cc83b48ad0
+  pdf_pages: 130
+  archive_path: mporg/6e85a59e-2278-4afd-abe3-4ba0d0026467/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20191024013050id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=27db527b-4594-4685-a895-5216ef15202f
+- path: a30923bb-c65d-4fe8-8653-f0eeaeb1fffc/original.pdf
+  document_id: ir-budget-1398-law
+  source_id: a30923bb-c65d-4fe8-8653-f0eeaeb1fffc
+  title: قانون بودجه سال ۱۳۹۸ کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=a30923bb-c65d-4fe8-8653-f0eeaeb1fffc
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=4943b8a7-8336-411e-af26-36afb3bb5ce0&t=0
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 2804261
+  sha256: 9924827af71f0f38c69b798be6c3dd5f240aa39e4a4159e0122902b82c40d2e0
+  pdf_pages: 130
+  archive_path: mporg/a30923bb-c65d-4fe8-8653-f0eeaeb1fffc/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20191115201824id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=4943b8a7-8336-411e-af26-36afb3bb5ce0&t=0
+- path: bae78b7d-47e6-4cc3-a326-ae2533dab52d/original.pdf
+  document_id: ir-budget-1398-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: bae78b7d-47e6-4cc3-a326-ae2533dab52d
+  title: 'قانون بودجه سال ۱۳۹۸ کل کشور — پیوست شماره سه: بودجه شرکت‌های دولتی، بانک‌ها و مؤسسات انتفاعی وابسته به دولت'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=bae78b7d-47e6-4cc3-a326-ae2533dab52d
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 12064821
+  sha256: bc6cf03048b8b89c6592b244aff4ff78b60b2e2bbf7e6dd9e2ea8cf05c3aab26
+  pdf_pages: 218
+  archive_path: mporg/bae78b7d-47e6-4cc3-a326-ae2533dab52d/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: d5396e89-e08b-479c-8cc9-8168d6525b79/original.pdf
+  document_id: ir-budget-1398-law-annex-4-part-2
+  annex_number: 4
+  parent_document_id: ir-budget-1398-law-annex-4
+  part_number: 2
+  annex_number_source: raw_metadata
+  source_id: d5396e89-e08b-479c-8cc9-8168d6525b79
+  title: 'قانون بودجه سال ۱۳۹۸ کل کشور — پیوست شماره چهار (بخش دوم): اعتبارات هزینه‌ای دستگاه‌های اجرایی بر حسب برنامه، فعالیت
+    و بهای تمام شده'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=d5396e89-e08b-479c-8cc9-8168d6525b79
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 26258438
+  sha256: 8c5ff81a8e3ef2e3918c3b3a98a388ca56e077b4b5a7826da661569c5527702d
+  pdf_pages: 464
+  archive_path: mporg/d5396e89-e08b-479c-8cc9-8168d6525b79/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)

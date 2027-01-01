@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1359
+kind: law
+source: majlis
+files:
+- path: 98864/extracted.html
+  document_id: ir-budget-1359-law
+  source_id: '98864'
+  title: قانون بودجه سال ۱۳۵۹
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/98864
+  source_page: https://rc.majlis.ir/fa/law/show/98864
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 53146
+  sha256: 4935b1900dca32b3a810675791d07b1dc82ba29104e65160484099c5686365cc
+  pdf_pages: null
+  archive_path: majlis/98864/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

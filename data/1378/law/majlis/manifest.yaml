@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1378
+kind: law
+source: majlis
+files:
+- path: 93265/extracted.html
+  document_id: ir-budget-1378-qavanin-7850413011880391884
+  source_id: '93265'
+  title: قانون اصلاح قانون بودجه سال ۱۳۷۸ کل کشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/93265
+  source_page: https://rc.majlis.ir/fa/law/show/93265
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 6233
+  sha256: 0c6e7226ef077327bc2b4a7a4fb40ef9c91b6d9c16b02b170d74552610ff77e9
+  pdf_pages: null
+  archive_path: majlis/93265/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

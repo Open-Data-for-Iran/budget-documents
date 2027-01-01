@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1312
+kind: law
+source: qavanin
+files:
+- path: 11890841635610693504/gazette.pdf
+  document_id: ir-budget-1312-supplement
+  source_id: '11890841635610693504'
+  title: قانون متمم بودجه سال 312 [1312]مملكتي
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112052.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11890841635610693504
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 370397
+  sha256: b977e1336dd845d8ee85c5373ee2630ae2ecb5215bc80de968ff598f140afb58
+  pdf_pages: 6
+  scan_page: null
+  approved_on: '1312-03-04'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112052'
+  archive_path: qavanin/11890841635610693504/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 11890841635610693504/original.html
+  document_id: ir-budget-1312-supplement
+  source_id: '11890841635610693504'
+  title: قانون متمم بودجه سال 312 [1312]مملكتي
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11890841635610693504
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11890841635610693504
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 78604
+  sha256: 929c0f9d79f1dab893f68eda059a02cb1522f088fa8c6360ed3e3d8fce3b6a3b
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1312-03-04'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112052'
+  archive_path: qavanin/11890841635610693504/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 6082983330313530785/gazette-scans.zip
+  document_id: ir-budget-1312-law
+  source_id: '6082983330313530785'
+  title: قانون بودجه سال 1312 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6082983330313530785
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6082983330313530785
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 251108
+  sha256: 914e3f77656fd2c078d1796661dd81f1573b68a41a5b8ccb7da9298d31bb9367
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1312-02-02'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112043'
+  bundle_pages: 7
+  bundle_manifest: manifest.yaml
+- path: 6082983330313530785/gazette.pdf
+  document_id: ir-budget-1312-law
+  source_id: '6082983330313530785'
+  title: قانون بودجه سال 1312 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112043.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6082983330313530785
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 281214
+  sha256: c5abd40339d715f607b7a38da407e4d575eea2498a61926ac591ef7b1c30b423
+  pdf_pages: 7
+  scan_page: null
+  approved_on: '1312-02-02'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112043'
+  archive_path: qavanin/6082983330313530785/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 6082983330313530785/original.html
+  document_id: ir-budget-1312-law
+  source_id: '6082983330313530785'
+  title: قانون بودجه سال 1312 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6082983330313530785
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6082983330313530785
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 92592
+  sha256: 692609bfff9ad3493f1a18dede252dba6ec0f8b9ca138f6733ebe0dc5d003a3d
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1312-02-02'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112043'
+  archive_path: qavanin/6082983330313530785/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

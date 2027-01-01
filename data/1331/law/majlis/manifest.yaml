@@ -1,0 +1,89 @@
+schema_version: 1
+fiscal_year: 1331
+kind: law
+source: majlis
+files:
+- path: 94335/extracted.html
+  document_id: ir-budget-1331-majlis-94335
+  source_id: '94335'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت تیر ماه ۱۳۳۱
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94335
+  source_page: https://rc.majlis.ir/fa/law/show/94335
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1543
+  sha256: 0d676b05369eb04cdbcb32acf6aff668ae5de90d23e8e5695cd65b3d12ec8a3d
+  pdf_pages: null
+  archive_path: majlis/94335/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94336/extracted.html
+  document_id: ir-budget-1331-majlis-94336
+  source_id: '94336'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت مهر ماه ۱۳۳۱
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94336
+  source_page: https://rc.majlis.ir/fa/law/show/94336
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1590
+  sha256: 8cae5c017460fd0130cbeb2944415c3f0e72a5e04595e9f4e5925d50a47fbdb4
+  pdf_pages: null
+  archive_path: majlis/94336/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94337/extracted.html
+  document_id: ir-budget-1331-majlis-94337
+  source_id: '94337'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت آبان ماه ۱۳۳۱
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94337
+  source_page: https://rc.majlis.ir/fa/law/show/94337
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1670
+  sha256: 9aea6ea2a702cdeec1a9da6cfa51ee5e766091cd7abde20683df32d0adc3f9ee
+  pdf_pages: null
+  archive_path: majlis/94337/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94338/extracted.html
+  document_id: ir-budget-1331-majlis-94338
+  source_id: '94338'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت آذر ماه ۱۳۳۱
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94338
+  source_page: https://rc.majlis.ir/fa/law/show/94338
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1556
+  sha256: 6187f3376e3894d887493f38d83f7398be804094442b2bd40587014ae808b756
+  pdf_pages: null
+  archive_path: majlis/94338/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true

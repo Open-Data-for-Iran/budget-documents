@@ -1,0 +1,98 @@
+schema_version: 1
+fiscal_year: 1401
+kind: law
+source: mporg
+files:
+- source_id: bdfac604-3a79-4ff1-8b41-94eb217caca4
+  document_id: ir-budget-1401-law
+  title: قانون بودجه سال ۱۴۰۱ کل کشور (متن ابلاغی مجلس، همراه نامه ابلاغ)
+  document_type: budget_law
+  category: Signed law text (not full tables and annexes)
+  scope: National
+  edition: MPORG website, signed Majlis transmission
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=bdfac604-3a79-4ff1-8b41-94eb217caca4
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=2db0bc40-cbb9-454f-99e9-204ef800dc89
+  approved_on: '1400-12-25'
+  authority: Islamic Consultative Assembly
+  acquisition: direct portal download 2027-01-01
+  path: bdfac604-3a79-4ff1-8b41-94eb217caca4/original.pdf
+  format: pdf
+  role: publication
+  sha256: 34a54f6b6643a0e0470cccad87b27d9fd5429443279194f13e4d9ee6c22db385
+  bytes: 5937394
+  pdf_pages: 112
+  archive_path: mporg/bdfac604-3a79-4ff1-8b41-94eb217caca4/original.pdf
+  availability_evidence: Live official MPORG file, linked from current Qom provincial organization page
+    on mporg.ir; signed Majlis transmission dated 1400-12-29, approval 1400-12-25. Ordered 112-page text.
+    Not full budget annexes. All 112 page thumbnails match distinct pages in the 414-page Qavanin letter
+    PDF, but the latter PDF has scrambled page order.
+- source_id: 49147a19-6b3b-4324-8ef9-a68bb4a4b950
+  document_id: ir-budget-1401-law-main-part-1
+  title: قانون بودجه سال 1401 کل کشور ماده واحده و جداول کلان منابع و مصارف بودجه - قسمت اول
+  document_type: law_section
+  category: Main budget volume part 1
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=49147a19-6b3b-4324-8ef9-a68bb4a4b950
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=4ce60551-a025-41f7-b14b-7f7a6c19b3c9
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: budget_law_section
+  format: pdf
+  bytes: 3217003
+  sha256: 4d1542e7a501d5ea929653bbf2312583b3b3eb83b3fa139fb4da1b909452f613
+  pdf_pages: 140
+  archive_path: mporg/49147a19-6b3b-4324-8ef9-a68bb4a4b950/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately distributed 140-page part 1;
+    full 276-page mirror edition retained.
+  path: 49147a19-6b3b-4324-8ef9-a68bb4a4b950/original.pdf
+  parent_document_id: ir-budget-1401-law
+  part_number: 1
+- source_id: f1f6ee85-88c2-4165-9db1-184dd3c9545e
+  document_id: ir-budget-1401-law-main-part-2
+  title: قانون بودجه سال 1401 کل کشور ماده واحده و جداول کلان منابع و مصارف بودجه- قسمت دوم
+  document_type: law_section
+  category: Main budget volume part 2
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=f1f6ee85-88c2-4165-9db1-184dd3c9545e
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=4ce60551-a025-41f7-b14b-7f7a6c19b3c9
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: budget_law_section
+  format: pdf
+  bytes: 3786129
+  sha256: 8bcfea4f2b4826aa39847773d4d2f1b3d274084ead41052b9cb1912cd0bab211
+  pdf_pages: 140
+  archive_path: mporg/f1f6ee85-88c2-4165-9db1-184dd3c9545e/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately distributed 140-page part 2;
+    full 276-page mirror edition retained.
+  path: f1f6ee85-88c2-4165-9db1-184dd3c9545e/original.pdf
+  parent_document_id: ir-budget-1401-law
+  part_number: 2
+- source_id: 95e4ef68-458c-4c3b-b586-051c9d97e42e
+  document_id: ir-budget-1401-law-annex-1
+  annex_number: 1
+  annex_number_source: publication_id
+  title: قانون بودجه سال 1401 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=95e4ef68-458c-4c3b-b586-051c9d97e42e
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=4ce60551-a025-41f7-b14b-7f7a6c19b3c9
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 2944712
+  sha256: 0040bef0e6f1ba1bdf0486c93cee201293676071762883330e61f4219fcc6961
+  pdf_pages: 272
+  archive_path: mporg/95e4ef68-458c-4c3b-b586-051c9d97e42e/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Exact original from live provincial MPORG page;
+    replaces archive-only publication placement.
+  path: 95e4ef68-458c-4c3b-b586-051c9d97e42e/original.pdf

@@ -1,0 +1,81 @@
+schema_version: 1
+fiscal_year: 1355
+kind: law
+source: qavanin
+files:
+- path: 1075023686939350663/gazette-scans.zip
+  document_id: ir-budget-1355-law
+  source_id: '1075023686939350663'
+  title: قانون بودجه سال 1355 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1075023686939350663
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1075023686939350663
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 352572
+  sha256: cb13beea6ad2f180704588a8df4b68ccfeb11526344cce9615ea01eb85f3d12f
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1354-12-21'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113143'
+  bundle_pages: 6
+  bundle_manifest: manifest.yaml
+- path: 1075023686939350663/gazette.pdf
+  document_id: ir-budget-1355-law
+  source_id: '1075023686939350663'
+  title: قانون بودجه سال 1355 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/113143.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1075023686939350663
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 403685
+  sha256: 2281afd9f72c43dd4a98d71b5fdaf9f874156a9df3a51d312a19a622bee2f77e
+  pdf_pages: 6
+  scan_page: null
+  approved_on: '1354-12-21'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113143'
+  archive_path: qavanin/1075023686939350663/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 1075023686939350663/original.html
+  document_id: ir-budget-1355-law
+  source_id: '1075023686939350663'
+  title: قانون بودجه سال 1355 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1075023686939350663
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1075023686939350663
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 103675
+  sha256: de38b196132c77633ef9c4e8db59c1fdb3da9b07d3dd4dc498f07c365ea8f5d9
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1354-12-21'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113143'
+  archive_path: qavanin/1075023686939350663/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

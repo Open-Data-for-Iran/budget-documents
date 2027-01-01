@@ -1,0 +1,27 @@
+schema_version: 1
+fiscal_year: 1392
+kind: law
+source: mporg
+files:
+- source_id: 683d3db5-a8a5-41a0-9315-b4848fcae7fd
+  document_id: ir-budget-1392-law
+  title: قانون بودجه سال 1392 کل کشور (ابلاغی همراه نامه و جداول)
+  document_type: budget_law
+  category: Signed law and tables
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=683d3db5-a8a5-41a0-9315-b4848fcae7fd
+  source_page: https://www.mporg.ir/home/wid/news/id/bde3f69c-7ba5-4d15-93f7-919cf802b5b5/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  approved_on: '1392-03-19'
+  path: 683d3db5-a8a5-41a0-9315-b4848fcae7fd/original.pdf
+  format: pdf
+  role: publication
+  sha256: ff3e2a5a0f4d6a486d5343c352d1bdf24f0dae6748bd6f8dbb5e428353e92860
+  bytes: 8081446
+  pdf_pages: 245
+  archive_path: mporg/683d3db5-a8a5-41a0-9315-b4848fcae7fd/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    User PDF and live file are byte-identical; signed presidential promulgation and budget tables. Distinct from existing
+    247-page published volume.

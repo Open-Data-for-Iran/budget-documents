@@ -1,0 +1,206 @@
+schema_version: 1
+fiscal_year: 1386
+kind: law
+source: qavanin
+files:
+- path: 38458493694081772/gazette.pdf
+  document_id: ir-budget-1386-qavanin-38458493694081772
+  source_id: '38458493694081772'
+  title: قانون اصلاح قانون بودجه سال 1386 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/119507.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=38458493694081772
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 23699
+  sha256: 28ad9fa4ed90cc2c7af5e24660ed6bf58f07be075e43b69fa20938d82386d256
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1386-10-18'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '119507'
+  archive_path: qavanin/38458493694081772/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 38458493694081772/original.html
+  document_id: ir-budget-1386-qavanin-38458493694081772
+  source_id: '38458493694081772'
+  title: قانون اصلاح قانون بودجه سال 1386 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=38458493694081772
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=38458493694081772
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 26911
+  sha256: 3636120703125f93b0b472284ca1ed037b210cc21a89a1d4146f877b392328ba
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1386-10-18'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '119507'
+  archive_path: qavanin/38458493694081772/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 4855614788951367674/gazette-scans.zip
+  document_id: ir-budget-1386-law
+  source_id: '4855614788951367674'
+  title: قانون بودجه سال 1386 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4855614788951367674
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4855614788951367674
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 1057680
+  sha256: 872c02b18af2d057a36bcad3d2382858bdcef9315d48105d57a51fbd3a0c003c
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1385-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '116733'
+  bundle_pages: 21
+  bundle_manifest: manifest.yaml
+- path: 4855614788951367674/gazette.pdf
+  document_id: ir-budget-1386-law
+  source_id: '4855614788951367674'
+  title: قانون بودجه سال 1386 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/116733.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4855614788951367674
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 1254118
+  sha256: 21c599f8ca5491326933cb9b03257b187cc66ba0f585d0caa83780884dda96df
+  pdf_pages: 21
+  scan_page: null
+  approved_on: '1385-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '116733'
+  archive_path: qavanin/4855614788951367674/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 4855614788951367674/original.html
+  document_id: ir-budget-1386-law
+  source_id: '4855614788951367674'
+  title: قانون بودجه سال 1386 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4855614788951367674
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4855614788951367674
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 491935
+  sha256: 75501b7a024a221345e9afd0f559a2a3057021978a307dbe8fc11ebead83a09d
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1385-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '116733'
+  archive_path: qavanin/4855614788951367674/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1386-qavanin-8371754460183470246
+  source_id: '8371754460183470246'
+  title: قانون الحاق يك جزء به بند ( هـ ) تبصره ( 13 ) قانون بودجه سال 1386 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1386-11-02'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '119634'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8371754460183470246
+  path: 8371754460183470246/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8371754460183470246
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 18497
+  sha256: 3846a16c01683323c5f07785e07b42679c53de5a368807593ce9d3755ec21bfd
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1386-qavanin-8371754460183470246
+  source_id: '8371754460183470246'
+  title: قانون الحاق يك جزء به بند ( هـ ) تبصره ( 13 ) قانون بودجه سال 1386 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1386-11-02'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '119634'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8371754460183470246
+  path: 8371754460183470246/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/119634.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 20208
+  sha256: c9171ba7e26425aa7535a2fdf3f6df49c63bde0be09a89db7ae6425ba68164cc
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/8371754460183470246/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1386-qavanin-8371754460183470246
+  source_id: '8371754460183470246'
+  title: قانون الحاق يك جزء به بند ( هـ ) تبصره ( 13 ) قانون بودجه سال 1386 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1386-11-02'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '119634'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8371754460183470246
+  path: 8371754460183470246/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8371754460183470246
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24454
+  sha256: 53f7ff0a81e596d1bd2e72316fa8563d581cd81070018e7ad3491caf3270f773
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/8371754460183470246/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: false

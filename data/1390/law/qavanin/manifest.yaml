@@ -1,0 +1,108 @@
+schema_version: 1
+fiscal_year: 1390
+kind: law
+source: qavanin
+files:
+- path: 15927077759770929481/gazette-scans.zip
+  document_id: ir-budget-1390-law
+  source_id: '15927077759770929481'
+  title: قانون بودجه سال 1390 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15927077759770929481
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15927077759770929481
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 2519797
+  sha256: ec63f84eb1b0b339097690a2ed1e580bf02c7e93f4aacbe34c397b9375c822ff
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1390-02-19'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '178147'
+  bundle_pages: 11
+  bundle_manifest: manifest.yaml
+- path: 15927077759770929481/gazette.pdf
+  document_id: ir-budget-1390-law
+  source_id: '15927077759770929481'
+  title: قانون بودجه سال 1390 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/178147.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15927077759770929481
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 2222435
+  sha256: 547c245d4b7847ea0a70653bdb4dcebb96462759583d8aba3c6eb57b037ff8f9
+  pdf_pages: 11
+  scan_page: null
+  approved_on: '1390-02-19'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '178147'
+  archive_path: qavanin/15927077759770929481/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 15927077759770929481/letter-scans.zip
+  document_id: ir-budget-1390-law
+  source_id: '15927077759770929481'
+  title: قانون بودجه سال 1390 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15927077759770929481
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15927077759770929481
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 194287
+  sha256: cc88d1d925e5473806f40adb7755c3a8e6bb433f6c8624b20542e43a71798bd7
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1390-02-19'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '178147'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 15927077759770929481/original.html
+  document_id: ir-budget-1390-law
+  source_id: '15927077759770929481'
+  title: قانون بودجه سال 1390 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15927077759770929481
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15927077759770929481
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 241121
+  sha256: da42dd468e688396398c25820a0f641d92d2cb4c004b93cd7ec9c7001b35d953
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1390-02-19'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '178147'
+  archive_path: qavanin/15927077759770929481/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

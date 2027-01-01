@@ -1,0 +1,192 @@
+schema_version: 1
+fiscal_year: 1405
+kind: circular
+source: mporg
+files:
+- path: 0624e853-60fc-4451-b489-e32103bc157e/original.pdf
+  document_id: ir-budget-1405-circular-annex-8
+  annex_number: 8
+  annex_number_source: raw_metadata
+  source_id: 0624e853-60fc-4451-b489-e32103bc157e
+  title: پيوست شماره 8 - دستور العمل تنظيم تسهيلات بانكي و هزينه هاي فرابودجه اي
+  document_type: circular_annex
+  category: Budget circular annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=0624e853-60fc-4451-b489-e32103bc157e&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 280707
+  sha256: 0f1a9e3c2217f7b2ca230e4af74025395afeaad6ffc0f7737496836baf529248
+  pdf_pages: 4
+  archive_path: mporg/0624e853-60fc-4451-b489-e32103bc157e/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 21790bf5-b4c2-49d5-bf3e-ba4a64f55b97/original.pdf
+  document_id: ir-budget-1405-circular-annex-7
+  annex_number: 7
+  annex_number_source: raw_metadata
+  source_id: 21790bf5-b4c2-49d5-bf3e-ba4a64f55b97
+  title: پيوست شماره 7 - دستورالعمل غربالگري طرحها و پروژه هاي تملك دارائيهاي سرمايه اي
+  document_type: circular_annex
+  category: Budget circular annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=21790bf5-b4c2-49d5-bf3e-ba4a64f55b97&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 716608
+  sha256: 002eed1b26ac6fbb3d4ffa6a3307755ba7d2f578a22d49947e298548a67d1173
+  pdf_pages: 11
+  archive_path: mporg/21790bf5-b4c2-49d5-bf3e-ba4a64f55b97/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 34ecf361-70b9-4fbd-bfa1-4f08f63092f8/original.pdf
+  document_id: ir-budget-1405-circular-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  source_id: 34ecf361-70b9-4fbd-bfa1-4f08f63092f8
+  title: پيوست شماره 4 - دستور العمل جامع بودجه ريزي مبتني بر عملكرد در چارچوب برنامه عملياتي سالانه
+  document_type: circular_annex
+  category: Budget circular annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=34ecf361-70b9-4fbd-bfa1-4f08f63092f8&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 2175646
+  sha256: 90873e6649f5b2a1519130b2a626ca3c541673ef8bc6b5274618291d0d108580
+  pdf_pages: 48
+  archive_path: mporg/34ecf361-70b9-4fbd-bfa1-4f08f63092f8/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 527ac838-7d55-4fc2-b4b0-e168586f8c38/original.pdf
+  document_id: ir-budget-1405-circular-annex-5
+  annex_number: 5
+  annex_number_source: raw_metadata
+  source_id: 527ac838-7d55-4fc2-b4b0-e168586f8c38
+  title: پيوست شماره 5 - دستورالعمل تهيه و تنظيم بودجه شركتهاي دولتي بانكها و موسسات انتفاعي وابسته به دولت
+  document_type: circular_annex
+  category: Budget circular annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=527ac838-7d55-4fc2-b4b0-e168586f8c38&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 2899905
+  sha256: ae3601d3f16ad59ceabd489d48693984b402180eb9cabf0bbed3044cc21d0963
+  pdf_pages: 152
+  archive_path: mporg/527ac838-7d55-4fc2-b4b0-e168586f8c38/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 606a99f4-89a8-48ab-b2a7-2bcedcdbe55d/original.pdf
+  document_id: ir-budget-1405-circular
+  source_id: 606a99f4-89a8-48ab-b2a7-2bcedcdbe55d
+  title: بخشنامه تهيه و تنظيم لايحه بودجه سال 1405 كل كشور
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=606a99f4-89a8-48ab-b2a7-2bcedcdbe55d&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 3924136
+  sha256: f05faa53cf8afcac473b4948476fd74716cd1effbe48d7a033176cab9fe67784
+  pdf_pages: 7
+  archive_path: mporg/606a99f4-89a8-48ab-b2a7-2bcedcdbe55d/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 668fdbf7-183c-4ab2-9747-66308ec9945f/original.pdf
+  document_id: ir-budget-1405-circular-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 668fdbf7-183c-4ab2-9747-66308ec9945f
+  title: پيوست شماره 1 - برنامه زمان‌بندي تهيه و تنظيم لايحه بودجه سال ۱۴۰۵ كل كشور
+  document_type: circular_annex
+  category: Budget circular annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=668fdbf7-183c-4ab2-9747-66308ec9945f&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 128329
+  sha256: 17296e2f8fe69e0323b3f243dd28b25ed6676df536684d1393006d582528676e
+  pdf_pages: 1
+  archive_path: mporg/668fdbf7-183c-4ab2-9747-66308ec9945f/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 6dd97b25-3bf2-4b51-83ff-e2c40f5a551e/original.pdf
+  document_id: ir-budget-1405-circular-annex-6
+  annex_number: 6
+  annex_number_source: raw_metadata
+  source_id: 6dd97b25-3bf2-4b51-83ff-e2c40f5a551e
+  title: پيوست شماره 6 - دستورالعمل اولويت بندي و بازنگري اعتبارات هزينه اي
+  document_type: circular_annex
+  category: Budget circular annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=6dd97b25-3bf2-4b51-83ff-e2c40f5a551e&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 533948
+  sha256: 2e043d830ad9c620b4fb3b03300d6b7133498cf8934c9ad561febb7ba236b04f
+  pdf_pages: 6
+  archive_path: mporg/6dd97b25-3bf2-4b51-83ff-e2c40f5a551e/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: a4728804-de18-4287-8c60-21d49bbf2278/original.pdf
+  document_id: ir-budget-1405-circular-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: a4728804-de18-4287-8c60-21d49bbf2278
+  title: پيوست شماره 2 - ضوابط مالي ناظر بر تنظيم بودجه سال ۱۴۰۵ كل كشور
+  document_type: circular_annex
+  category: Budget circular annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=a4728804-de18-4287-8c60-21d49bbf2278&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 1046681
+  sha256: 949f93b03f54e83d609cc05a9f01b66fc05c366d10c97f0f7bb7401f4f738f0c
+  pdf_pages: 12
+  archive_path: mporg/a4728804-de18-4287-8c60-21d49bbf2278/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: f4b1c6eb-08f0-4db8-98df-3cad0ba3915a/original.pdf
+  document_id: ir-budget-1405-circular-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: f4b1c6eb-08f0-4db8-98df-3cad0ba3915a
+  title: پيوست شماره 3 - دستور العمل تهيه و تنظيم بودجه دستگاههاي اجرايي
+  document_type: circular_annex
+  category: Budget circular annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=f4b1c6eb-08f0-4db8-98df-3cad0ba3915a&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 823148
+  sha256: bd0b3a6938c077fc0fec11291f62291427e25d2cde2b7df7c679760d6c1b3a5f
+  pdf_pages: 17
+  archive_path: mporg/f4b1c6eb-08f0-4db8-98df-3cad0ba3915a/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

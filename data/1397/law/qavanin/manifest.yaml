@@ -1,0 +1,180 @@
+schema_version: 1
+fiscal_year: 1397
+kind: law
+source: qavanin
+files:
+- path: 10863401824250914393/gazette-scans.zip
+  document_id: ir-budget-1397-law
+  source_id: '10863401824250914393'
+  title: قانون بودجه سال 1397 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10863401824250914393
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10863401824250914393
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 117501310
+  sha256: eea24d8facb1dd3ee5c10c0756ec4161ea5a8b7bdc524ebe85f2f88d0837856b
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1396-12-20'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '260944'
+  bundle_pages: 14
+  bundle_manifest: manifest.yaml
+- path: 10863401824250914393/gazette.pdf
+  document_id: ir-budget-1397-law
+  source_id: '10863401824250914393'
+  title: قانون بودجه سال 1397 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/260944.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10863401824250914393
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 104784921
+  sha256: d8732450079f1585d617687f8fde4de180d83d97eeda369248834e070a756301
+  pdf_pages: 14
+  scan_page: null
+  approved_on: '1396-12-20'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '260944'
+  archive_path: qavanin/10863401824250914393/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10863401824250914393/letter-scans.zip
+  document_id: ir-budget-1397-law
+  source_id: '10863401824250914393'
+  title: قانون بودجه سال 1397 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10863401824250914393
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10863401824250914393
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 11183401
+  sha256: 389465c2addcada18597112b15b9050540f1b0e17a0a2e1c61def953fd96c43c
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1396-12-20'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '260944'
+  bundle_pages: 171
+  bundle_manifest: manifest.yaml
+- path: 10863401824250914393/letter.pdf
+  document_id: ir-budget-1397-law
+  source_id: '10863401824250914393'
+  title: قانون بودجه سال 1397 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/260944.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10863401824250914393
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 9686976
+  sha256: 1153e1f6570191d4aa99a304dd8975e63beb6710c2bc74b11e659398a1d1c752
+  pdf_pages: 171
+  scan_page: null
+  approved_on: '1396-12-20'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '260944'
+  archive_path: qavanin/10863401824250914393/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10863401824250914393/original.html
+  document_id: ir-budget-1397-law
+  source_id: '10863401824250914393'
+  title: قانون بودجه سال 1397 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10863401824250914393
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10863401824250914393
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 314976
+  sha256: 7620979e3419ce0d66ccd0553684bb464aa54cd507512adebce91938d98931c2
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1396-12-20'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '260944'
+  archive_path: qavanin/10863401824250914393/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 13285741879091864293/letter.pdf
+  document_id: ir-budget-1397-qavanin-13285741879091864293
+  source_id: '13285741879091864293'
+  title: نامه اصلاحي قانون بودجه سال 1397 كل كشور
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/261402.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13285741879091864293
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 533401
+  sha256: b4d8efa7ee041555b931e79e5facc88bdada68dc73b43ec481ac85d7f7acdd11
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1396-12-20'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '261402'
+  archive_path: qavanin/13285741879091864293/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 13285741879091864293/original.html
+  document_id: ir-budget-1397-qavanin-13285741879091864293
+  source_id: '13285741879091864293'
+  title: نامه اصلاحي قانون بودجه سال 1397 كل كشور
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=13285741879091864293
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13285741879091864293
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 27957
+  sha256: 1090c5ca9e5b0993ced10d93ad4c4179dbd9727a4a040d02ff604faa60e3121d
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1396-12-20'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '261402'
+  archive_path: qavanin/13285741879091864293/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

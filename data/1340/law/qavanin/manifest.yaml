@@ -1,0 +1,134 @@
+schema_version: 1
+fiscal_year: 1340
+kind: law
+source: qavanin
+files:
+- path: 10366286030941342947/gazette-scans.zip
+  document_id: ir-budget-1340-law
+  source_id: '10366286030941342947'
+  title: قانون بودجه سال 1340 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10366286030941342947
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10366286030941342947
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 423892
+  sha256: 70a6d9142fc2648253d4b7a5ec9c4158cd8e078f4063a9a0a4c543c600c6bd5e
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1343-07-28'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114404'
+  bundle_pages: 12
+  bundle_manifest: manifest.yaml
+- path: 10366286030941342947/gazette.pdf
+  document_id: ir-budget-1340-law
+  source_id: '10366286030941342947'
+  title: قانون بودجه سال 1340 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/114404.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10366286030941342947
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 510269
+  sha256: 93fcccefd75f020dde4758593e038b6fa6d1ae98926e1c2a97aca2ad23e881cd
+  pdf_pages: 12
+  scan_page: null
+  approved_on: '1343-07-28'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114404'
+  archive_path: qavanin/10366286030941342947/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10366286030941342947/letter-scans.zip
+  document_id: ir-budget-1340-law
+  source_id: '10366286030941342947'
+  title: قانون بودجه سال 1340 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10366286030941342947
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10366286030941342947
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 45089
+  sha256: 1e1fad13138f61177e5e371f4d39ee7070577f77d0db7548213b6099fd24c223
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1343-07-28'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114404'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 10366286030941342947/original.html
+  document_id: ir-budget-1340-law
+  source_id: '10366286030941342947'
+  title: قانون بودجه سال 1340 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10366286030941342947
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10366286030941342947
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 103305
+  sha256: 5da77d76aa5e6c87133faf933f6bfceb747a49ceebcc0fc9724d31cd96e28aee
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1343-07-28'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114404'
+  archive_path: qavanin/10366286030941342947/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 6143153543964034394/original.html
+  document_id: ir-budget-1340-supplement
+  source_id: '6143153543964034394'
+  title: تصويب قانون متمم بودجه سال 1340
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6143153543964034394
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6143153543964034394
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 49572
+  sha256: 143fc8792e7c25967807cf1ea88a559366b9ccccbf34fb3e2995b34923181f5d
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1343-12-16'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115192'
+  archive_path: qavanin/6143153543964034394/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1310
+kind: law
+source: qavanin
+files:
+- path: 11153365511079732350/gazette.pdf
+  document_id: ir-budget-1310-supplement
+  source_id: '11153365511079732350'
+  title: قانون متمم بودجه سال 1310 مملكتي
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112458.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11153365511079732350
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 172943
+  sha256: 890449b37f5116ad203c6f3ec97213eea3d8dd527ef2f0ddbe7d44cc2b6d8871
+  pdf_pages: 3
+  scan_page: null
+  approved_on: '1309-12-28'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112458'
+  archive_path: qavanin/11153365511079732350/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 11153365511079732350/original.html
+  document_id: ir-budget-1310-supplement
+  source_id: '11153365511079732350'
+  title: قانون متمم بودجه سال 1310 مملكتي
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11153365511079732350
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11153365511079732350
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 48729
+  sha256: c9a6b4dfae7d43cb96cac0248cdeeb4b97e70af56c5b2fa5eae522d8d3193328
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1309-12-28'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112458'
+  archive_path: qavanin/11153365511079732350/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 11810962882999688140/gazette-scans.zip
+  document_id: ir-budget-1310-law
+  source_id: '11810962882999688140'
+  title: قانون بودجه يكساله 1310 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11810962882999688140
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11810962882999688140
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 162613
+  sha256: c95598c374004402a999e1b19d84b04bef4644019e0d4f239ffed78d90864805
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1309-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112456'
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- path: 11810962882999688140/gazette.pdf
+  document_id: ir-budget-1310-law
+  source_id: '11810962882999688140'
+  title: قانون بودجه يكساله 1310 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112456.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11810962882999688140
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 193813
+  sha256: 4ee5fad64d5a2342de1ea2b180e64f1362b17dcc154e0ca7608e5f46d5cf7288
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1309-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112456'
+  archive_path: qavanin/11810962882999688140/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 11810962882999688140/original.html
+  document_id: ir-budget-1310-law
+  source_id: '11810962882999688140'
+  title: قانون بودجه يكساله 1310 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11810962882999688140
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11810962882999688140
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 71438
+  sha256: cf172d9141a13fc90a08b97fa1ec8b12d8250c88c391df4c76dfbc27292e2e2d
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1309-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112456'
+  archive_path: qavanin/11810962882999688140/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

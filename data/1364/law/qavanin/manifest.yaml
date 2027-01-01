@@ -1,0 +1,206 @@
+schema_version: 1
+fiscal_year: 1364
+kind: law
+source: qavanin
+files:
+- path: 6445136122619545281/gazette-scans.zip
+  document_id: ir-budget-1364-law
+  source_id: '6445136122619545281'
+  title: قانون بودجه سال 1364 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6445136122619545281
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6445136122619545281
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 765170
+  sha256: 0e1462485cf2d9015d504d691bb7ccfbbb6d267bc18fc4891d7a7fb5ed4fffb5
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1363-12-27'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83369'
+  bundle_pages: 14
+  bundle_manifest: manifest.yaml
+- path: 6445136122619545281/gazette.pdf
+  document_id: ir-budget-1364-law
+  source_id: '6445136122619545281'
+  title: قانون بودجه سال 1364 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/83369.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6445136122619545281
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 911879
+  sha256: 307abf41069b48cd2c47a27e1e7727510eba303b195d4ff356b67a9d65b9c4ab
+  pdf_pages: 14
+  scan_page: null
+  approved_on: '1363-12-27'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83369'
+  archive_path: qavanin/6445136122619545281/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 6445136122619545281/original.html
+  document_id: ir-budget-1364-law
+  source_id: '6445136122619545281'
+  title: قانون بودجه سال 1364 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6445136122619545281
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6445136122619545281
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 364417
+  sha256: fefc5aa80a3d644cbe51fcdfb90d61d96d81352b108437adedc3dd6461dc6ef8
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1363-12-27'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83369'
+  archive_path: qavanin/6445136122619545281/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 7254835970586821862/gazette.pdf
+  document_id: ir-budget-1364-qavanin-7254835970586821862
+  source_id: '7254835970586821862'
+  title: قانون اصلاح قانون بودجه سال 1364 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/111773.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7254835970586821862
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 43928
+  sha256: 999797d6e83ca257937f170d3e36936dcb6d084e260051e9fb8aed38b4c22a93
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1364-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '111773'
+  archive_path: qavanin/7254835970586821862/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 7254835970586821862/original.html
+  document_id: ir-budget-1364-qavanin-7254835970586821862
+  source_id: '7254835970586821862'
+  title: قانون اصلاح قانون بودجه سال 1364 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7254835970586821862
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7254835970586821862
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 30050
+  sha256: ca9c6f8daaa154c895909895c0e041b3239eaff564765f74c400e3160e6d33a5
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1364-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '111773'
+  archive_path: qavanin/7254835970586821862/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 9221098165314418575/gazette-scans.zip
+  document_id: ir-budget-1364-qavanin-9221098165314418575
+  source_id: '9221098165314418575'
+  title: قانون بودجه ارزي سال 1364 كل كشور
+  document_type: foreign_exchange_budget
+  category: Foreign exchange budget
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9221098165314418575
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9221098165314418575
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 95058
+  sha256: b86e1c91c1e7dbf91155c40e002f27891515eb56bc317d960000cdda7152291a
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1364-07-02'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '111604'
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- path: 9221098165314418575/gazette.pdf
+  document_id: ir-budget-1364-qavanin-9221098165314418575
+  source_id: '9221098165314418575'
+  title: قانون بودجه ارزي سال 1364 كل كشور
+  document_type: foreign_exchange_budget
+  category: Foreign exchange budget
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/111604.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9221098165314418575
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 113626
+  sha256: a6b42e1509cc2e0a621450de16a5c79025944a6aaa163e87001bcde4bf50943b
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1364-07-02'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '111604'
+  archive_path: qavanin/9221098165314418575/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 9221098165314418575/original.html
+  document_id: ir-budget-1364-qavanin-9221098165314418575
+  source_id: '9221098165314418575'
+  title: قانون بودجه ارزي سال 1364 كل كشور
+  document_type: foreign_exchange_budget
+  category: Foreign exchange budget
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9221098165314418575
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9221098165314418575
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 45023
+  sha256: 91834c686d77217d3a477e681fa886e5050b6f36bda1830ddb01df887111f7b0
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1364-07-02'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '111604'
+  archive_path: qavanin/9221098165314418575/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

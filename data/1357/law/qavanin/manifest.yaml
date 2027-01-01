@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1357
+kind: law
+source: qavanin
+files:
+- path: 5011437046289702714/gazette-scans.zip
+  document_id: ir-budget-1357-law
+  source_id: '5011437046289702714'
+  title: قانون بودجه سال 1357 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5011437046289702714
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5011437046289702714
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 207807
+  sha256: 58fa37e17c78452f0666b772be2d0d756fe807084a8e0e2ca2cd990543d9352b
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1356-12-25'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '83448'
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- path: 5011437046289702714/gazette.pdf
+  document_id: ir-budget-1357-law
+  source_id: '5011437046289702714'
+  title: قانون بودجه سال 1357 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/83448.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5011437046289702714
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 252532
+  sha256: 94b2c24cd0dd2a82808a2e51d74935a7f1dd6ec9728ee00d1ddcb633ef34ad74
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1356-12-25'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '83448'
+  archive_path: qavanin/5011437046289702714/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 5011437046289702714/original.html
+  document_id: ir-budget-1357-law
+  source_id: '5011437046289702714'
+  title: قانون بودجه سال 1357 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5011437046289702714
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5011437046289702714
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 85286
+  sha256: d54c1e12e61c0f41a47b5f66816a0dc5a3998be48eca33d100c549d45fb15f09
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1356-12-25'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '83448'
+  archive_path: qavanin/5011437046289702714/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 7259937892020362955/gazette.pdf
+  document_id: ir-budget-1357-supplement
+  source_id: '7259937892020362955'
+  title: لايحه قانوني متمم بودجه سال 1357 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/86625.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7259937892020362955
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 46470
+  sha256: 3fc30e42c1aad705669e77a5b0821fa4cb9b17b35a37d0226135a212d4f6df52
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1357-12-16'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '86625'
+  archive_path: qavanin/7259937892020362955/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 7259937892020362955/original.html
+  document_id: ir-budget-1357-supplement
+  source_id: '7259937892020362955'
+  title: لايحه قانوني متمم بودجه سال 1357 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7259937892020362955
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7259937892020362955
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 26498
+  sha256: c7d20896116d46d079c393092e3d5d4e7c87520e60b7648fba31417355a1c59a
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1357-12-16'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '86625'
+  archive_path: qavanin/7259937892020362955/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

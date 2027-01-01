@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1332
+kind: law
+source: majlis
+files:
+- path: 94361/extracted.html
+  document_id: ir-budget-1332-majlis-94361
+  source_id: '94361'
+  title: بودجه سال ۱۳۳۲ سازمان برنامه
+  document_type: plan_organization_only
+  category: Plan Organization only
+  scope: Institution
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94361
+  source_page: https://rc.majlis.ir/fa/law/show/94361
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1183
+  sha256: 13806fcac21c6e9ffd9b15b54a2d7b4e98122506e28a950b47210aad44e354a8
+  pdf_pages: null
+  archive_path: majlis/94361/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true

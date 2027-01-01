@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1346
+kind: law
+source: qavanin
+files:
+- path: 3765023197544614180/gazette-scans.zip
+  document_id: ir-budget-1346-law
+  source_id: '3765023197544614180'
+  title: قانون بودجه سال 1346 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3765023197544614180
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3765023197544614180
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 199421
+  sha256: 4f9539a3b395a85637bd440ca58b81e243ba5ff9fcde6b9139bb2ab15dc48070
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1345-12-28'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114890'
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- path: 3765023197544614180/gazette.pdf
+  document_id: ir-budget-1346-law
+  source_id: '3765023197544614180'
+  title: قانون بودجه سال 1346 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/114890.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3765023197544614180
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 228522
+  sha256: 808407e08ee2789ebe4f08b8150ff0fc769c9fe072766b7df82a8e1a3512f225
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1345-12-28'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114890'
+  archive_path: qavanin/3765023197544614180/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 3765023197544614180/original.html
+  document_id: ir-budget-1346-law
+  source_id: '3765023197544614180'
+  title: قانون بودجه سال 1346 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3765023197544614180
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3765023197544614180
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 76792
+  sha256: 14fd7b1a4d00c92cad75d76832831cc1001f5cd8d87a64134a8a6f7090b18265
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1345-12-28'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114890'
+  archive_path: qavanin/3765023197544614180/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 550404944638805228/gazette.pdf
+  document_id: ir-budget-1346-supplement
+  source_id: '550404944638805228'
+  title: قانون متمم بودجه سال 1346 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/84162.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=550404944638805228
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 226933
+  sha256: bf5fb41fecda5512cd2f89995aa09164dfe150d00738e67d02b4ce9fc91d3bcd
+  pdf_pages: 5
+  scan_page: null
+  approved_on: '1346-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84162'
+  archive_path: qavanin/550404944638805228/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 550404944638805228/original.html
+  document_id: ir-budget-1346-supplement
+  source_id: '550404944638805228'
+  title: قانون متمم بودجه سال 1346 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=550404944638805228
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=550404944638805228
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 66136
+  sha256: ca093489d6979b796bae0b25835eca18db175cde7458220f89dd486f4bad3e81
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1346-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84162'
+  archive_path: qavanin/550404944638805228/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,119 @@
+schema_version: 1
+fiscal_year: 1405
+kind: supporting-documents
+source: mporg
+files:
+- path: 167ad38f-de7f-4996-a1c5-b6281fa3166b/original.pdf
+  document_id: ir-budget-1405-support-167ad38f-de7f-4996-a1c5-b6281fa3166b
+  source_id: 167ad38f-de7f-4996-a1c5-b6281fa3166b
+  title: اسناد پشتیبان لایحه بودجه سال ۱۴۰۵ — جلد اول
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=167ad38f-de7f-4996-a1c5-b6281fa3166b
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 11060804
+  sha256: d0a9a299afcda4a443f91ef3075efd6e9cde70d86cc89f184e1196d70c7ee0ae
+  pdf_pages: 247
+  archive_path: mporg/167ad38f-de7f-4996-a1c5-b6281fa3166b/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 1f36c076-d898-467f-a1e4-5faafaccb620/original.pdf
+  document_id: ir-budget-1405-support-1f36c076-d898-467f-a1e4-5faafaccb620
+  source_id: 1f36c076-d898-467f-a1e4-5faafaccb620
+  title: اسناد پشتیبان لایحه بودجه سال ۱۴۰۵ — جلد سوم، بخش سوم
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=1f36c076-d898-467f-a1e4-5faafaccb620
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 20173546
+  sha256: 77969f7874090c2a732b7f5bf885899d5c71a728324bc38a271beb607ccb4c52
+  pdf_pages: 315
+  archive_path: mporg/1f36c076-d898-467f-a1e4-5faafaccb620/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 23e2989c-f0bb-40a5-b43b-f9c5d6577999/original.pdf
+  document_id: ir-budget-1405-support-23e2989c-f0bb-40a5-b43b-f9c5d6577999
+  source_id: 23e2989c-f0bb-40a5-b43b-f9c5d6577999
+  title: اسناد پشتیبان لایحه بودجه سال ۱۴۰۵ — جلد سوم، بخش دوم
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=23e2989c-f0bb-40a5-b43b-f9c5d6577999
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 23132844
+  sha256: 6e6b0d0382d4412b141aba1b4a7d13dddcf27f2e0c5367b87cace57efef2d928
+  pdf_pages: 374
+  archive_path: mporg/23e2989c-f0bb-40a5-b43b-f9c5d6577999/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 46044ff4-9c93-4966-b67a-ef559bfa82b4/original.pdf
+  document_id: ir-budget-1405-support-46044ff4-9c93-4966-b67a-ef559bfa82b4
+  source_id: 46044ff4-9c93-4966-b67a-ef559bfa82b4
+  title: اسناد پشتیبان لایحه بودجه سال ۱۴۰۵ — جلد دوم
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=46044ff4-9c93-4966-b67a-ef559bfa82b4
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 4098925
+  sha256: fb1f36f1bb7634013ccb67f590d66019a7c166aa1094e4d6517eb5fd95735476
+  pdf_pages: 153
+  archive_path: mporg/46044ff4-9c93-4966-b67a-ef559bfa82b4/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: ab3215dd-7c5f-4e59-9aff-5517ab539851/original.pdf
+  document_id: ir-budget-1405-support-ab3215dd-7c5f-4e59-9aff-5517ab539851
+  source_id: ab3215dd-7c5f-4e59-9aff-5517ab539851
+  title: اسناد پشتیبان لایحه بودجه سال ۱۴۰۵ — جلد سوم، بخش اول
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=ab3215dd-7c5f-4e59-9aff-5517ab539851
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 7695463
+  sha256: 06d44ddb940bd0cca139addeb0532a711e85c50101eac5475f90e5ea59e5cca5
+  pdf_pages: 344
+  archive_path: mporg/ab3215dd-7c5f-4e59-9aff-5517ab539851/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: b71a8f53-ca3e-4ebc-bfc9-280ec6709782/original.pdf
+  document_id: ir-budget-1405-supplementary-information
+  source_id: b71a8f53-ca3e-4ebc-bfc9-280ec6709782
+  title: اطلاعات تکمیلی قانون بودجه سال ۱۴۰۵ کل کشور
+  document_type: supplementary_information
+  category: Supplementary information
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=b71a8f53-ca3e-4ebc-bfc9-280ec6709782
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 2354738
+  sha256: c461611ecced08bda15037a00f284a46ab0f869a8c654e2970a5c3d5a5b5d9e7
+  pdf_pages: 414
+  archive_path: mporg/b71a8f53-ca3e-4ebc-bfc9-280ec6709782/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

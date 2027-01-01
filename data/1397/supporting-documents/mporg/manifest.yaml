@@ -1,0 +1,104 @@
+schema_version: 1
+fiscal_year: 1397
+kind: supporting-documents
+source: mporg
+files:
+- path: 798debff-0e69-4f73-b375-5ca01043f8b1/original.pdf
+  document_id: ir-budget-1397-support-798debff-0e69-4f73-b375-5ca01043f8b1
+  source_id: 798debff-0e69-4f73-b375-5ca01043f8b1
+  title: 'لایحه بودجه سال 1397 کل کشور — توسعه مشاركت بخش عمومي با بخش خصوصي و تعاوني با تامين منابع مالي ويژه براي اتمام
+    پروژهها: گزارش مقدماتي'
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=798debff-0e69-4f73-b375-5ca01043f8b1
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 2640744
+  sha256: fe82d21e3920203f3105e51e5972425356b9d23db2ca4e9127d20e4afc2f1c94
+  pdf_pages: 486
+  archive_path: mporg/798debff-0e69-4f73-b375-5ca01043f8b1/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20171215054433id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+- path: 974cbc78-3ced-4371-9957-22b277a89f16/original.pdf
+  document_id: ir-budget-1397-support-974cbc78-3ced-4371-9957-22b277a89f16
+  source_id: 974cbc78-3ced-4371-9957-22b277a89f16
+  title: لایحه بودجه سال 1397 کل کشور — مباني اقتصادي، اجتماعي و فرهنگي و برنامه سالانه دستگاههاي اجرايي بودجه سال 1397 كل
+    كشور - جلد دوم
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=974cbc78-3ced-4371-9957-22b277a89f16
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 15845533
+  sha256: 5745d623e4226b4b1cc6bba7d227070f62f8b974227fe22ae298fff8357fa393
+  pdf_pages: 788
+  archive_path: mporg/974cbc78-3ced-4371-9957-22b277a89f16/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20171215054433id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+- path: b054112e-3222-42b2-933c-12ee23ff1b60/original.pdf
+  document_id: ir-budget-1397-support-b054112e-3222-42b2-933c-12ee23ff1b60
+  source_id: b054112e-3222-42b2-933c-12ee23ff1b60
+  title: لایحه بودجه سال 1397 کل کشور — مباني برآورد بهاي تمام شده فعاليتهاي دستگاههاي اجرايي
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=b054112e-3222-42b2-933c-12ee23ff1b60
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 12082047
+  sha256: e4451fd69497c104d5c7a29c6c916d2cb3e04bdb9d7d04142c05e54e112eacfa
+  pdf_pages: 192
+  archive_path: mporg/b054112e-3222-42b2-933c-12ee23ff1b60/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20171215054433id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+- path: c5332921-f48a-44ae-bce6-c74264668b84/original.pdf
+  document_id: ir-budget-1397-support-c5332921-f48a-44ae-bce6-c74264668b84
+  source_id: c5332921-f48a-44ae-bce6-c74264668b84
+  title: لایحه بودجه سال 1397 کل کشور — مباني اقتصادي، اجتماعي و فرهنگي و برنامه سالانه دستگاههاي اجرايي بودجه سال 1397 كل
+    كشور - جلد اول
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=c5332921-f48a-44ae-bce6-c74264668b84
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 32880515
+  sha256: 1fe861802f13483d52fe7328f35f63935f0e16feb9d4ae316cf62380a7e9622c
+  pdf_pages: 962
+  archive_path: mporg/c5332921-f48a-44ae-bce6-c74264668b84/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20171215054433id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+- source_id: ced4896a-ba56-4edf-8f5a-d38d234fb75e
+  document_id: ir-budget-1397-support-798debff-0e69-4f73-b375-5ca01043f8b1
+  title: پروژه‌های ملی و استانی قابل مشارکت و واگذاری به بخش خصوصی و تعاونی در لایحه بودجه سال 1397
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=ced4896a-ba56-4edf-8f5a-d38d234fb75e
+  source_page: https://www.mporg.ir/home/wid/news/id/79199/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: ced4896a-ba56-4edf-8f5a-d38d234fb75e/original.pdf
+  format: pdf
+  role: publication
+  sha256: 31501a3bb6bbb2d089a0472078ed3689acf7a642c6342d63fdf7eca26665781f
+  bytes: 3061875
+  pdf_pages: 480
+  archive_path: mporg/ced4896a-ba56-4edf-8f5a-d38d234fb75e/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate official news release, 480 pages; comparable 486-page edition already retained; full content equality not demonstrated.

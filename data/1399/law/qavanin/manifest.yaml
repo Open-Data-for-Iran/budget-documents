@@ -1,0 +1,257 @@
+schema_version: 1
+fiscal_year: 1399
+kind: law
+source: qavanin
+files:
+- path: 4294625824976368104/gazette-scans.zip
+  document_id: ir-budget-1399-law
+  source_id: '4294625824976368104'
+  title: قانون بودجه سال 1399 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4294625824976368104
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4294625824976368104
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 19143393
+  sha256: 705184e74f03c4144a975711bbe8ef6b9a7783b3956d3246aa9060f07b4f2175
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1398-12-26'
+  authority: كميسيون تلفيق مجلس شوراي سلامي
+  qavanin_document_id: '286112'
+  bundle_pages: 28
+  bundle_manifest: manifest.yaml
+- path: 4294625824976368104/gazette.pdf
+  document_id: ir-budget-1399-law
+  source_id: '4294625824976368104'
+  title: قانون بودجه سال 1399 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/286112.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4294625824976368104
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 17485523
+  sha256: 0fd8b42deb86b2d8b482fec05df8bfd9fd5792136e3926eba36a8e9c8ff0b9c2
+  pdf_pages: 28
+  scan_page: null
+  approved_on: '1398-12-26'
+  authority: كميسيون تلفيق مجلس شوراي سلامي
+  qavanin_document_id: '286112'
+  archive_path: qavanin/4294625824976368104/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 4294625824976368104/letter-scans.zip
+  document_id: ir-budget-1399-law
+  source_id: '4294625824976368104'
+  title: قانون بودجه سال 1399 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4294625824976368104
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4294625824976368104
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 52965619
+  sha256: 63aaeb1e7a7ddf2ad7f0ffb59a1f9e33bc5c9ed9d45762781f3ec15b936833b5
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1398-12-26'
+  authority: كميسيون تلفيق مجلس شوراي سلامي
+  qavanin_document_id: '286112'
+  bundle_pages: 112
+  bundle_manifest: manifest.yaml
+- path: 4294625824976368104/letter.pdf
+  document_id: ir-budget-1399-law
+  source_id: '4294625824976368104'
+  title: قانون بودجه سال 1399 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/286112.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4294625824976368104
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 50620692
+  sha256: 59eaf77f566abf15e8c40a20a1a0fbd9ab86bd9c59addc01b5bb2c07d38bacf8
+  pdf_pages: 121
+  scan_page: null
+  approved_on: '1398-12-26'
+  authority: كميسيون تلفيق مجلس شوراي سلامي
+  qavanin_document_id: '286112'
+  archive_path: qavanin/4294625824976368104/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 4294625824976368104/original.html
+  document_id: ir-budget-1399-law
+  source_id: '4294625824976368104'
+  title: قانون بودجه سال 1399 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4294625824976368104
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4294625824976368104
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 740271
+  sha256: 9c26ad39c15121edcf3288cc41d39a64ecfc53d2f202a271e97cb33c15b5eb1a
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1398-12-26'
+  authority: كميسيون تلفيق مجلس شوراي سلامي
+  qavanin_document_id: '286112'
+  archive_path: qavanin/4294625824976368104/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1399-qavanin-4962384699425991381
+  source_id: '4962384699425991381'
+  title: قانون الحاق يك بند به تبصره (1) قانون بودجه سال 1399 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1399-07-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '289937'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4962384699425991381
+  path: 4962384699425991381/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4962384699425991381
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 307861
+  sha256: 6b0143600c94234f9fd66fb822e687fde04b3b382f6508e53a4c42b3816a9601
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 3
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1399-qavanin-4962384699425991381
+  source_id: '4962384699425991381'
+  title: قانون الحاق يك بند به تبصره (1) قانون بودجه سال 1399 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1399-07-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '289937'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4962384699425991381
+  path: 4962384699425991381/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/289937.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 270908
+  sha256: 688640c46d9abc4d114188a570281596cc26dbbca11c618fff398862fc5ee8ac
+  pdf_pages: 3
+  scan_page: null
+  archive_path: qavanin/4962384699425991381/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1399-qavanin-4962384699425991381
+  source_id: '4962384699425991381'
+  title: قانون الحاق يك بند به تبصره (1) قانون بودجه سال 1399 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1399-07-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '289937'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4962384699425991381
+  path: 4962384699425991381/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4962384699425991381
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 428289
+  sha256: 78aebb5610b346e1536c4181c021e6d7a32c6709beb0e8ffec2b536272261545
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1399-qavanin-4962384699425991381
+  source_id: '4962384699425991381'
+  title: قانون الحاق يك بند به تبصره (1) قانون بودجه سال 1399 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1399-07-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '289937'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4962384699425991381
+  path: 4962384699425991381/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/289937.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 369001
+  sha256: f0b5fdd56e464a6092c7d19f5126d11ce6002ac6d04d853f1b0ac0409100e217
+  pdf_pages: 4
+  scan_page: null
+  archive_path: qavanin/4962384699425991381/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1399-qavanin-4962384699425991381
+  source_id: '4962384699425991381'
+  title: قانون الحاق يك بند به تبصره (1) قانون بودجه سال 1399 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1399-07-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '289937'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4962384699425991381
+  path: 4962384699425991381/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4962384699425991381
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 30802
+  sha256: ed00cea73de7da8b773f437bdb0c08fae6ceb6cc184b6895890d515c95f2edc6
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/4962384699425991381/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

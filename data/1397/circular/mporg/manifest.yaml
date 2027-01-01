@@ -1,0 +1,185 @@
+schema_version: 1
+fiscal_year: 1397
+kind: circular
+source: mporg
+files:
+- path: 35aa43e6-6559-4627-bb61-4dc250526f58/original.pdf
+  document_id: ir-budget-1397-circular
+  source_id: 35aa43e6-6559-4627-bb61-4dc250526f58
+  title: بخشنامه بودجه سال 1397 كل كشور
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=35aa43e6-6559-4627-bb61-4dc250526f58
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 6373162
+  sha256: db13769b4b1e3c5d6938e06665aef5e809921a47de807d5afc0b5885d167a689
+  pdf_pages: 310
+  archive_path: mporg/35aa43e6-6559-4627-bb61-4dc250526f58/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20171215054433id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=83ae0858-8663-4357-b43d-311f50b801d3&t=18
+- source_id: 498b5808-9231-492d-b205-e1d0fdef622f
+  document_id: ir-budget-1397-circular
+  title: بخشنامه بودجه سال 1397
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=498b5808-9231-492d-b205-e1d0fdef622f
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/160cd3d0-2313-425f-a4b1-861602c390c9/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 164886
+  sha256: 2cc09284584793b692836db763ec0abbeef9a4c63b7a03d081072089b27c76b9
+  pdf_pages: 9
+  archive_path: mporg/498b5808-9231-492d-b205-e1d0fdef622f/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers.
+  path: 498b5808-9231-492d-b205-e1d0fdef622f/original.pdf
+- source_id: 8acabc8c-4f5b-4707-b49a-40dffff110af
+  document_id: ir-budget-1397-circular-annex-1
+  annex_number: 1
+  annex_number_source: publication_id
+  title: 'بخشنامه بودجه سال 1397 - پيوست شماره (1) : برنامه زمان بندي تهيه و تنظيم لايحه بودجه سال 1397
+    كل كشور'
+  document_type: circular_annex
+  category: Circular annex 1
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=8acabc8c-4f5b-4707-b49a-40dffff110af
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/160cd3d0-2313-425f-a4b1-861602c390c9/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 174885
+  sha256: d5015a7770950d44d7da1dcdf7aaa4be88de317bcd9ffeee58255cc5466563a2
+  pdf_pages: 1
+  archive_path: mporg/8acabc8c-4f5b-4707-b49a-40dffff110af/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers.
+  path: 8acabc8c-4f5b-4707-b49a-40dffff110af/original.pdf
+- source_id: 34668f63-94d4-4e49-b195-32ef5ad523e4
+  document_id: ir-budget-1397-circular-annex-2
+  annex_number: 2
+  annex_number_source: publication_id
+  title: 'بخشنامه بودجه سال 1397 - پيوست شماره (2) : ضوابط مالي'
+  document_type: circular_annex
+  category: Circular annex 2
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=34668f63-94d4-4e49-b195-32ef5ad523e4
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/160cd3d0-2313-425f-a4b1-861602c390c9/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 339637
+  sha256: 3c311988b7503da9edc4594410ca9d042d4155c59087d78c59d892c555103e61
+  pdf_pages: 6
+  archive_path: mporg/34668f63-94d4-4e49-b195-32ef5ad523e4/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers.
+  path: 34668f63-94d4-4e49-b195-32ef5ad523e4/original.pdf
+- source_id: b7e5be24-e77f-4905-b7a5-8e2cc661bc8c
+  document_id: ir-budget-1397-circular-annex-3
+  annex_number: 3
+  annex_number_source: publication_id
+  title: 'بخشنامه بودجه سال 1397 - پيوست شماره (3) : دستورالعمل دستگاه‌هاي اجرايي'
+  document_type: circular_annex
+  category: Circular annex 3
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=b7e5be24-e77f-4905-b7a5-8e2cc661bc8c
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/160cd3d0-2313-425f-a4b1-861602c390c9/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 544710
+  sha256: a1b96210fafcea0e938374068f750e8d053becf41fe2f875234add9fbc1b72f6
+  pdf_pages: 12
+  archive_path: mporg/b7e5be24-e77f-4905-b7a5-8e2cc661bc8c/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers.
+  path: b7e5be24-e77f-4905-b7a5-8e2cc661bc8c/original.pdf
+- source_id: 7089b0ae-9640-4499-a296-94cbc4507752
+  document_id: ir-budget-1397-circular-annex-4
+  annex_number: 4
+  annex_number_source: publication_id
+  title: 'بخشنامه بودجه سال 1397 - پيوست شماره (4) : دستورالعمل بودجه‌ريزي مبتني بر عملكرد'
+  document_type: circular_annex
+  category: Circular annex 4
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=7089b0ae-9640-4499-a296-94cbc4507752
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/160cd3d0-2313-425f-a4b1-861602c390c9/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 1333516
+  sha256: f667f77cca2af656b587bdc1d7391153f2d8264b72aa86f7dcaf7ccc141134c3
+  pdf_pages: 78
+  archive_path: mporg/7089b0ae-9640-4499-a296-94cbc4507752/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers.
+  path: 7089b0ae-9640-4499-a296-94cbc4507752/original.pdf
+- source_id: 0114cc4c-a135-4923-8b0d-58edef0771a1
+  document_id: ir-budget-1397-circular-annex-5
+  annex_number: 5
+  annex_number_source: publication_id
+  title: 'بخشنامه بودجه سال 1397 - پيوست شماره (5) : دستورالعمل بودجه شركت‌هاي دولتي'
+  document_type: circular_annex
+  category: Circular annex 5
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=0114cc4c-a135-4923-8b0d-58edef0771a1
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/160cd3d0-2313-425f-a4b1-861602c390c9/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 2215354
+  sha256: f44439fca92545a3e1ab173de9e06ff1379923eae8caa6873995b49beb2831b0
+  pdf_pages: 160
+  archive_path: mporg/0114cc4c-a135-4923-8b0d-58edef0771a1/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers.
+  path: 0114cc4c-a135-4923-8b0d-58edef0771a1/original.pdf
+- source_id: 24e22675-4abd-45e2-9e61-dbaf482787c3
+  document_id: ir-budget-1397-circular-annex-6
+  annex_number: 6
+  annex_number_source: publication_id
+  title: 'بخشنامه بودجه سال 1397 - پيوست شماره (6) : دستگاه‌هاي اجرايي موضوع بند(پ) ماده(7) قانون برنامه
+    ششم توسعه'
+  document_type: circular_annex
+  category: Circular annex 6
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=24e22675-4abd-45e2-9e61-dbaf482787c3
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/160cd3d0-2313-425f-a4b1-861602c390c9/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 245380
+  sha256: b53cab37f2913ddfa0ec5603e84b90f0f4549b581462a9446614afc965562102
+  pdf_pages: 8
+  archive_path: mporg/24e22675-4abd-45e2-9e61-dbaf482787c3/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers.
+  path: 24e22675-4abd-45e2-9e61-dbaf482787c3/original.pdf

@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1356
+kind: law
+source: mashruteh
+files:
+- path: 1356-annual-law-text-roy2536/extracted.html
+  document_id: ir-budget-1356-law
+  source_id: 1356-annual-law-text-roy2536
+  title: قانون بودجه سال ۲۵۳۶ کل کشور - مشروطه
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://mashruteh.info/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D9%88%D8%AF%D8%AC%D9%87_%D8%B3%D8%A7%D9%84_%DB%B2%DB%B5%DB%B3%DB%B6_%DA%A9%D9%84_%DA%A9%D8%B4%D9%88%D8%B1
+  source_page: https://mashruteh.info/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D9%88%D8%AF%D8%AC%D9%87_%D8%B3%D8%A7%D9%84_%DB%B2%DB%B5%DB%B3%DB%B6_%DA%A9%D9%84_%DA%A9%D8%B4%D9%88%D8%B1
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 79434
+  sha256: 441d7ae21cfb38d2d2ca202459a9bb41c937dde5c2e1e156d2972e274e04654b
+  pdf_pages: null
+  archive_path: mashruteh/1356-annual-law-text-roy2536/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

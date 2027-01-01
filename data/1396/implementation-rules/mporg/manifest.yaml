@@ -1,0 +1,25 @@
+schema_version: 1
+fiscal_year: 1396
+kind: implementation-rules
+source: mporg
+files:
+- source_id: be149dfb-2ded-4ea2-af4d-a1e0fe07eb77
+  document_id: ir-budget-1396-implementation-rules
+  title: ضوابط+اجرايي96.pdf ضوابط+اجرايي96.pdf 205325
+  document_type: implementation_rules
+  category: Annual implementation rules
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=be149dfb-2ded-4ea2-af4d-a1e0fe07eb77
+  source_page: https://www.mporg.ir/home/wid/432ab5ef-3758-463e-ac9a-eb87ffd845cb/id/4836dc40-0501-41cb-b5ae-13fb84992d9a/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 205325
+  sha256: 6336fd217a28dfc6070b9dc592021f7da87ad0872b45d8f937c4c3d912cfdcb5
+  pdf_pages: 8
+  archive_path: mporg/be149dfb-2ded-4ea2-af4d-a1e0fe07eb77/original.pdf
+  availability_evidence: 'Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. '
+  path: be149dfb-2ded-4ea2-af4d-a1e0fe07eb77/original.pdf

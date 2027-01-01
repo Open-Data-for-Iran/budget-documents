@@ -1,0 +1,45 @@
+schema_version: 1
+fiscal_year: 1401
+kind: implementation-rules
+source: mporg
+files:
+- source_id: 75c36ba2-88c0-4f98-b50d-b8773fc37c17
+  document_id: ir-budget-1401-implementation-rules-amendment
+  title: اصلاحیه ضوابط اجرایی قانون بودجه سال 1401 کل کشور
+  document_type: implementation_rules
+  category: Amendment to implementation rules
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=75c36ba2-88c0-4f98-b50d-b8773fc37c17
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=a883708c-1592-4323-9bb8-aa7aa8476699
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 933654
+  sha256: 675d8b046913b279e7c59ffa431cfca50e3b55cb8b09be7938fde431079379a8
+  pdf_pages: 2
+  archive_path: mporg/75c36ba2-88c0-4f98-b50d-b8773fc37c17/original.pdf
+  availability_evidence: 'Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. '
+  path: 75c36ba2-88c0-4f98-b50d-b8773fc37c17/original.pdf
+- source_id: dc648cc8-f67e-430c-9706-9d61958196c8
+  document_id: ir-budget-1401-implementation-rules
+  title: ضوابط اجرایی بودجه سال 1401
+  document_type: implementation_rules
+  category: Annual implementation rules
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=dc648cc8-f67e-430c-9706-9d61958196c8
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=654d6111-c8e4-43a3-8b49-4fb7478e23ab
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 480437
+  sha256: aa4747e4ad5be1450306f834d766daea0df9baec7a0b208f6d1ce4422ff44351
+  pdf_pages: 12
+  archive_path: mporg/dc648cc8-f67e-430c-9706-9d61958196c8/original.pdf
+  availability_evidence: 'Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. '
+  path: dc648cc8-f67e-430c-9706-9d61958196c8/original.pdf

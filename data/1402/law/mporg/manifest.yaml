@@ -1,0 +1,68 @@
+schema_version: 1
+fiscal_year: 1402
+kind: law
+source: mporg
+files:
+- source_id: f38dda08-9ebf-49b4-aa39-76b2784752af
+  document_id: ir-budget-1402-law-tables-and-annexes
+  title: جداول کلان و پیوست های مربوط به قانون بودجه سال 1402 کل کشور
+  document_type: tables_and_annexes
+  category: Macro tables and annexes
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=f38dda08-9ebf-49b4-aa39-76b2784752af
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=a883708c-1592-4323-9bb8-aa7aa8476699
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 7096072
+  sha256: 0cf5ac2e1a87b81cf835e133937c4e6e5b8558228d6ca7f2a67b7e171d542d8b
+  pdf_pages: 478
+  archive_path: mporg/f38dda08-9ebf-49b4-aa39-76b2784752af/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Signed promulgation plus Majlis budget tables and
+    annexes; DOTIC watermark visible. Published via MPORG provincial office.
+  path: f38dda08-9ebf-49b4-aa39-76b2784752af/original.pdf
+- source_id: 563b23c8-e864-4030-a466-d0b48ca4f3a2
+  document_id: ir-budget-1402-law
+  title: قانون بودجه سال 1402 کل کشور
+  document_type: budget_law
+  category: Signed law text
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=563b23c8-e864-4030-a466-d0b48ca4f3a2
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=a883708c-1592-4323-9bb8-aa7aa8476699
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 5956105
+  sha256: fd9e170601f18723937b9325cb26a25fc9e722deccfb0a9dcb52362e33f0beb5
+  pdf_pages: 138
+  archive_path: mporg/563b23c8-e864-4030-a466-d0b48ca4f3a2/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Signed presidential promulgation and law text,
+    138-page scanned PDF.
+  path: 563b23c8-e864-4030-a466-d0b48ca4f3a2/original.pdf
+- source_id: ebd0c996-655a-4777-8aea-8d114080368a
+  document_id: ir-budget-1402-law
+  title: قانون بودجه سال 1402 کل کشور
+  document_type: budget_law
+  category: Law text, native PDF
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=ebd0c996-655a-4777-8aea-8d114080368a
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3d274796-97bf-4528-98e2-fdbf28e2dc05
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 2435809
+  sha256: b101608e15ec994661e2f5f13a8b88c3558cb98653d6b45bbf69d23e4a69ec18
+  pdf_pages: 135
+  archive_path: mporg/ebd0c996-655a-4777-8aea-8d114080368a/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Separate 135-page machine-readable law text, not
+    the signed scan; useful for OCR/reference.
+  path: ebd0c996-655a-4777-8aea-8d114080368a/original.pdf

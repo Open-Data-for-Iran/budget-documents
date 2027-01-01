@@ -1,0 +1,459 @@
+schema_version: 1
+fiscal_year: 1402
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1402-qavanin-10013284269801622766
+  source_id: '10013284269801622766'
+  title: قانون الحاق يك بند به تبصره (5) ماده واحده قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-11-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '299592'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10013284269801622766
+  path: 10013284269801622766/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10013284269801622766
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 203490
+  sha256: 85108e4fbe951b17a11dfad7726551fe13b5698d04d077eb9537274bf6f8b751
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1402-qavanin-10013284269801622766
+  source_id: '10013284269801622766'
+  title: قانون الحاق يك بند به تبصره (5) ماده واحده قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-11-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '299592'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10013284269801622766
+  path: 10013284269801622766/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/299592.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 161117
+  sha256: 389ac2a7977ba93695e7863b16471ab257c503d03f3699a1ce97771c2cf5de52
+  pdf_pages: 2
+  scan_page: null
+  archive_path: qavanin/10013284269801622766/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1402-qavanin-10013284269801622766
+  source_id: '10013284269801622766'
+  title: قانون الحاق يك بند به تبصره (5) ماده واحده قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-11-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '299592'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10013284269801622766
+  path: 10013284269801622766/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10013284269801622766
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 889416
+  sha256: 5d16e05cdfc1d34e71533e4b9263579178f0793a65cfcc64fb0b94b765681f3e
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 3
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1402-qavanin-10013284269801622766
+  source_id: '10013284269801622766'
+  title: قانون الحاق يك بند به تبصره (5) ماده واحده قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-11-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '299592'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10013284269801622766
+  path: 10013284269801622766/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/299592.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 720596
+  sha256: 37933e9152d027d4820d9cadba43aaae8c7a9f267244ece856a133eacfacabad
+  pdf_pages: 3
+  scan_page: null
+  archive_path: qavanin/10013284269801622766/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1402-qavanin-10013284269801622766
+  source_id: '10013284269801622766'
+  title: قانون الحاق يك بند به تبصره (5) ماده واحده قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-11-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '299592'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10013284269801622766
+  path: 10013284269801622766/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10013284269801622766
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 26443
+  sha256: 825a8d5a17c81eaf839861d17fe51c344e8774378d6799e6220a1c3bda7a896f
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/10013284269801622766/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1402-qavanin-10448136575235130145
+  source_id: '10448136575235130145'
+  title: قانون الحاق يك بند به تبصره (6) قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-04-05'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '302679'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10448136575235130145
+  path: 10448136575235130145/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10448136575235130145
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 110148
+  sha256: 08b61548ff3b923469d01028edad149c80d0502325d49b5d2595ecc50f0299db
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1402-qavanin-10448136575235130145
+  source_id: '10448136575235130145'
+  title: قانون الحاق يك بند به تبصره (6) قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-04-05'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '302679'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10448136575235130145
+  path: 10448136575235130145/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/302679.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 86648
+  sha256: 76ba65175c75e27819ffebf78c9c62cde9fd48ff36c159475ffacdd28a864425
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/10448136575235130145/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1402-qavanin-10448136575235130145
+  source_id: '10448136575235130145'
+  title: قانون الحاق يك بند به تبصره (6) قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-04-05'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '302679'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10448136575235130145
+  path: 10448136575235130145/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10448136575235130145
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 360824
+  sha256: 4b7e01e537dbabf6adef2001a87ac07458a1a69db6f53d5cfd050eada922b8e6
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 3
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1402-qavanin-10448136575235130145
+  source_id: '10448136575235130145'
+  title: قانون الحاق يك بند به تبصره (6) قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-04-05'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '302679'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10448136575235130145
+  path: 10448136575235130145/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/302679.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 348713
+  sha256: 979ccff51313109786e79b448609fe7ff39119ea77cc6aaa2115b4c4b7d919db
+  pdf_pages: 3
+  scan_page: null
+  archive_path: qavanin/10448136575235130145/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1402-qavanin-10448136575235130145
+  source_id: '10448136575235130145'
+  title: قانون الحاق يك بند به تبصره (6) قانون بودجه سال 1402 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1402-04-05'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '302679'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10448136575235130145
+  path: 10448136575235130145/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10448136575235130145
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 25306
+  sha256: e5f5959d3058abaa19fedb912d72864e6ffd3247b5f551115bea67e69e36f911
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/10448136575235130145/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 3149289986485957348/letter-scans.zip
+  document_id: ir-budget-1402-qavanin-3149289986485957348
+  source_id: '3149289986485957348'
+  title: جداول كلان و پيوست هاي مربوط به قانون بودجه سال 1402 كل كشور
+  document_type: tables_and_annexes
+  category: Tables and annexes
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3149289986485957348
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3149289986485957348
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 29027457
+  sha256: 1033fb9d20421e0d8cb1b4e13b80c11bdd4fc0a8b1a795a8a1c7a62c4edcad70
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1402-01-27'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '302094'
+  bundle_pages: 456
+  bundle_manifest: manifest.yaml
+- path: 3149289986485957348/letter.pdf
+  document_id: ir-budget-1402-qavanin-3149289986485957348
+  source_id: '3149289986485957348'
+  title: جداول كلان و پيوست هاي مربوط به قانون بودجه سال 1402 كل كشور
+  document_type: tables_and_annexes
+  category: Tables and annexes
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/302094.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3149289986485957348
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 22524306
+  sha256: d718e4eb8d0e809b950e13b9c10881bad21dd84accfc63592b1481e1c921894b
+  pdf_pages: 456
+  scan_page: null
+  approved_on: '1402-01-27'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '302094'
+  archive_path: qavanin/3149289986485957348/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 3149289986485957348/original.html
+  document_id: ir-budget-1402-qavanin-3149289986485957348
+  source_id: '3149289986485957348'
+  title: جداول كلان و پيوست هاي مربوط به قانون بودجه سال 1402 كل كشور
+  document_type: tables_and_annexes
+  category: Tables and annexes
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3149289986485957348
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3149289986485957348
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 533486
+  sha256: 9795e36e8cbc7ba3d024b8617db6f523fb1e6fa52b198cc6f410d14ce4896f7a
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1402-01-27'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '302094'
+  archive_path: qavanin/3149289986485957348/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 3771429455635737095/gazette-scans.zip
+  document_id: ir-budget-1402-law
+  source_id: '3771429455635737095'
+  title: قانون بودجه سال 1402 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3771429455635737095
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3771429455635737095
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 4160872
+  sha256: fd002d8a042383f0659700e3fe8f0d127f2af2bb6f44a947c1b9fe1d1ea6039f
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1401-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '301810'
+  bundle_pages: 32
+  bundle_manifest: manifest.yaml
+- path: 3771429455635737095/gazette.pdf
+  document_id: ir-budget-1402-law
+  source_id: '3771429455635737095'
+  title: قانون بودجه سال 1402 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/301810.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3771429455635737095
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 3110820
+  sha256: 18a3c101971099f95d584a90dbf7fe254052250d0aee1eb7055e50395699bd3f
+  pdf_pages: 32
+  scan_page: null
+  approved_on: '1401-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '301810'
+  archive_path: qavanin/3771429455635737095/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- document_id: ir-budget-1402-law
+  source_id: '3771429455635737095'
+  title: قانون بودجه سال 1402 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3771429455635737095
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3771429455635737095
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 20428002
+  sha256: 5ed2de189e6cb55b76aec73bc8ac8c3ca25dfd39bc0c7d71f6455feff3064bab
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured letter scan series has
+    218 images; the separately captured letter PDF has 138 pages. Page equivalence not assumed. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml.
+  scan_page: null
+  approved_on: '1401-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '301810'
+  path: 3771429455635737095/letter-scans.zip
+  bundle_pages: 218
+  bundle_manifest: manifest.yaml
+- path: 3771429455635737095/letter.pdf
+  document_id: ir-budget-1402-law
+  source_id: '3771429455635737095'
+  title: قانون بودجه سال 1402 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/301810.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3771429455635737095
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 7415344
+  sha256: 08db24bff169000df2f2f67ed9c664dfb66dda4b53bcc9be30777ce84a688b2c
+  pdf_pages: 138
+  scan_page: null
+  approved_on: '1401-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '301810'
+  archive_path: qavanin/3771429455635737095/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 3771429455635737095/original.html
+  document_id: ir-budget-1402-law
+  source_id: '3771429455635737095'
+  title: قانون بودجه سال 1402 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3771429455635737095
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3771429455635737095
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 923220
+  sha256: ff28c7fa4141a7e7bb25995ca652598081bbcf95265225f82ed26b02a4e65517
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1401-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '301810'
+  archive_path: qavanin/3771429455635737095/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

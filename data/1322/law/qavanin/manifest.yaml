@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1322
+kind: law
+source: qavanin
+files:
+- path: 3488582500621673720/gazette-scans.zip
+  document_id: ir-budget-1322-law
+  source_id: '3488582500621673720'
+  title: قانون بودجه كل سال 1322 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3488582500621673720
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3488582500621673720
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 244667
+  sha256: af144312fb1594f9f293ace585024b50c106cdb94e6df56ac454f63bac5eec1f
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1322-08-24'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113007'
+  bundle_pages: 5
+  bundle_manifest: manifest.yaml
+- path: 3488582500621673720/gazette.pdf
+  document_id: ir-budget-1322-law
+  source_id: '3488582500621673720'
+  title: قانون بودجه كل سال 1322 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/113007.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3488582500621673720
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 280348
+  sha256: fe1c0991ed357861132c243f2814a4b758bbdcec56bed2ebe5593a3dafaf306b
+  pdf_pages: 5
+  scan_page: null
+  approved_on: '1322-08-24'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113007'
+  archive_path: qavanin/3488582500621673720/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 3488582500621673720/original.html
+  document_id: ir-budget-1322-law
+  source_id: '3488582500621673720'
+  title: قانون بودجه كل سال 1322 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3488582500621673720
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3488582500621673720
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 71214
+  sha256: 43b5355d0040ef8d01b9a9f8c24dfa36486da67b78493a8b27885f466145d82f
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1322-08-24'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113007'
+  archive_path: qavanin/3488582500621673720/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 6467893566594157774/gazette.pdf
+  document_id: ir-budget-1322-supplement
+  source_id: '6467893566594157774'
+  title: قانون متمم بودجه سال 1322 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/113025.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6467893566594157774
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 253869
+  sha256: 9e6d66dd42af3a6e99c0e700a98ac7a9fbbcc189838b0639a0dba21e2564d9c5
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1322-08-30'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113025'
+  archive_path: qavanin/6467893566594157774/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 6467893566594157774/original.html
+  document_id: ir-budget-1322-supplement
+  source_id: '6467893566594157774'
+  title: قانون متمم بودجه سال 1322 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6467893566594157774
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6467893566594157774
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 50730
+  sha256: e72d5deb191de42cb61406d93408b3ce3d2d6248c2d0716cc3108b99cdbdd155
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1322-08-30'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113025'
+  archive_path: qavanin/6467893566594157774/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

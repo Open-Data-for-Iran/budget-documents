@@ -1,0 +1,693 @@
+schema_version: 1
+fiscal_year: 1331
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1331-qavanin-10248280120995140099
+  source_id: '10248280120995140099'
+  title: قانون اجازه پرداخت دو دوازدهم حقوق و هزينه كل كشور بابت بهمن و اسفند ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-12-03'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113237'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10248280120995140099
+  path: 10248280120995140099/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10248280120995140099
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 57743
+  sha256: 07aa726583dc2d628147ef2932146b65da4610823f3bffdf405989b50cd9871c
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-qavanin-10248280120995140099
+  source_id: '10248280120995140099'
+  title: قانون اجازه پرداخت دو دوازدهم حقوق و هزينه كل كشور بابت بهمن و اسفند ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-12-03'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113237'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10248280120995140099
+  path: 10248280120995140099/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/113237.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 68777
+  sha256: 500394a7032b223b3a022508f6662a237f4cbb3ddb074488bd160f131d223b9c
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/10248280120995140099/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1331-qavanin-10248280120995140099
+  source_id: '10248280120995140099'
+  title: قانون اجازه پرداخت دو دوازدهم حقوق و هزينه كل كشور بابت بهمن و اسفند ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-12-03'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113237'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10248280120995140099
+  path: 10248280120995140099/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10248280120995140099
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23761
+  sha256: 5b7ab3e25731fd3bf23d721b7916444b0b5e47cd7b6597df250078ffbb87c3f5
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/10248280120995140099/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1331-majlis-94335
+  source_id: '12755260228792466097'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت تير ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-05-12'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113204'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12755260228792466097
+  path: 12755260228792466097/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12755260228792466097
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 60458
+  sha256: a4b982fab3fc126e43f491783a756ecb599e336fb9376f3c5ce8bf523e5265d2
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-majlis-94335
+  source_id: '12755260228792466097'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت تير ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-05-12'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113204'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12755260228792466097
+  path: 12755260228792466097/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12755260228792466097
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 60457
+  sha256: a61c1702877f8dfffd893843a0d0e412badf60f0bf0cec92438413877fa3b54b
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-majlis-94335
+  source_id: '12755260228792466097'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت تير ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-05-12'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113204'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12755260228792466097
+  path: 12755260228792466097/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/113204.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 73738
+  sha256: 68615cad3e696d0c74b85d1fd89b69f32696335e2e2eff2b36b87c1ccbfad3de
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/12755260228792466097/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1331-majlis-94335
+  source_id: '12755260228792466097'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت تير ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-05-12'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113204'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12755260228792466097
+  path: 12755260228792466097/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12755260228792466097
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23799
+  sha256: 5450e7bf7e04edb6b3732c07f06af2149203d2d3b358a48cfafa139733de0fd3
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/12755260228792466097/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: false
+- document_id: ir-budget-1331-qavanin-12993201277369853937
+  source_id: '12993201277369853937'
+  title: اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت مرداد ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-06-08'
+  authority: هيات وزيران (دوره فترت)
+  qavanin_document_id: '240395'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12993201277369853937
+  path: 12993201277369853937/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12993201277369853937
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23015
+  sha256: 78e4e84f48c59f05268355a505a203eaabc7729a5eaee52802f725b4476bde27
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/12993201277369853937/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1331-majlis-94336
+  source_id: '14629567551702281197'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت مهر ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-08-11'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113220'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14629567551702281197
+  path: 14629567551702281197/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14629567551702281197
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 60342
+  sha256: 81ae2202ac16fff0819cd024d6d0e32a1984b38d365cc63bde8bc981cfcc0eba
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-majlis-94336
+  source_id: '14629567551702281197'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت مهر ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-08-11'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113220'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14629567551702281197
+  path: 14629567551702281197/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14629567551702281197
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 60341
+  sha256: ebf140e694d0d9c9f6c0d33ac0a28ba9b1154fd964a862c5d1622b259487e8ca
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-majlis-94336
+  source_id: '14629567551702281197'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت مهر ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-08-11'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113220'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14629567551702281197
+  path: 14629567551702281197/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/113220.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 72234
+  sha256: 1bc691a4ade8c32563619429c096d196daa13f06f0da2b5ca11a2888817c7265
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/14629567551702281197/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1331-majlis-94336
+  source_id: '14629567551702281197'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت مهر ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-08-11'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113220'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14629567551702281197
+  path: 14629567551702281197/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14629567551702281197
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23838
+  sha256: f1a0e56ca2643efd4637090e40d0fb78c043791acef39a726ee959af543f76b8
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/14629567551702281197/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: false
+- document_id: ir-budget-1331-qavanin-205375331849609381
+  source_id: '205375331849609381'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت ديماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-11-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113233'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=205375331849609381
+  path: 205375331849609381/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=205375331849609381
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 57900
+  sha256: eba4f541557e4cbc6718fdfb8f971eb1a394ba755a0f22f0bb6d885acacec5b1
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-qavanin-205375331849609381
+  source_id: '205375331849609381'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت ديماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-11-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113233'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=205375331849609381
+  path: 205375331849609381/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=205375331849609381
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 57898
+  sha256: 5edf90a6ead4ceb166e6bae65b42c1faefe6ed8790d1960b0d6251b7195ce0e9
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-qavanin-205375331849609381
+  source_id: '205375331849609381'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت ديماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-11-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113233'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=205375331849609381
+  path: 205375331849609381/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/113233.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 69008
+  sha256: 4a980aab9a2b241f03919b8bdcf49d396282dc0b2c03c4f1b578c950ff2c9b88
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/205375331849609381/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1331-qavanin-205375331849609381
+  source_id: '205375331849609381'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت ديماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-11-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113233'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=205375331849609381
+  path: 205375331849609381/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=205375331849609381
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23906
+  sha256: 1d4442458b38ad3a60a2aa622083549aa704acf8458393e60e5b7c6b77f03835
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/205375331849609381/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1331-majlis-94338
+  source_id: '5112442179382182216'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت آذرماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-10-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113229'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5112442179382182216
+  path: 5112442179382182216/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5112442179382182216
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 122014
+  sha256: bd61b1a2953b529361107f065db8ab8ac25368e26be19ab177031fed0cece4c2
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-majlis-94338
+  source_id: '5112442179382182216'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت آذرماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-10-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113229'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5112442179382182216
+  path: 5112442179382182216/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5112442179382182216
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 56211
+  sha256: dd589048fce341d83a71455fd331a4309f41124192be5fdc7beda40eaa663e85
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-majlis-94338
+  source_id: '5112442179382182216'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت آذرماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-10-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113229'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5112442179382182216
+  path: 5112442179382182216/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/113229.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 67600
+  sha256: c0e7dfffcac8a942ab0ca11ad22bbc7ecd14043fb7f08d87480f3b9080728c9c
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/5112442179382182216/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1331-majlis-94338
+  source_id: '5112442179382182216'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت آذرماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-10-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113229'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5112442179382182216
+  path: 5112442179382182216/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5112442179382182216
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23867
+  sha256: 813312649d6f5c190458514d3cc9591f8cebc5d6c47a57e9d5cb162add0bb45f
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/5112442179382182216/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1331-qavanin-5595512857243167767
+  source_id: '5595512857243167767'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت شهريور ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-07-13'
+  authority: هيات وزيران (دوره فترت)
+  qavanin_document_id: '240899'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5595512857243167767
+  path: 5595512857243167767/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5595512857243167767
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 39124
+  sha256: 440c0369014e0008b8a306cfddba9631f80bf5ee99f22190d7e543b2bdb05a1a
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-qavanin-5595512857243167767
+  source_id: '5595512857243167767'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت شهريور ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-07-13'
+  authority: هيات وزيران (دوره فترت)
+  qavanin_document_id: '240899'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5595512857243167767
+  path: 5595512857243167767/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/240899.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 44385
+  sha256: 0ae78c3e56a994313fce472d94c4770181680a7d3bedd4e5e5b048da955b0015
+  pdf_pages: 2
+  scan_page: null
+  archive_path: qavanin/5595512857243167767/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1331-qavanin-5595512857243167767
+  source_id: '5595512857243167767'
+  title: قانون اجازه پرداخت يكدوازدهم حقوق و هزينه كل كشور بابت شهريور ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-07-13'
+  authority: هيات وزيران (دوره فترت)
+  qavanin_document_id: '240899'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5595512857243167767
+  path: 5595512857243167767/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5595512857243167767
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23145
+  sha256: 162329a34a0bcd8dc99404b70b45692393de6ca0918b53a495d32dda177a62bf
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/5595512857243167767/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1331-majlis-94337
+  source_id: '7988315451675855270'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت آبان ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-09-20'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113225'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7988315451675855270
+  path: 7988315451675855270/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7988315451675855270
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 60259
+  sha256: f2035ffa8a3a0bb47d84cd9cc11bf2324e6d825bca5e8bbad6a08fb8272d2ed4
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-majlis-94337
+  source_id: '7988315451675855270'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت آبان ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-09-20'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113225'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7988315451675855270
+  path: 7988315451675855270/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7988315451675855270
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 60257
+  sha256: 060e67d30a151bfce50b955552f66f1eee4eb8ba717757708ae7254d5d2cefc6
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1331-majlis-94337
+  source_id: '7988315451675855270'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت آبان ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-09-20'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113225'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7988315451675855270
+  path: 7988315451675855270/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/113225.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 71447
+  sha256: 7cf9537dec88c7a9b383e7398ac89acb7f497c53307351de211c7389a14423a0
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/7988315451675855270/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1331-majlis-94337
+  source_id: '7988315451675855270'
+  title: قانون اجازه پرداخت يك دوازدهم حقوق و هزينه كل كشور بابت آبان ماه 1331
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1331-09-20'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113225'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7988315451675855270
+  path: 7988315451675855270/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7988315451675855270
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24438
+  sha256: 32660be03479f72b60328dba832c29a0072e69c1c4fc96d2e2737e820c3d8fe8
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/7988315451675855270/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

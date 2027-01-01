@@ -1,0 +1,81 @@
+schema_version: 1
+fiscal_year: 1328
+kind: law
+source: qavanin
+files:
+- path: 8583334866475183383/gazette-scans.zip
+  document_id: ir-budget-1328-law
+  source_id: '8583334866475183383'
+  title: قانون بودجه سال 1328 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8583334866475183383
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8583334866475183383
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 5095469
+  sha256: bcf2ddfbd5c95f8c28457f153dd893569582c143bc90ea3d2da42fe31dcb05fd
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1328-04-23'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113530'
+  bundle_pages: 6
+  bundle_manifest: manifest.yaml
+- path: 8583334866475183383/gazette.pdf
+  document_id: ir-budget-1328-law
+  source_id: '8583334866475183383'
+  title: قانون بودجه سال 1328 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/113530.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8583334866475183383
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 5972884
+  sha256: dd644d885b57cfa36881342794b77e60dd34572e6a66e301077ac357e64e9670
+  pdf_pages: 6
+  scan_page: null
+  approved_on: '1328-04-23'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113530'
+  archive_path: qavanin/8583334866475183383/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 8583334866475183383/original.html
+  document_id: ir-budget-1328-law
+  source_id: '8583334866475183383'
+  title: قانون بودجه سال 1328 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8583334866475183383
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8583334866475183383
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 110187
+  sha256: bd62cf35762e7f7678d3134a8ebc49ecb235507764c07da7f9e8898bf766c376
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1328-04-23'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113530'
+  archive_path: qavanin/8583334866475183383/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

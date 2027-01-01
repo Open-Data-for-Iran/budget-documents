@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1365
+kind: law
+source: qavanin
+files:
+- path: 14999855369535797407/gazette-scans.zip
+  document_id: ir-budget-1365-law
+  source_id: '14999855369535797407'
+  title: لايحه بودجه سال 1365 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14999855369535797407
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14999855369535797407
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 521457
+  sha256: 41d2f3b247fadd92095507328207f7de6c5614720acc9575568ad69211500aac
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1364-12-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83546'
+  bundle_pages: 9
+  bundle_manifest: manifest.yaml
+- path: 14999855369535797407/gazette.pdf
+  document_id: ir-budget-1365-law
+  source_id: '14999855369535797407'
+  title: لايحه بودجه سال 1365 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/83546.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14999855369535797407
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 453918
+  sha256: 72796a224965e19e9590b693233c9df14c2715b5ff59a386204351257dcec4ed
+  pdf_pages: 9
+  scan_page: null
+  approved_on: '1364-12-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83546'
+  archive_path: qavanin/14999855369535797407/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 14999855369535797407/original.html
+  document_id: ir-budget-1365-law
+  source_id: '14999855369535797407'
+  title: لايحه بودجه سال 1365 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14999855369535797407
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14999855369535797407
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 228514
+  sha256: 6bc19bfa8f9a683b3217f4d22b39ad615fbdaaa31d80ecfd2cce1cf311c751ae
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1364-12-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83546'
+  archive_path: qavanin/14999855369535797407/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 18192243229435967073/gazette.pdf
+  document_id: ir-budget-1365-qavanin-18192243229435967073
+  source_id: '18192243229435967073'
+  title: قانون اصلاح قانون بودجه سال 1365 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/111791.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18192243229435967073
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 38695
+  sha256: 8b35de45079256f5287bc5cec9ef36345aabb3755a92152c34ea8a65c9734727
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1365-12-14'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '111791'
+  archive_path: qavanin/18192243229435967073/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 18192243229435967073/original.html
+  document_id: ir-budget-1365-qavanin-18192243229435967073
+  source_id: '18192243229435967073'
+  title: قانون اصلاح قانون بودجه سال 1365 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=18192243229435967073
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18192243229435967073
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 29206
+  sha256: 3904d1751e95bdbea4241aeb62b860a99fc552444d1c535d642d9e14532d3d51
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1365-12-14'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '111791'
+  archive_path: qavanin/18192243229435967073/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

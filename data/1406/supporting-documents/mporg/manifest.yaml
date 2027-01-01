@@ -1,0 +1,43 @@
+schema_version: 1
+fiscal_year: 1406
+kind: supporting-documents
+source: mporg
+files:
+- path: 70fd2f25-8792-4b04-911e-76f31eb0fa87/original.pdf
+  document_id: ir-budget-1406-bill-support
+  source_id: 70fd2f25-8792-4b04-911e-76f31eb0fa87
+  title: اسناد پشتیبان لایحه بودجه سال ۱۴۰۶
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=70fd2f25-8792-4b04-911e-76f31eb0fa87&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3d3ca4b4-4678-4436-a651-8ac3f03b9c7c&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 8933637
+  sha256: 59d999da635e630efdea3b5068cb9a1f28fbb26b02d469f7052942315731ef20
+  pdf_pages: 402
+  archive_path: mporg/70fd2f25-8792-4b04-911e-76f31eb0fa87/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: fe7b6f0f-6864-471c-a092-7d091978a057/original.pdf
+  document_id: ir-budget-1406-bill-support
+  source_id: fe7b6f0f-6864-471c-a092-7d091978a057
+  title: اسناد پشتیبان لایحه بودجه سال ۱۴۰۶
+  document_type: supporting_document
+  category: Bill supporting document
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=fe7b6f0f-6864-471c-a092-7d091978a057&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3d3ca4b4-4678-4436-a651-8ac3f03b9c7c&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 8912486
+  sha256: 146fbff782bd281ba2e9187fcd1e98f9760f964eebf55989c003f3550a071598
+  pdf_pages: 402
+  archive_path: mporg/fe7b6f0f-6864-471c-a092-7d091978a057/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

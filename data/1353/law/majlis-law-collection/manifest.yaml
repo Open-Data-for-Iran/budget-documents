@@ -1,0 +1,300 @@
+schema_version: 1
+fiscal_year: 1353
+kind: law
+source: majlis-law-collection
+files:
+- path: 1353-law-section-01-majlis-melli-23-11-1/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-01-majlis-melli-23-11-1
+  source_id: 1353-law-section-01-majlis-melli-23-11-1
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت اول ماده واحده و تبصره‌ها
+  document_type: law_section
+  category: Law section 01
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_1.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 3346087
+  sha256: 21a4505ea89553db18eccf6f5f46051d7da182d26a6b7a0d20d7e28b2f862b9f
+  pdf_pages: 18
+  archive_path: mashruteh/1353-law-section-01-majlis-melli-23-11-1/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 1
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/0/04/Majlis_Melli_23_11_1.pdf
+- path: 1353-law-section-02-majlis-melli-23-11-2/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-02-majlis-melli-23-11-2
+  source_id: 1353-law-section-02-majlis-melli-23-11-2
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت دوم جداول خلاصه
+  document_type: law_section
+  category: Law section 02
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_2.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 942314
+  sha256: 908c81e46e013949cf738ae9e9aa67af43e73849891a713b319297de02b4a22f
+  pdf_pages: 10
+  archive_path: mashruteh/1353-law-section-02-majlis-melli-23-11-2/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 2
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/9/93/Majlis_Melli_23_11_2.pdf
+- path: 1353-law-section-03-majlis-melli-23-11-3/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-03-majlis-melli-23-11-3
+  source_id: 1353-law-section-03-majlis-melli-23-11-3
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت سوم پیش‌بینی درآمدها و سایر منابع نامین اعتبار
+  document_type: law_section
+  category: Law section 03
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_3.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 6086445
+  sha256: 8c1df0243d7c6013e2484220ebfb89da96beb0400ca1f7b29517e865e91b498d
+  pdf_pages: 18
+  archive_path: mashruteh/1353-law-section-03-majlis-melli-23-11-3/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 3
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/2/22/Majlis_Melli_23_11_3.pdf
+- path: 1353-law-section-04-majlis-melli-23-11-4/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-04-majlis-melli-23-11-4
+  source_id: 1353-law-section-04-majlis-melli-23-11-4
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت چهارم هزینه‌ها و سایر پرداخت‌ها برحسب دستگاه‌ها و ردیف‌ها
+  document_type: law_section
+  category: Law section 04
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_4.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 10599351
+  sha256: f95afdd801480adfaf4faaac965442b69c0dd803c365ba2dfe713f4e0936304b
+  pdf_pages: 26
+  archive_path: mashruteh/1353-law-section-04-majlis-melli-23-11-4/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 4
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/7/79/Majlis_Melli_23_11_4.pdf
+- path: 1353-law-section-05-majlis-melli-23-11-5/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-05-majlis-melli-23-11-5
+  source_id: 1353-law-section-05-majlis-melli-23-11-5
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت پنجم اعتبارات دستگاه‌ها و ردیف‌ها بر حسب برنامه و مواد
+    هزینه
+  document_type: law_section
+  category: Law section 05
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_5.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 62966272
+  sha256: bced081dfd39bef079de5ea7eed62f295c46bf808bb45d5f60c85d104e453ca9
+  pdf_pages: 110
+  archive_path: mashruteh/1353-law-section-05-majlis-melli-23-11-5/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 5
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/4/46/Majlis_Melli_23_11_5.pdf
+- path: 1353-law-section-06-majlis-melli-23-11-6/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-06-majlis-melli-23-11-6
+  source_id: 1353-law-section-06-majlis-melli-23-11-6
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت ششم اعتبارات بودجه عمومی بر حسب امور فصل و برنامه
+  document_type: law_section
+  category: Law section 06
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_6.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 30763743
+  sha256: 3d4ee0edf21c21328d0411580b1e84eb37d56b0a3ab86b57b7433d6e23121f65
+  pdf_pages: 54
+  archive_path: mashruteh/1353-law-section-06-majlis-melli-23-11-6/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 6
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/d/d5/Majlis_Melli_23_11_6.pdf
+- path: 1353-law-section-07-majlis-melli-23-11-7/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-07-majlis-melli-23-11-7
+  source_id: 1353-law-section-07-majlis-melli-23-11-7
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت هفتم توزیع اعتبارات جاری وزارت آموزش و پرورش در مناطق
+  document_type: law_section
+  category: Law section 07
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_7.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 32501564
+  sha256: 71ef8d7ee7ed1257956b209248c9916e05ff43b067a1ab3b2cf22f7ea592d7e3
+  pdf_pages: 70
+  archive_path: mashruteh/1353-law-section-07-majlis-melli-23-11-7/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 7
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/6/66/Majlis_Melli_23_11_7.pdf
+- path: 1353-law-section-08-majlis-melli-23-11-8/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-08-majlis-melli-23-11-8
+  source_id: 1353-law-section-08-majlis-melli-23-11-8
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت هشتم اعتبارات طرح‌های خاص ناحیه‌ای استان‌ها و فرمانداری‌های
+    کل
+  document_type: law_section
+  category: Law section 08
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_8.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 2045440
+  sha256: c83bd0f99bbe0a58c4481a160b37f138053ac19f01e1104dccdd93a00a8286cc
+  pdf_pages: 6
+  archive_path: mashruteh/1353-law-section-08-majlis-melli-23-11-8/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 8
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/0/0b/Majlis_Melli_23_11_8.pdf
+- path: 1353-law-section-09-majlis-melli-23-11-9/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-09-majlis-melli-23-11-9
+  source_id: 1353-law-section-09-majlis-melli-23-11-9
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت نهم عملکرد بودجه شرکت‌های دولتی و موسسات انتفاعی وابسته
+    به دولت
+  document_type: law_section
+  category: Law section 09
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_9.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 22026558
+  sha256: ab59b5defacbe7bfb92d2d4f94a72c2694e6f4086e78dd3b230a2aa13b50d755
+  pdf_pages: 27
+  archive_path: mashruteh/1353-law-section-09-majlis-melli-23-11-9/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 9
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/b/b3/Majlis_Melli_23_11_9.pdf
+- path: 1353-law-section-10-majlis-melli-23-11-10/document.pdf
+  document_id: ir-budget-1353-mashruteh-1353-law-section-10-majlis-melli-23-11-10
+  source_id: 1353-law-section-10-majlis-melli-23-11-10
+  title: قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور - قسمت دهم بودجه سایر موسسات
+  document_type: law_section
+  category: Law section 10
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_11_10.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 11768692
+  sha256: 5111d3ed693a736ca5bf36ce7006cd699673847b59b16f424aa9c78c45269b4c
+  pdf_pages: 21
+  archive_path: mashruteh/1353-law-section-10-majlis-melli-23-11-10/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  parent_document_id: ir-budget-1353-law
+  part_number: 10
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/9/99/Majlis_Melli_23_11_10.pdf
+- path: islamic-majlis-02-p345/document.pdf
+  document_id: ir-budget-1353-wikimedia-islamic-majlis-02-p345
+  source_id: islamic-majlis-02-p345
+  title: قانون اصلاح تبصره ۵۶ قانون بودجه اصلاحی سال ۱۳۵۲ و بودجه سال ۱۳۵۳ کل کشور
+  document_type: amendment
+  category: Amendment
+  scope: National
+  edition: Second printing
+  language: fa
+  source_url: null
+  approved_on: '1365-09-18'
+  authority: Islamic Consultative Assembly
+  source_page: https://commons.wikimedia.org/wiki/File:%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%AF%D9%88%D9%85%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_(%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B7)_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  acquisition: Extracted without rasterizing from the user-downloaded SHA-1 verified Commons parent law book.
+  format: pdf
+  role: law_book_excerpt
+  bytes: 82277
+  sha256: 1820ad392ad9014d7fd189cd85173efb68902f66ae826f17b0a22650c6aaddae
+  pdf_pages: 1
+  parent_pdf_filename: مجموعه_قوانین_دومین_دوره_مجلس_شورای_اسلامی_(۷_خرداد_۱۳۶۳_تا_۶_خرداد_۱۳۶۷)_-_اداره_کل_فرهنگی_و_روابط_عمومی_مجلس_شورای_اسلامی.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/8/83/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%AF%D9%88%D9%85%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B7%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  parent_pdf_sha256: 586723801339382a032ec9cc99c2934209179f6f5c71d4e1ca64f532382e6e6f
+  parent_pdf_pages: '419'
+  parent_page_verification: Extracted original PDF pages using PyMuPDF; all page dimensions and grayscale pixel bytes equal
+    to parent at 36 dpi. Printed law start and ending page checked against contents.
+  archive_path: wikimedia/islamic-majlis-02-p345/document.pdf
+  availability_evidence: Printed subject and chronological indexes checked against source pages; printed pages 345, physical
+    PDF pages 419. Full original scan pages retained; adjacent laws may share boundary pages. Not a claim that external annexes
+    are present. Also concerns revised budget 1352.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/8/83/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%AF%D9%88%D9%85%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B7%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf

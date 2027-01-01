@@ -1,0 +1,229 @@
+schema_version: 1
+fiscal_year: 1358
+kind: law
+source: qavanin
+files:
+- path: 10379060862741769571/gazette.pdf
+  document_id: ir-budget-1358-supplement
+  source_id: '10379060862741769571'
+  title: لايحه قانوني متمم بودجه سال 1358 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/83431.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10379060862741769571
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 127273
+  sha256: b84227af51ce3b076e8ce3d8bc3bcb0d8a7261eb0beead247fa76209d95c00e8
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1358-10-05'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '83431'
+  archive_path: qavanin/10379060862741769571/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10379060862741769571/letter.pdf
+  document_id: ir-budget-1358-supplement
+  source_id: '10379060862741769571'
+  title: لايحه قانوني متمم بودجه سال 1358 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/83431.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10379060862741769571
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 260152
+  sha256: 588bba63de2302278280efeb201e15ffddf4b2b5ca2e89438d6854201627dacc
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1358-10-05'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '83431'
+  archive_path: qavanin/10379060862741769571/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10379060862741769571/original.html
+  document_id: ir-budget-1358-supplement
+  source_id: '10379060862741769571'
+  title: لايحه قانوني متمم بودجه سال 1358 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10379060862741769571
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10379060862741769571
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 40568
+  sha256: 518c87c78f83bf65d9fc69ea17a8db1206cc2a9e61bad32cbe64df4d61794896
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1358-10-05'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '83431'
+  archive_path: qavanin/10379060862741769571/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 14089152593322445596/gazette-scans.zip
+  document_id: ir-budget-1358-law
+  source_id: '14089152593322445596'
+  title: لايحه بودجه سال 1358
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14089152593322445596
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14089152593322445596
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 239325
+  sha256: 93a8e5b8f49e185504fc558e97c261276d650bfddcb496e9373e7863eaefff2a
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1358-05-27'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '83671'
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- path: 14089152593322445596/gazette.pdf
+  document_id: ir-budget-1358-law
+  source_id: '14089152593322445596'
+  title: لايحه بودجه سال 1358
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/83671.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14089152593322445596
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 290026
+  sha256: 2e240abfa89f8d3391d47fb232f0bf274082c449fddf69770f62d9e292911353
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1358-05-27'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '83671'
+  archive_path: qavanin/14089152593322445596/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 14089152593322445596/original.html
+  document_id: ir-budget-1358-law
+  source_id: '14089152593322445596'
+  title: لايحه بودجه سال 1358
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14089152593322445596
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14089152593322445596
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 87196
+  sha256: 98c1f0cee814b1927f942c75f5797ba95d273583c76b714d49a944e787c8d326
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1358-05-27'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '83671'
+  archive_path: qavanin/14089152593322445596/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1358-qavanin-4360246511831610112
+  source_id: '4360246511831610112'
+  title: لايحه قانوني الحاقي به تبصره 24 قانون بودجه سال 1358
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1358-09-24'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '87273'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4360246511831610112
+  path: 4360246511831610112/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4360246511831610112
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 46059
+  sha256: c9bb6e3c18d56fd1b51afd9ad204ac639c94afe077cbed8363f71d67d56ad2f6
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1358-qavanin-4360246511831610112
+  source_id: '4360246511831610112'
+  title: لايحه قانوني الحاقي به تبصره 24 قانون بودجه سال 1358
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1358-09-24'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '87273'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4360246511831610112
+  path: 4360246511831610112/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/87273.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 55312
+  sha256: 217ef4c52ea39f9ecba57e4c49eb03a000cbb88ee6d0f8053d3474be7319e05a
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/4360246511831610112/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1358-qavanin-4360246511831610112
+  source_id: '4360246511831610112'
+  title: لايحه قانوني الحاقي به تبصره 24 قانون بودجه سال 1358
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1358-09-24'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '87273'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4360246511831610112
+  path: 4360246511831610112/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4360246511831610112
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23532
+  sha256: cb118ea84687a7bf7e2516d05fd3a8c97a89414d94f37930fab6dc574fb4cafb
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/4360246511831610112/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

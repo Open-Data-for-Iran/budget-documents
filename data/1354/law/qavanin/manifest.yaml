@@ -1,0 +1,85 @@
+schema_version: 1
+fiscal_year: 1354
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1354-law
+  source_id: '17606128833145737493'
+  title: قانون بودجه اصلاحي سال 1353 و بودجه سال 1354 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17606128833145737493
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17606128833145737493
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 358032
+  sha256: 56dcf5e1b66df1f00a39653a632eded3158de4c8dc618b102ea16e089ea96ecf
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1353-11-15'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84280'
+  path: 17606128833145737493/gazette-scans.zip
+  bundle_pages: 7
+  bundle_manifest: manifest.yaml
+- path: 17606128833145737493/letter-scans.zip
+  document_id: ir-budget-1354-law
+  source_id: '17606128833145737493'
+  title: قانون بودجه اصلاحي سال 1353 و بودجه سال 1354 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17606128833145737493
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17606128833145737493
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 40057
+  sha256: d8b5b64925532db9cef3d0fcdf468bb833734d100eed80ba827e7a143aa9639d
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1353-11-15'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84280'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 17606128833145737493/original.html
+  document_id: ir-budget-1354-law
+  source_id: '17606128833145737493'
+  title: قانون بودجه اصلاحي سال 1353 و بودجه سال 1354 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17606128833145737493
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17606128833145737493
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 135077
+  sha256: 325a4ac9a88add75f0f9b96138f8f7a39f627e8a32e9bdbeb6eb6abc606a0f26
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1353-11-15'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84280'
+  archive_path: qavanin/17606128833145737493/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

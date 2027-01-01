@@ -1,0 +1,142 @@
+schema_version: 1
+fiscal_year: 1386
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1386-p1.pdf
+  document_id: ir-budget-1386-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1386-gbud1386-p1
+  title: قانون بودجه سال 1386 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1342563
+  sha256: 431189bc08ac670f0f23460a457774b1c94d881831a991b4017d639fb3b6cf7a
+  pdf_pages: 261
+  archive_path: mporg-library/1386-gbud1386-p1/GBUD1386-p1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02-supplement/GBUD1386-p2-z.pdf
+  document_id: ir-budget-1386-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1386-gbud1386-p2-z
+  title: قانون بودجه سال 1386 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 536903
+  sha256: 43cb091e8c6790b300ae827f3531162cb6681662ab0c4854fdb5fe65d5c0e6cc
+  pdf_pages: 148
+  archive_path: mporg-library/1386-gbud1386-p2-z/GBUD1386-p2-z.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1386-p2.pdf
+  document_id: ir-budget-1386-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1386-gbud1386-p2
+  title: قانون بودجه سال 1386 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 490225
+  sha256: 307f5f598da0714e297d9576e740fbfd8d7fe8f7983884a4d0a6f278df5414f9
+  pdf_pages: 107
+  archive_path: mporg-library/1386-gbud1386-p2/GBUD1386-p2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1386-p3.pdf
+  document_id: ir-budget-1386-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1386-gbud1386-p3
+  title: قانون بودجه سال 1386 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1059205
+  sha256: 76d829bf52cf33e838a5b90f7900ff3bff02fd7c5e87cf57479098ffbf2eb5ef
+  pdf_pages: 240
+  archive_path: mporg-library/1386-gbud1386-p3/GBUD1386-p3.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-04/GBUD1386-p4.pdf
+  document_id: ir-budget-1386-law-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  source_id: 1386-gbud1386-p4
+  title: قانون بودجه سال 1386 کل کشور - پیوست 4
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2777690
+  sha256: 338c26a2e3b011369e9194ebf9d0039d3dba74205cb566552501b0657d21045e
+  pdf_pages: 524
+  archive_path: mporg-library/1386-gbud1386-p4/GBUD1386-p4.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main/GBUD1386.pdf
+  document_id: ir-budget-1386-law
+  source_id: 1386-gbud1386
+  title: قانون بودجه سال 1386 کل کشور
+  document_type: budget_law
+  category: Law and main budget tables
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown. Copied byte-for-byte from BudgetIR raw archive.
+  role: publication
+  format: pdf
+  bytes: 2998290
+  sha256: 06a2c329284834e0584f409a34a6b6736c0e2753b7202c3555101b4682606a35
+  pdf_pages: 651
+  archive_path: mporg-library/1386-gbud1386/GBUD1386.pdf
+  availability_evidence: Contributor reports the original historical files are now out of reach; library portal URL is known,
+    individual download URL unverified. Official PBO main law and budget tables, 651 pages; longer distinct edition than 363-page
+    Iran Data Portal copy.

@@ -1,0 +1,34 @@
+schema_version: 1
+fiscal_year: 1323
+kind: law
+source: majlis-law-collection
+files:
+- path: 1323-interim-spending-scan1323/document.pdf
+  document_id: ir-budget-1323-mashruteh-1323-interim-spending-scan1323
+  source_id: 1323-interim-spending-scan1323
+  title: Majlis_Melli_14.pdf, PDF pp. 215–222, 243–251
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_14.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: law_book_excerpt
+  format: pdf
+  bytes: 1605188
+  sha256: 664a1a0ad2c0e834839065083bdb2e33c3e0624360bf79cdc89a482d7f3aedb3
+  pdf_pages: 17
+  archive_path: mashruteh/1323-interim-spending-scan1323/document.pdf
+  availability_evidence: Full parent PDF now archived in Khazen; excerpt-to-parent page correspondence verified.
+  scan_page: null
+  parent_pdf_filename: Majlis_Melli_14.pdf
+  parent_pdf_url: https://mashruteh.org/wiki/images/4/4e/Majlis_Melli_14.pdf
+  parent_pdf_sha256: 55e254d2c93160ba12d749c1d48cba97ace57f6c310ec01d8fa0d1e8a2214782
+  parent_pdf_pages: 215-222, 243-251
+  parent_page_verification: All specified physical PDF pages match the archived parent rendered at 36 dpi grayscale (same
+    dimensions and pixels); page ranges are 1-based inclusive.
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/4/4e/Majlis_Melli_14.pdf

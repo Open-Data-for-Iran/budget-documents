@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1337
+kind: law
+source: qavanin
+files:
+- path: 5221803000469504473/gazette-scans.zip
+  document_id: ir-budget-1337-law
+  source_id: '5221803000469504473'
+  title: قانون بودجه سال 1337 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5221803000469504473
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5221803000469504473
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 335693
+  sha256: 4c2926efc879aa5f9f3bda2a3bcbcac78ceaecd3469a14c0352f6b14a14a0a24
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1336-12-29'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113872'
+  bundle_pages: 8
+  bundle_manifest: manifest.yaml
+- path: 5221803000469504473/gazette.pdf
+  document_id: ir-budget-1337-law
+  source_id: '5221803000469504473'
+  title: قانون بودجه سال 1337 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/113872.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5221803000469504473
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 406970
+  sha256: 3541409cfde148dcd7df2d6d439c274bcd69282268b8845cb99db990110ed9d4
+  pdf_pages: 8
+  scan_page: null
+  approved_on: '1336-12-29'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113872'
+  archive_path: qavanin/5221803000469504473/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 5221803000469504473/original.html
+  document_id: ir-budget-1337-law
+  source_id: '5221803000469504473'
+  title: قانون بودجه سال 1337 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5221803000469504473
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5221803000469504473
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 105642
+  sha256: 1a331dd8f2fcf0a5219ced7e97a7629e7890f71ab452dfcbb44169384a5dfe14
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1336-12-29'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113872'
+  archive_path: qavanin/5221803000469504473/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 7507911171753449337/gazette.pdf
+  document_id: ir-budget-1337-supplement
+  source_id: '7507911171753449337'
+  title: قانون متمم بودجه سال 1337 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/113873.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7507911171753449337
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 123530
+  sha256: 5c0b1ef05636d65b6f95ef8dc1b9c26da6f9b69ca91cd700a8e60e5b5ec028c8
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1336-12-29'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113873'
+  archive_path: qavanin/7507911171753449337/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 7507911171753449337/original.html
+  document_id: ir-budget-1337-supplement
+  source_id: '7507911171753449337'
+  title: قانون متمم بودجه سال 1337 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7507911171753449337
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7507911171753449337
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 36918
+  sha256: 5a7dc3f7734368f686a784f77ad84b2009e0e599fb04805630d4d543219fdaa8
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1336-12-29'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113873'
+  archive_path: qavanin/7507911171753449337/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

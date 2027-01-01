@@ -1,0 +1,27 @@
+schema_version: 1
+fiscal_year: 1355
+kind: supporting-documents
+source: mashruteh
+files:
+- path: 1355-parliamentary-record-moz-24-36/document.pdf
+  document_id: ir-budget-1355-mashruteh-1355-parliamentary-record-moz-24-36
+  source_id: 1355-parliamentary-record-moz-24-36
+  title: Final budget vote and text in Majlis proceedings · session 36
+  document_type: parliamentary_record
+  category: Parliamentary record
+  scope: Proceedings
+  edition: New
+  language: fa
+  source_url: https://mashruteh.info/wiki/images/0/05/Moz_24_36.pdf
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 10269918
+  sha256: 950031c505919a96584f176c8f2f0f970ec094986ab2aad2c0846caf36ac5845
+  pdf_pages: 17
+  archive_path: mashruteh/1355-parliamentary-record-moz-24-36/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Supporting evidence only; not classified
+    as an annual budget law.
+  scan_page: null

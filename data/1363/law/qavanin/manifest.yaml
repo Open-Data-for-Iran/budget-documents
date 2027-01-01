@@ -1,0 +1,108 @@
+schema_version: 1
+fiscal_year: 1363
+kind: law
+source: qavanin
+files:
+- path: 4345108776978666515/gazette-scans.zip
+  document_id: ir-budget-1363-law
+  source_id: '4345108776978666515'
+  title: ‌قانون بودجه سال 1363 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4345108776978666515
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4345108776978666515
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 651317
+  sha256: 71d227b898c798fe0f40be2d63eb2e6ca6b9cae92701cf9c36ed8a9e3a1348b9
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1362-12-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83410'
+  bundle_pages: 12
+  bundle_manifest: manifest.yaml
+- path: 4345108776978666515/gazette.pdf
+  document_id: ir-budget-1363-law
+  source_id: '4345108776978666515'
+  title: ‌قانون بودجه سال 1363 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/83410.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4345108776978666515
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 566668
+  sha256: 61c00ffcccac14bd226aa38ddba854e0f885feb915bf0d17dfc3367942756c2e
+  pdf_pages: 12
+  scan_page: null
+  approved_on: '1362-12-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83410'
+  archive_path: qavanin/4345108776978666515/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 4345108776978666515/letter-scans.zip
+  document_id: ir-budget-1363-law
+  source_id: '4345108776978666515'
+  title: ‌قانون بودجه سال 1363 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4345108776978666515
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4345108776978666515
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 28477
+  sha256: 494caad4ca4bb50d61772db598af2360ad8b5ec1ef01a7ee7bf002bcb5e6c39d
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1362-12-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83410'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 4345108776978666515/original.html
+  document_id: ir-budget-1363-law
+  source_id: '4345108776978666515'
+  title: ‌قانون بودجه سال 1363 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4345108776978666515
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4345108776978666515
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 285184
+  sha256: efc02202ad13282ceeaa0be8142d6ff28fcce94416d398177e03745ab8bd9925
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1362-12-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83410'
+  archive_path: qavanin/4345108776978666515/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

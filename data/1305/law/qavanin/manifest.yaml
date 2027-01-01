@@ -1,0 +1,109 @@
+schema_version: 1
+fiscal_year: 1305
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1305-qavanin-14807217353671044144
+  source_id: '14807217353671044144'
+  title: قانون اجازۀ پرداخت 4/12 بودجه مصوب 1304 بابت مخارج مملكتي در چهارماهه آخر 1305
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1305-09-29'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115791'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14807217353671044144
+  path: 14807217353671044144/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14807217353671044144
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23548
+  sha256: f384390cde414418d666105dbde6508de8983a2a442bc17affc3cd1c9623311f
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/14807217353671044144/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1305-qavanin-16654514223306890281
+  source_id: '16654514223306890281'
+  title: قانون اجازۀ پرداخت چهار دوازدهم بودجۀ مصوب 1304 بابت مخارج چهارماهۀ سنه 1305 مملكتي
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1304-11-21'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115939'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16654514223306890281
+  path: 16654514223306890281/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=16654514223306890281
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 26780
+  sha256: 79ad8ef40435f653234e819d1901429db0e06a6663a4d4cf2a659743cf4fd43c
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/16654514223306890281/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: false
+- document_id: ir-budget-1305-majlis-91519
+  source_id: '506278566187085684'
+  title: قانون اجازه پرداخت مخارج مملكتي بابت مهر و آبان ماه 1305
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1305-08-01'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115704'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=506278566187085684
+  path: 506278566187085684/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=506278566187085684
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23352
+  sha256: f5a4a12a0f6e0eb774d474b0b0fe98c7af1f41176e175cc86934bcae861c819c
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/506278566187085684/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1305-qavanin-7715893159319422275
+  source_id: '7715893159319422275'
+  title: قانون تمديد مهلت مادۀ اول قانون اجازه پرداخت بودجه‌هاي مملكتي براي دوماهه ا مرداد و شهريور 1305
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1305-06-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115460'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7715893159319422275
+  path: 7715893159319422275/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7715893159319422275
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24009
+  sha256: cb2c41814f849149d14c88df23c0409b8f3d3f591483ab41bfd14ea3656f028b
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/7715893159319422275/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1350
+kind: law
+source: qavanin
+files:
+- path: 14611605158190420624/letter.pdf
+  document_id: ir-budget-1350-supplement
+  source_id: '14611605158190420624'
+  title: قانون متمم بودجه سال 1350 كل كشور ‌
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/86508.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14611605158190420624
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 54356
+  sha256: fcd4672675b9a463ef216535e9dd3305c49732103b58bfe0f14007bba48ca264
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1350-10-16'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '86508'
+  archive_path: qavanin/14611605158190420624/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 14611605158190420624/original.html
+  document_id: ir-budget-1350-supplement
+  source_id: '14611605158190420624'
+  title: قانون متمم بودجه سال 1350 كل كشور ‌
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14611605158190420624
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14611605158190420624
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 84462
+  sha256: 958da5eab989d22b90bcbe6badeb25c971cb76175f0ea76ed6f7c6cfdf62dac5
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1350-10-16'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '86508'
+  archive_path: qavanin/14611605158190420624/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 15714471560878949606/gazette-scans.zip
+  document_id: ir-budget-1350-law
+  source_id: '15714471560878949606'
+  title: قانون بودجه سال 1350 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15714471560878949606
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15714471560878949606
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 208474
+  sha256: 1a4687629c138f176520f488a4a0302387da13c4910c2e02612cc3578224c4ff
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1349-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '86338'
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- path: 15714471560878949606/gazette.pdf
+  document_id: ir-budget-1350-law
+  source_id: '15714471560878949606'
+  title: قانون بودجه سال 1350 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/86338.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15714471560878949606
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 238311
+  sha256: d7f88d96f4d5e88c35cc335fd1e0d4d8298c6ab91572c6fbf997848f2bd2e9e6
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1349-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '86338'
+  archive_path: qavanin/15714471560878949606/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 15714471560878949606/original.html
+  document_id: ir-budget-1350-law
+  source_id: '15714471560878949606'
+  title: قانون بودجه سال 1350 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15714471560878949606
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15714471560878949606
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 59074
+  sha256: 281dcfeee806e14263f863e31bed6990336e60f4ca2e2cc6ee5cea73e0db68df
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1349-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '86338'
+  archive_path: qavanin/15714471560878949606/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,47 @@
+schema_version: 1
+fiscal_year: 1403
+kind: supporting-documents
+source: mporg
+files:
+- source_id: a8cbbde9-61c7-4424-abb4-e220924bf828
+  document_id: ir-budget-1403-law-signature-majlis
+  title: نامه ابلاغ قانون بودجه سال 1403 کل کشور (رئیس مجلس)
+  document_type: signature_page
+  category: Signature page
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=a8cbbde9-61c7-4424-abb4-e220924bf828
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=4b51f956-8d76-4241-a8df-7e0ab206309b&t=29
+  acquisition: direct MPORG news-linked download 2027-01-01
+  approved_on: '1403-02-31'
+  path: a8cbbde9-61c7-4424-abb4-e220924bf828/original.pdf
+  format: pdf
+  role: publication
+  sha256: 16f55e084349d808f1f1ccd4c7e760a150441ba3abc549f39d2c59457cec9bc7
+  bytes: 26855
+  pdf_pages: 1
+  archive_path: mporg/a8cbbde9-61c7-4424-abb4-e220924bf828/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    One-page signed transmission by speaker, original legal evidence, not full annual budget.
+- source_id: ce76266d-194d-415a-b5a8-38693e5578e8
+  document_id: ir-budget-1403-law-signature-presidency
+  title: نامه ابلاغ قانون بودجه سال 1403 کل کشور (سرپرست ریاست جمهوری)
+  document_type: signature_page
+  category: Signature page
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=ce76266d-194d-415a-b5a8-38693e5578e8
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=4b51f956-8d76-4241-a8df-7e0ab206309b&t=29
+  acquisition: direct MPORG news-linked download 2027-01-01
+  approved_on: '1403-02-31'
+  path: ce76266d-194d-415a-b5a8-38693e5578e8/original.pdf
+  format: pdf
+  role: publication
+  sha256: 1b9854a8d3072b0506a0b2527247c8a1251a54576020e65a829dd3be15fb4b4b
+  bytes: 142817
+  pdf_pages: 1
+  archive_path: mporg/ce76266d-194d-415a-b5a8-38693e5578e8/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    One-page acting-president promulgation to MPORG, different letter from the speaker transmission.

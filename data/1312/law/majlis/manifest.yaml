@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1312
+kind: law
+source: majlis
+files:
+- path: 92942/extracted.html
+  document_id: ir-budget-1312-supplement
+  source_id: '92942'
+  title: قانون متمم بودجه سال ۱۳۱۲ مملکتی
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/92942
+  source_page: https://rc.majlis.ir/fa/law/show/92942
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 41836
+  sha256: 7460846cfa5d60a3bf4deef28c7c5b45ce104ba103b9dde268a2e9111511f43e
+  pdf_pages: null
+  archive_path: majlis/92942/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

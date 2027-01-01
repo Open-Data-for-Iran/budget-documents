@@ -1,0 +1,146 @@
+schema_version: 1
+fiscal_year: 1402
+kind: circular
+source: mporg
+files:
+- source_id: 52cba759-cd41-44b2-81a3-bb200618c967
+  document_id: ir-budget-1402-circular
+  title: بخشنامه بودجه سال 1402 كل كشور
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=52cba759-cd41-44b2-81a3-bb200618c967
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/3ab77cba-913f-4b08-a722-4c82ad8ceab0/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 396199
+  sha256: ee32ab78e1393f7a05e73e32074d067ca8bdecdd76c54b5db0cd9f9bbcf89351
+  pdf_pages: 10
+  archive_path: mporg/52cba759-cd41-44b2-81a3-bb200618c967/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers.
+  path: 52cba759-cd41-44b2-81a3-bb200618c967/original.pdf
+- source_id: d240c0be-5c5a-49a0-b2c5-a299466cdd69
+  document_id: ir-budget-1402-circular-annex-1
+  annex_number: 1
+  annex_number_source: publication_id
+  title: بخشنامه بودجه سال 1402 - پيوست شماره يك
+  document_type: circular_annex
+  category: Circular annex 1
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=d240c0be-5c5a-49a0-b2c5-a299466cdd69
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/3ab77cba-913f-4b08-a722-4c82ad8ceab0/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 334246
+  sha256: 3b63b32a642b831bbaeda7e398e31253033c2623c6c7645b55ab5f041e4464d7
+  pdf_pages: 1
+  archive_path: mporg/d240c0be-5c5a-49a0-b2c5-a299466cdd69/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers. Also found in unlabeled legacy links in the 1404 circular page;
+    annex 1 external 2022 Metror reference independently confirmed.
+  path: d240c0be-5c5a-49a0-b2c5-a299466cdd69/original.pdf
+- source_id: bead0d24-4d49-4f0d-8f98-83a32aac9689
+  document_id: ir-budget-1402-circular-annex-2
+  annex_number: 2
+  annex_number_source: publication_id
+  title: بخشنامه بودجه سال 1402 - پيوست شماره دو
+  document_type: circular_annex
+  category: Circular annex 2
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=bead0d24-4d49-4f0d-8f98-83a32aac9689
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/3ab77cba-913f-4b08-a722-4c82ad8ceab0/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 609265
+  sha256: b5aaa3bf40f9ffd72b3b41cae0892d9aeb6aa79a5a3d9d2b372a2fea39632aa3
+  pdf_pages: 22
+  archive_path: mporg/bead0d24-4d49-4f0d-8f98-83a32aac9689/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers. Also found in unlabeled legacy links in the 1404 circular page;
+    annex 1 external 2022 Metror reference independently confirmed.
+  path: bead0d24-4d49-4f0d-8f98-83a32aac9689/original.pdf
+- source_id: 96b3fa51-2c28-4e13-b9ec-f8efbe3de073
+  document_id: ir-budget-1402-circular-annex-3
+  annex_number: 3
+  annex_number_source: publication_id
+  title: بخشنامه بودجه سال 1402 - پيوست شماره سه
+  document_type: circular_annex
+  category: Circular annex 3
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=96b3fa51-2c28-4e13-b9ec-f8efbe3de073
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/3ab77cba-913f-4b08-a722-4c82ad8ceab0/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 525297
+  sha256: dfdd63701f7b575c6d0e40c6bc510e1ee99e293e37c178b81839a6b3f1ec627a
+  pdf_pages: 17
+  archive_path: mporg/96b3fa51-2c28-4e13-b9ec-f8efbe3de073/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers. Also found in unlabeled legacy links in the 1404 circular page;
+    annex 1 external 2022 Metror reference independently confirmed.
+  path: 96b3fa51-2c28-4e13-b9ec-f8efbe3de073/original.pdf
+- source_id: 8fad8801-af13-4b73-97a9-296fa9cfece0
+  document_id: ir-budget-1402-circular-annex-4
+  annex_number: 4
+  annex_number_source: publication_id
+  title: بخشنامه بودجه سال 1402 - پيوست شماره چهار
+  document_type: circular_annex
+  category: Circular annex 4
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=8fad8801-af13-4b73-97a9-296fa9cfece0
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/3ab77cba-913f-4b08-a722-4c82ad8ceab0/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 1500528
+  sha256: 2dd826321c6e143363632ab3792e489402c1709b8ddbcb8f435418afefcb204a
+  pdf_pages: 56
+  archive_path: mporg/8fad8801-af13-4b73-97a9-296fa9cfece0/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers. Also found in unlabeled legacy links in the 1404 circular page;
+    annex 1 external 2022 Metror reference independently confirmed.
+  path: 8fad8801-af13-4b73-97a9-296fa9cfece0/original.pdf
+- source_id: 07690fd9-dc80-46f6-a0de-b0a7e2697840
+  document_id: ir-budget-1402-circular-annex-5
+  annex_number: 5
+  annex_number_source: publication_id
+  title: بخشنامه بودجه سال 1402 - پيوست شماره پنج
+  document_type: circular_annex
+  category: Circular annex 5
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=07690fd9-dc80-46f6-a0de-b0a7e2697840
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/3ab77cba-913f-4b08-a722-4c82ad8ceab0/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 4414135
+  sha256: 83f8d6b63cda488067cf9f5bb4a734fa08b7ff3613ba6542c6c3572284c46373
+  pdf_pages: 170
+  archive_path: mporg/07690fd9-dc80-46f6-a0de-b0a7e2697840/original.pdf
+  availability_evidence: Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. Official separately hosted original; combined editions
+    remain distinct source containers. Also found in unlabeled legacy links in the 1404 circular page;
+    annex 1 external 2022 Metror reference independently confirmed.
+  path: 07690fd9-dc80-46f6-a0de-b0a7e2697840/original.pdf

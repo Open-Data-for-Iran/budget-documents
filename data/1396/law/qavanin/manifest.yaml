@@ -1,0 +1,229 @@
+schema_version: 1
+fiscal_year: 1396
+kind: law
+source: qavanin
+files:
+- path: 10866794784116764510/letter.pdf
+  document_id: ir-budget-1396-qavanin-10866794784116764510
+  source_id: '10866794784116764510'
+  title: '[نامه اصلاحي] قانون بودجه سال 1396 كل كشور'
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/184688.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10866794784116764510
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 82308
+  sha256: 0857da61265e48b96628dcfca5f0f20ee9f4b8bddd81cdb5dd74d5b3a5766693
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1395-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '184688'
+  archive_path: qavanin/10866794784116764510/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10866794784116764510/original.html
+  document_id: ir-budget-1396-qavanin-10866794784116764510
+  source_id: '10866794784116764510'
+  title: '[نامه اصلاحي] قانون بودجه سال 1396 كل كشور'
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10866794784116764510
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10866794784116764510
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23690
+  sha256: 625edaf6dbfced89cbc8ca86911ccd643186871aa1b3af0fad8a280292cf7101
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1395-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '184688'
+  archive_path: qavanin/10866794784116764510/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 4970554878165001847/gazette-scans.zip
+  document_id: ir-budget-1396-law
+  source_id: '4970554878165001847'
+  title: قانون بودجه سال 1396 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4970554878165001847
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4970554878165001847
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 2980050
+  sha256: 276cd155f6aa1a0c0d41a10bb00d85bd28b01dcc2a60cc9a389c2e8ad594325c
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1395-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '257196'
+  bundle_pages: 10
+  bundle_manifest: manifest.yaml
+- path: 4970554878165001847/gazette.pdf
+  document_id: ir-budget-1396-law
+  source_id: '4970554878165001847'
+  title: قانون بودجه سال 1396 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/257196.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4970554878165001847
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 3179302
+  sha256: 5d04a2f559db9c4427ed3538afc854724e0dcdf60d8b8fb995ba348a32e05984
+  pdf_pages: 10
+  scan_page: null
+  approved_on: '1395-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '257196'
+  archive_path: qavanin/4970554878165001847/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 4970554878165001847/letter-scans.zip
+  document_id: ir-budget-1396-law
+  source_id: '4970554878165001847'
+  title: قانون بودجه سال 1396 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4970554878165001847
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4970554878165001847
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 5792205
+  sha256: 8da69392f2561f991121ce311013e3f588ff4a597180297df6c4304a92a43525
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1395-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '257196'
+  bundle_pages: 104
+  bundle_manifest: manifest.yaml
+- path: 4970554878165001847/letter.pdf
+  document_id: ir-budget-1396-law
+  source_id: '4970554878165001847'
+  title: قانون بودجه سال 1396 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/257196.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4970554878165001847
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 6034330
+  sha256: e6edbfd15e7659c3f8540fa4b9ac0e4d18bd4cfc04d97c988c79e817fac9b7b1
+  pdf_pages: 104
+  scan_page: null
+  approved_on: '1395-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '257196'
+  archive_path: qavanin/4970554878165001847/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 4970554878165001847/original.html
+  document_id: ir-budget-1396-law
+  source_id: '4970554878165001847'
+  title: قانون بودجه سال 1396 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4970554878165001847
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4970554878165001847
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 1449004
+  sha256: 387887ee226a7320cf815c8e6b998fae91220c4865b3dc186bed94f136877fd5
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1395-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '257196'
+  archive_path: qavanin/4970554878165001847/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 7117746119863899782/letter.pdf
+  document_id: ir-budget-1396-qavanin-7117746119863899782
+  source_id: '7117746119863899782'
+  title: قانون اصلاح قانون بودجه سال 1396 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/261321.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7117746119863899782
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 358845
+  sha256: d6a213033694f6a7479a8d8671ee110145a71f65528e2790767b01cf77a8c2ff
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1397-01-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '261321'
+  archive_path: qavanin/7117746119863899782/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 7117746119863899782/original.html
+  document_id: ir-budget-1396-qavanin-7117746119863899782
+  source_id: '7117746119863899782'
+  title: قانون اصلاح قانون بودجه سال 1396 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7117746119863899782
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7117746119863899782
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 29743
+  sha256: ace3802b55f7b49306b9d90e8dcd0e71cec4038153d7bd3404f97969186c91c5
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1397-01-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '261321'
+  archive_path: qavanin/7117746119863899782/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

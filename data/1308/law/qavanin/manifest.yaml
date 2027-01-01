@@ -1,0 +1,81 @@
+schema_version: 1
+fiscal_year: 1308
+kind: law
+source: qavanin
+files:
+- path: 6504141918266805163/gazette-scans.zip
+  document_id: ir-budget-1308-law
+  source_id: '6504141918266805163'
+  title: قانون بودجه يكساله 1308 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6504141918266805163
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6504141918266805163
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 78106
+  sha256: d1e69f9ca08170acab90a5c4c5f98387e28f74cf719a3c8b5d1959c47f4555ab
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1307-12-26'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '111901'
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- path: 6504141918266805163/gazette.pdf
+  document_id: ir-budget-1308-law
+  source_id: '6504141918266805163'
+  title: قانون بودجه يكساله 1308 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/111901.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6504141918266805163
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 93561
+  sha256: 25d70cfbcdd8f1606b287441be5a16df4eeb774eb39e8a57c4c6cc26af02ee6d
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1307-12-26'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '111901'
+  archive_path: qavanin/6504141918266805163/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 6504141918266805163/original.html
+  document_id: ir-budget-1308-law
+  source_id: '6504141918266805163'
+  title: قانون بودجه يكساله 1308 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6504141918266805163
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6504141918266805163
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 38030
+  sha256: e2bc6e6513ba15962f6d5cdadc58f3dcfa9468bd53927e0413799ba6d60f8bff
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1307-12-26'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '111901'
+  archive_path: qavanin/6504141918266805163/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1315
+kind: law
+source: qavanin
+files:
+- path: 470245061428877103/gazette.pdf
+  document_id: ir-budget-1315-supplement
+  source_id: '470245061428877103'
+  title: قانون متمم بودجه سال 1315 كشوري
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112614.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=470245061428877103
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 126204
+  sha256: 66cb00b469f8362ed2a6702143e852db647cb48482b915e3469cbe0dae634e02
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1314-12-20'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112614'
+  archive_path: qavanin/470245061428877103/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 470245061428877103/original.html
+  document_id: ir-budget-1315-supplement
+  source_id: '470245061428877103'
+  title: قانون متمم بودجه سال 1315 كشوري
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=470245061428877103
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=470245061428877103
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 37048
+  sha256: 328217388134f9c8b0d00a0e59979eca82979b300b3a6c4b429ff5a7ef5dcdc1
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1314-12-20'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112614'
+  archive_path: qavanin/470245061428877103/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 5546997635111957183/gazette-scans.zip
+  document_id: ir-budget-1315-law
+  source_id: '5546997635111957183'
+  title: قانون بودجه سال 1315 كشوري
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5546997635111957183
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5546997635111957183
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 233712
+  sha256: 184a3b251a1d3fb4f06c22499775eb97d0ed8a537aed28f8ca8f0d77e2f79abc
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1314-12-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112611'
+  bundle_pages: 5
+  bundle_manifest: manifest.yaml
+- path: 5546997635111957183/gazette.pdf
+  document_id: ir-budget-1315-law
+  source_id: '5546997635111957183'
+  title: قانون بودجه سال 1315 كشوري
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112611.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5546997635111957183
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 274410
+  sha256: 67b4299ea7b1dee5d1675ad0809d77bbbef3c6975b50ec068951d3a449fd30b0
+  pdf_pages: 5
+  scan_page: null
+  approved_on: '1314-12-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112611'
+  archive_path: qavanin/5546997635111957183/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 5546997635111957183/original.html
+  document_id: ir-budget-1315-law
+  source_id: '5546997635111957183'
+  title: قانون بودجه سال 1315 كشوري
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5546997635111957183
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5546997635111957183
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 49585
+  sha256: 5dab41b64382ce795b9aff0788bc8523763f6349f5e1cdce5462f1da1792ffd1
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1314-12-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112611'
+  archive_path: qavanin/5546997635111957183/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

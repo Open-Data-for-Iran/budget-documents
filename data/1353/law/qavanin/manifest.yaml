@@ -1,0 +1,108 @@
+schema_version: 1
+fiscal_year: 1353
+kind: law
+source: qavanin
+files:
+- path: 5186452974574492080/gazette-scans.zip
+  document_id: ir-budget-1353-law
+  source_id: '5186452974574492080'
+  title: قانون بودجه اصلاحي سال 1352 و بودجه سال 1353 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5186452974574492080
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5186452974574492080
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 413070
+  sha256: 7b95e0cea52ab2b576bec1b1bb0c04ed730e0e5f4c1fc4480410613d1630ca61
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1352-11-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '83835'
+  bundle_pages: 8
+  bundle_manifest: manifest.yaml
+- path: 5186452974574492080/gazette.pdf
+  document_id: ir-budget-1353-law
+  source_id: '5186452974574492080'
+  title: قانون بودجه اصلاحي سال 1352 و بودجه سال 1353 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/83835.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5186452974574492080
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 500287
+  sha256: 2d01a06799adb8015f5abc9e78d1b7bef0c3570b3ec0867e335528406ea0bfb5
+  pdf_pages: 8
+  scan_page: null
+  approved_on: '1352-11-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '83835'
+  archive_path: qavanin/5186452974574492080/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 5186452974574492080/letter-scans.zip
+  document_id: ir-budget-1353-law
+  source_id: '5186452974574492080'
+  title: قانون بودجه اصلاحي سال 1352 و بودجه سال 1353 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5186452974574492080
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5186452974574492080
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 41600
+  sha256: ae775f7a7922f04e43e6f29267d46f8bdd2c8cfd6bc9d7409026d863d40785bd
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1352-11-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '83835'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 5186452974574492080/original.html
+  document_id: ir-budget-1353-law
+  source_id: '5186452974574492080'
+  title: قانون بودجه اصلاحي سال 1352 و بودجه سال 1353 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5186452974574492080
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5186452974574492080
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 152971
+  sha256: 0f3f632ed9b4295c6a3b2fc47673b9f9b62e73889cbe9acaef4b01b7fa08c9f7
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1352-11-07'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '83835'
+  archive_path: qavanin/5186452974574492080/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

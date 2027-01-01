@@ -1,0 +1,157 @@
+schema_version: 1
+fiscal_year: 1344
+kind: law
+source: qavanin
+files:
+- path: 10169254824021939873/gazette.pdf
+  document_id: ir-budget-1344-supplement
+  source_id: '10169254824021939873'
+  title: قانون متمم بودجه سال 1344 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/114718.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10169254824021939873
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 307343
+  sha256: 98e21a64d6b0e215eba070cbe92852fd019ea03e5ddd190116047c332c55ed19
+  pdf_pages: 5
+  scan_page: null
+  approved_on: '1345-03-08'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114718'
+  archive_path: qavanin/10169254824021939873/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10169254824021939873/letter.pdf
+  document_id: ir-budget-1344-supplement
+  source_id: '10169254824021939873'
+  title: قانون متمم بودجه سال 1344 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/114718.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10169254824021939873
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 50228
+  sha256: d603162f37b5a6fe3c408e7d4a3ae04f2ca6cac49eeb2d3d5b253f7bf9eaa4ce
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1345-03-08'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114718'
+  archive_path: qavanin/10169254824021939873/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10169254824021939873/original.html
+  document_id: ir-budget-1344-supplement
+  source_id: '10169254824021939873'
+  title: قانون متمم بودجه سال 1344 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10169254824021939873
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10169254824021939873
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 74103
+  sha256: 3c44e042aca867b3a820c0dbe2550e0d666f18462307899d56e68b95803e6afe
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1345-03-08'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114718'
+  archive_path: qavanin/10169254824021939873/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1344-law
+  source_id: '3977129219901237580'
+  title: قانون بودجه سال 1344 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3977129219901237580
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3977129219901237580
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 270208
+  sha256: f2678cd7aaba7a75c202dfb61ee29e9ffdf44bc57dc488971210da7db4f93131
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1343-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115210'
+  path: 3977129219901237580/gazette-scans.zip
+  bundle_pages: 5
+  bundle_manifest: manifest.yaml
+- path: 3977129219901237580/letter-scans.zip
+  document_id: ir-budget-1344-law
+  source_id: '3977129219901237580'
+  title: قانون بودجه سال 1344 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3977129219901237580
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3977129219901237580
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 48984
+  sha256: 00c63e26171bb3b64f9543b3a879ca02c9d07011ae1d426d0f0ff3b0d9f05da5
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1343-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115210'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 3977129219901237580/original.html
+  document_id: ir-budget-1344-law
+  source_id: '3977129219901237580'
+  title: قانون بودجه سال 1344 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3977129219901237580
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3977129219901237580
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 98426
+  sha256: c619354851fd3337b85b68b7145d955a8dbb076a71d778be30e12f751119e239
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1343-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115210'
+  archive_path: qavanin/3977129219901237580/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

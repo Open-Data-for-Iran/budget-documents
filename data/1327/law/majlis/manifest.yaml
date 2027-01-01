@@ -1,0 +1,173 @@
+schema_version: 1
+fiscal_year: 1327
+kind: law
+source: majlis
+files:
+- path: 94103/extracted.html
+  document_id: ir-budget-1327-majlis-94103
+  source_id: '94103'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت اردیبهشت ماه ۱۳۲۷
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94103
+  source_page: https://rc.majlis.ir/fa/law/show/94103
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2914
+  sha256: d91007c73e3d3ccdb6c50695a495631fe2254db42c880d89d5149b0532382efc
+  pdf_pages: null
+  archive_path: majlis/94103/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94105/extracted.html
+  document_id: ir-budget-1327-majlis-94105
+  source_id: '94105'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت خرداد ماه ۱۳۲۷
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94105
+  source_page: https://rc.majlis.ir/fa/law/show/94105
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1790
+  sha256: e6bb6c94cc24d06332574b5d2cc363e9787555a4092e6e7a2c5729ac679a852b
+  pdf_pages: null
+  archive_path: majlis/94105/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94107/extracted.html
+  document_id: ir-budget-1327-majlis-94107
+  source_id: '94107'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت تیر ماه ۱۳۲۷
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94107
+  source_page: https://rc.majlis.ir/fa/law/show/94107
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 3476
+  sha256: 80a8fd5809a8a6fe6661c2c05b6dcd9115693fe60ce1841be7c9f8dbd547afa7
+  pdf_pages: null
+  archive_path: majlis/94107/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94109/extracted.html
+  document_id: ir-budget-1327-majlis-94109
+  source_id: '94109'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت مرداد ماه ۱۳۲۷
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94109
+  source_page: https://rc.majlis.ir/fa/law/show/94109
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 6097
+  sha256: ea5f3b0d2a3e353670919866cf94b5f66f127739a8abe30fa01900ceb6e97e70
+  pdf_pages: null
+  archive_path: majlis/94109/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94111/extracted.html
+  document_id: ir-budget-1327-majlis-94111
+  source_id: '94111'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت شهریور ماه ۱۳۲۷
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94111
+  source_page: https://rc.majlis.ir/fa/law/show/94111
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1805
+  sha256: d38d424fd6067eddbae08e65c4d1db8f1ae9acd86acdc68c363896f20346fbdd
+  pdf_pages: null
+  archive_path: majlis/94111/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94113/extracted.html
+  document_id: ir-budget-1327-majlis-94113
+  source_id: '94113'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت مهر ماه ۱۳۲۷
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94113
+  source_page: https://rc.majlis.ir/fa/law/show/94113
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 3057
+  sha256: 17c87b119fb0d704a5c842e8f8a7b612685cb25f982c84c6b6255e890f8a089b
+  pdf_pages: null
+  archive_path: majlis/94113/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94115/extracted.html
+  document_id: ir-budget-1327-majlis-94115
+  source_id: '94115'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت آبان ماه ۱۳۲۷
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94115
+  source_page: https://rc.majlis.ir/fa/law/show/94115
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2667
+  sha256: 26ceabe8d8bbaade51b9471374954af561273c98e602a08056c3dd9efbaa28a0
+  pdf_pages: null
+  archive_path: majlis/94115/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94117/extracted.html
+  document_id: ir-budget-1327-majlis-94117
+  source_id: '94117'
+  title: قانون اجازه پرداخت چهار دوازدهم حقوق و هزینه کل کشور بابت آذر و دی و بهمن و اسفند ماه ۱۳۲۷
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94117
+  source_page: https://rc.majlis.ir/fa/law/show/94117
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2020
+  sha256: fc91ebeb7434b57908ae797c9f41524e96398b3528175cecbf263bc80d1d1299
+  pdf_pages: null
+  archive_path: majlis/94117/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true

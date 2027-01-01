@@ -1,0 +1,29 @@
+schema_version: 1
+fiscal_year: 1352
+kind: law
+source: majlis-law-collection
+files:
+- path: 1352-annual-law-scan-majlis-melli-23-7-1-2/document.pdf
+  document_id: ir-budget-1352-law
+  source_id: 1352-annual-law-scan-majlis-melli-23-7-1-2
+  title: قانون بودجه سال ۱۳۵۲ کل کشور دوره قانونگذاری ۲۳ جلد هفتم
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_7_1_2.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 67741709
+  sha256: be3158f504056af87f719ed77dda90c03f221c53f151ac21e5aadf3ed4cf3267
+  pdf_pages: 473
+  archive_path: wikimedia/1352-annual-law-scan-majlis-melli-23-7-1-2/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/1/15/Majlis_Melli_23_7_1_2.pdf

@@ -1,0 +1,27 @@
+schema_version: 1
+fiscal_year: 1356
+kind: supporting-documents
+source: mashruteh
+files:
+- path: 1356-parliamentary-record-moz-24-89/document.pdf
+  document_id: ir-budget-1356-mashruteh-1356-parliamentary-record-moz-24-89
+  source_id: 1356-parliamentary-record-moz-24-89
+  title: Final budget vote and text in Majlis proceedings · session 89
+  document_type: parliamentary_record
+  category: Parliamentary record
+  scope: Proceedings
+  edition: New
+  language: fa
+  source_url: https://mashruteh.info/wiki/images/f/f9/Moz_24_89.pdf
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 15686265
+  sha256: b2ae046d2d428e172b19f80ded321682c807495400a5dc4a30d13fc20334ba28
+  pdf_pages: 27
+  archive_path: mashruteh/1356-parliamentary-record-moz-24-89/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Supporting evidence only; not classified
+    as an annual budget law.
+  scan_page: null

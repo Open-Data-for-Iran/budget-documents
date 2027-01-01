@@ -1,0 +1,68 @@
+schema_version: 1
+fiscal_year: 1305
+kind: law
+source: majlis
+files:
+- path: 91517/extracted.html
+  document_id: ir-budget-1305-majlis-91517
+  source_id: '91517'
+  title: قانون تمدید مهلت ماده اول قانون اجازه پرداخت بودجه های مملکتی برای دوماهه مرداد و شهریور ۱۳۰۵
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91517
+  source_page: https://rc.majlis.ir/fa/law/show/91517
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1467
+  sha256: e11192ce94ccf831d9146cd36c2fea03e4c4856c7f2030e50618849d0ba3e78b
+  pdf_pages: null
+  archive_path: majlis/91517/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 91519/extracted.html
+  document_id: ir-budget-1305-majlis-91519
+  source_id: '91519'
+  title: قانون اجازه پرداخت مخارج مملکتی بابت مهر و آبان ماه ۱۳۰۵
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91519
+  source_page: https://rc.majlis.ir/fa/law/show/91519
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1430
+  sha256: b27656a836d1c25ce7001639caf709c6d3daedaca3e424dc9c42606e4b640cd6
+  pdf_pages: null
+  archive_path: majlis/91519/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 91521/extracted.html
+  document_id: ir-budget-1305-majlis-91521
+  source_id: '91521'
+  title: قانون اجازه پرداخت (۱۲) . (۴) بودجه مصوب ۱۳۰۴ بابت مخارج مملکتی در چهارماهه آخر ۱۳۰۵
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91521
+  source_page: https://rc.majlis.ir/fa/law/show/91521
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1436
+  sha256: 5e138eb8108e2c1af0fdd143f09372af12a295583440522dc799ce9cbe893a59
+  pdf_pages: null
+  archive_path: majlis/91521/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true

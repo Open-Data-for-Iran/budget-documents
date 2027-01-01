@@ -1,0 +1,25 @@
+schema_version: 1
+fiscal_year: 1397
+kind: implementation-rules
+source: mporg
+files:
+- source_id: eecc2a55-a247-4d29-af05-dde22fb85df0
+  document_id: ir-budget-1397-implementation-rules
+  title: ضوابط اجرایی قانون بودجه سال 1397
+  document_type: implementation_rules
+  category: Annual implementation rules
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=eecc2a55-a247-4d29-af05-dde22fb85df0
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=15f66f47-603b-45f5-9d68-d49fee447ac5
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 243469
+  sha256: d36e2603a3b4c4cf99804d7cf92476ffda052bef96c922c654c44d468c7dd08a
+  pdf_pages: 11
+  archive_path: mporg/eecc2a55-a247-4d29-af05-dde22fb85df0/original.pdf
+  availability_evidence: 'Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. '
+  path: eecc2a55-a247-4d29-af05-dde22fb85df0/original.pdf

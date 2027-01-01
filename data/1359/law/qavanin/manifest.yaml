@@ -1,0 +1,85 @@
+schema_version: 1
+fiscal_year: 1359
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1359-law
+  source_id: '4915315226842331528'
+  title: قانون بودجه سال 1359
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4915315226842331528
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4915315226842331528
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 270056
+  sha256: a5070c77c42014320e295991c200e4c1678e4e4df3b764065ae6a5ec1a1c06cf
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1359-02-30'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '83375'
+  path: 4915315226842331528/gazette-scans.zip
+  bundle_pages: 5
+  bundle_manifest: manifest.yaml
+- path: 4915315226842331528/letter-scans.zip
+  document_id: ir-budget-1359-law
+  source_id: '4915315226842331528'
+  title: قانون بودجه سال 1359
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4915315226842331528
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4915315226842331528
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 51094
+  sha256: 7a1dfb2282729e4d18d5319403f5c14465066d915ca4d61e013744861b09b336
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1359-02-30'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '83375'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 4915315226842331528/original.html
+  document_id: ir-budget-1359-law
+  source_id: '4915315226842331528'
+  title: قانون بودجه سال 1359
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4915315226842331528
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4915315226842331528
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 99309
+  sha256: d54a002f15e66d0db6117ac4db18242a78576b179cbd1fcaf909853e2ce58ab5
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1359-02-30'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '83375'
+  archive_path: qavanin/4915315226842331528/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,57 @@
+schema_version: 1
+fiscal_year: 1307
+kind: law
+source: qavanin
+files:
+- path: 6150448161134837903/original.html
+  document_id: ir-budget-1307-supplement
+  source_id: '6150448161134837903'
+  title: متمم قانون بودجه يكساله يكهزار و سيصد و هفت مملكتي
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6150448161134837903
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6150448161134837903
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 33811
+  sha256: 3bba98c206daa34d4e8db8154fb00cc626e11bc45835de19a32269afa2f8cd42
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1307-04-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '86294'
+  archive_path: qavanin/6150448161134837903/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 7835774896154957892/original.html
+  document_id: ir-budget-1307-law
+  source_id: '7835774896154957892'
+  title: قانون بودجۀ يكساله 1307 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7835774896154957892
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7835774896154957892
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 39677
+  sha256: 1b7cfde78f609b1f1f6c34770345cddead8e47b9dbc1698ba58f5e28fc8b5c69
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1307-03-31'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '86293'
+  archive_path: qavanin/7835774896154957892/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

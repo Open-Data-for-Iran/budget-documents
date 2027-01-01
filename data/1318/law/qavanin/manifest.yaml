@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1318
+kind: law
+source: qavanin
+files:
+- path: 1754236781959252990/gazette.pdf
+  document_id: ir-budget-1318-supplement
+  source_id: '1754236781959252990'
+  title: قانون متمم بودجه سال 1318 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112719.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1754236781959252990
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 122341
+  sha256: 38e0a5141a51d75ac5c1d474ac22dc32a5f316d69714925038c77f4ee6c06fd4
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1317-12-21'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112719'
+  archive_path: qavanin/1754236781959252990/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 1754236781959252990/original.html
+  document_id: ir-budget-1318-supplement
+  source_id: '1754236781959252990'
+  title: قانون متمم بودجه سال 1318 كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1754236781959252990
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1754236781959252990
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 38295
+  sha256: 31b839eea7d04e4baf6ba82f7d413fbc3953d32923a02f511a97396526750863
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1317-12-21'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112719'
+  archive_path: qavanin/1754236781959252990/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 626813617695284719/gazette-scans.zip
+  document_id: ir-budget-1318-law
+  source_id: '626813617695284719'
+  title: قانون بودجه سال 1318 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=626813617695284719
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=626813617695284719
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 233664
+  sha256: 7d3e135ebb2bdd5d2d9ad17a87411336a98f572012aede35aac2f7585896490a
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1317-12-14'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112716'
+  bundle_pages: 5
+  bundle_manifest: manifest.yaml
+- path: 626813617695284719/gazette.pdf
+  document_id: ir-budget-1318-law
+  source_id: '626813617695284719'
+  title: قانون بودجه سال 1318 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112716.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=626813617695284719
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 265409
+  sha256: cf0abf7c680fa468b31e00845d61e2642907f71820c9d62995ea79ca608cf2cf
+  pdf_pages: 5
+  scan_page: null
+  approved_on: '1317-12-14'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112716'
+  archive_path: qavanin/626813617695284719/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 626813617695284719/original.html
+  document_id: ir-budget-1318-law
+  source_id: '626813617695284719'
+  title: قانون بودجه سال 1318 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=626813617695284719
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=626813617695284719
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 76277
+  sha256: a623bd7067052e713d83f4bca2a703e162cb74637cd6371e31eb97d551e61d80
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1317-12-14'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112716'
+  archive_path: qavanin/626813617695284719/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

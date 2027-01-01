@@ -1,0 +1,24 @@
+schema_version: 1
+fiscal_year: 1394
+kind: law
+source: mporg
+files:
+- path: c09ae1ca-e286-4e29-b110-c2aaa2dda543/original.pdf
+  document_id: ir-budget-1394-law
+  source_id: c09ae1ca-e286-4e29-b110-c2aaa2dda543
+  title: قانون بودجه سال ۱۳۹۴ کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=c09ae1ca-e286-4e29-b110-c2aaa2dda543
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=0c1adeb9-d144-46a3-9e5e-ced7504c23b3
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 1771880
+  sha256: 3ab414d29d7f1084ec51e43f7133d9f300e56a61112a3f48ff9df43041a2d172
+  pdf_pages: 75
+  archive_path: mporg/c09ae1ca-e286-4e29-b110-c2aaa2dda543/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20150915173751id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=0c1adeb9-d144-46a3-9e5e-ced7504c23b3

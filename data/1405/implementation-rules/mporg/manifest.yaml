@@ -1,0 +1,44 @@
+schema_version: 1
+fiscal_year: 1405
+kind: implementation-rules
+source: mporg
+files:
+- path: 6df2a379-56b4-4fd0-a39d-ff042e28d2c0/original.pdf
+  document_id: ir-budget-1405-rules
+  source_id: 6df2a379-56b4-4fd0-a39d-ff042e28d2c0
+  title: ضوابط اجرايي قانون بودجه سال 1405 كل كشور
+  document_type: implementation_rules
+  category: Implementation rules
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=6df2a379-56b4-4fd0-a39d-ff042e28d2c0
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=2c8ffaf6-6538-4bab-bca2-43e0a693f944&t=0
+  acquisition: direct portal download 2026-12-31 from the live rules page
+  role: publication
+  format: pdf
+  bytes: 15843705
+  sha256: f96173064ca4522a13c236e7b3129653bc81cc48e8ac28c1c6782018bb9ab4d1
+  pdf_pages: 34
+  archive_path: mporg/6df2a379-56b4-4fd0-a39d-ff042e28d2c0/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; alternate URL of the 1405 rules file (identical bytes
+    to 899d7545)
+- path: 899d7545-c7b5-4baf-b842-9eaebe7dc552/original.pdf
+  document_id: ir-budget-1405-rules
+  source_id: 899d7545-c7b5-4baf-b842-9eaebe7dc552
+  title: ضوابط اجرايي قانون بودجه سال 1405 كل كشور
+  document_type: implementation_rules
+  category: Implementation rules
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=899d7545-c7b5-4baf-b842-9eaebe7dc552&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=2c8ffaf6-6538-4bab-bca2-43e0a693f944&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 15843705
+  sha256: f96173064ca4522a13c236e7b3129653bc81cc48e8ac28c1c6782018bb9ab4d1
+  pdf_pages: 34
+  archive_path: mporg/899d7545-c7b5-4baf-b842-9eaebe7dc552/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

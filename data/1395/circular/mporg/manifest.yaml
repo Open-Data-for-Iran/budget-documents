@@ -1,0 +1,192 @@
+schema_version: 1
+fiscal_year: 1395
+kind: circular
+source: mporg
+files:
+- source_id: 1f2ebb2c-8d66-43df-90ed-e05eb6f4c78b
+  document_id: ir-budget-1395-circular-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1395 - پيوست 3 - ضوابط مالي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=1f2ebb2c-8d66-43df-90ed-e05eb6f4c78b
+  source_page: https://www.mporg.ir/home/wid/news/id/9e3f7e38-993f-42c7-8d0b-90a90eb5638a/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 1f2ebb2c-8d66-43df-90ed-e05eb6f4c78b/original.pdf
+  format: pdf
+  role: publication
+  sha256: f4c299f6b49a4a30b81d5fe4284ef98aed8f4d554eaaa868d56bd91400d0d650
+  bytes: 334231
+  pdf_pages: 6
+  archive_path: mporg/1f2ebb2c-8d66-43df-90ed-e05eb6f4c78b/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 45bf644b-be21-471c-8715-1836f916377a
+  document_id: ir-budget-1395-circular-annex-4-supplement-2
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1395 - 2-4 - دستورالعمل طبقه بندي اقتصادي هزينه ها
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=45bf644b-be21-471c-8715-1836f916377a
+  source_page: https://www.mporg.ir/home/wid/news/id/9e3f7e38-993f-42c7-8d0b-90a90eb5638a/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 45bf644b-be21-471c-8715-1836f916377a/original.pdf
+  format: pdf
+  role: publication
+  sha256: d0425e5d3ac023ec97f1bd4425960adad2ce31d15b01fb49bb18f3ca85b15a38
+  bytes: 279489
+  pdf_pages: 7
+  archive_path: mporg/45bf644b-be21-471c-8715-1836f916377a/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 7690c37b-1cfe-4448-ad49-7bf9327e6b4a
+  document_id: ir-budget-1395-circular-annex-4-supplement-1
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1395 - 1-4 - دستورالعمل هزينه يابي فعاليت ها
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=7690c37b-1cfe-4448-ad49-7bf9327e6b4a
+  source_page: https://www.mporg.ir/home/wid/news/id/9e3f7e38-993f-42c7-8d0b-90a90eb5638a/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 7690c37b-1cfe-4448-ad49-7bf9327e6b4a/original.pdf
+  format: pdf
+  role: publication
+  sha256: 2960a4ab39655fb4d6960137f48094fc28e71ef5673f7b98477cc699880060e7
+  bytes: 262740
+  pdf_pages: 11
+  archive_path: mporg/7690c37b-1cfe-4448-ad49-7bf9327e6b4a/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 8625e240-dc8b-45e4-8082-1848db8f0392
+  document_id: ir-budget-1395-circular-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1395 - پيوست 1 - سقف اعتبارات هزينه اي و تمكل دارايي هاي سرمايه اي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=8625e240-dc8b-45e4-8082-1848db8f0392
+  source_page: https://www.mporg.ir/home/wid/news/id/9e3f7e38-993f-42c7-8d0b-90a90eb5638a/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 8625e240-dc8b-45e4-8082-1848db8f0392/original.pdf
+  format: pdf
+  role: publication
+  sha256: db5a091c6d2283d50392eeec175ee123689f418a54a2f40ddd1855cbbee37404
+  bytes: 60574
+  pdf_pages: 1
+  archive_path: mporg/8625e240-dc8b-45e4-8082-1848db8f0392/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: ab735acc-92eb-4a52-9bf5-f9a44b006f52
+  document_id: ir-budget-1395-circular-annex-5
+  annex_number: 5
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1395 - پيوست 5 - دستور العمل تهيه برنامه سالانه
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=ab735acc-92eb-4a52-9bf5-f9a44b006f52
+  source_page: https://www.mporg.ir/home/wid/news/id/9e3f7e38-993f-42c7-8d0b-90a90eb5638a/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: ab735acc-92eb-4a52-9bf5-f9a44b006f52/original.pdf
+  format: pdf
+  role: publication
+  sha256: 6ff02360c51525abcadb76fb3072573eeed9ae348c608265288724a26e1c0eca
+  bytes: 344624
+  pdf_pages: 13
+  archive_path: mporg/ab735acc-92eb-4a52-9bf5-f9a44b006f52/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: b1b9bde4-b1ad-4c6d-9131-770af87477d9
+  document_id: ir-budget-1395-circular
+  title: بخشنامه بودجه سال 1395 کل کشور
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=b1b9bde4-b1ad-4c6d-9131-770af87477d9
+  source_page: https://www.mporg.ir/home/wid/news/id/9e3f7e38-993f-42c7-8d0b-90a90eb5638a/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: b1b9bde4-b1ad-4c6d-9131-770af87477d9/original.pdf
+  format: pdf
+  role: publication
+  sha256: d4aeee6485d80d365004ce05b409a8c679e10a5a6e0082de26d5ba9fb2c5bb5f
+  bytes: 2284995
+  pdf_pages: 16
+  archive_path: mporg/b1b9bde4-b1ad-4c6d-9131-770af87477d9/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: bf8abf07-6d0f-461a-96e0-40baafc93a16
+  document_id: ir-budget-1395-circular-annex-6
+  annex_number: 6
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1395 - پيوست 6 - دستورالعمل تهيه و تنظيم بودجه شركتهاي دولتي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=bf8abf07-6d0f-461a-96e0-40baafc93a16
+  source_page: https://www.mporg.ir/home/wid/news/id/9e3f7e38-993f-42c7-8d0b-90a90eb5638a/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: bf8abf07-6d0f-461a-96e0-40baafc93a16/original.pdf
+  format: pdf
+  role: publication
+  sha256: dbfce3f202fab0a1ed8a1c7b813e8714926de001561c511233f4860c89aad0b5
+  bytes: 548847
+  pdf_pages: 107
+  archive_path: mporg/bf8abf07-6d0f-461a-96e0-40baafc93a16/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: ef7676f1-f559-461a-b886-2e1a4fd72cfe
+  document_id: ir-budget-1395-circular-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1395 - پيوست 2 - برنامه زمان بندي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=ef7676f1-f559-461a-b886-2e1a4fd72cfe
+  source_page: https://www.mporg.ir/home/wid/news/id/9e3f7e38-993f-42c7-8d0b-90a90eb5638a/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: ef7676f1-f559-461a-b886-2e1a4fd72cfe/original.pdf
+  format: pdf
+  role: publication
+  sha256: 2657b2bf67a26a745333d165e2a67561040d2d65fa1bb697f378a2e3b8d4bec7
+  bytes: 171483
+  pdf_pages: 1
+  archive_path: mporg/ef7676f1-f559-461a-b886-2e1a4fd72cfe/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: fddd9a81-a943-4548-96be-6591846530a5
+  document_id: ir-budget-1395-circular-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1395 - پيوست 4 - دستور العمل تهيه و تنظيم بودجه دستگاه هاي اجرايي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=fddd9a81-a943-4548-96be-6591846530a5
+  source_page: https://www.mporg.ir/home/wid/news/id/9e3f7e38-993f-42c7-8d0b-90a90eb5638a/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: fddd9a81-a943-4548-96be-6591846530a5/original.pdf
+  format: pdf
+  role: publication
+  sha256: a6667041857e1eca302baea1e87d742b700c043ce196ee49653c066cc7c1c869
+  bytes: 1153255
+  pdf_pages: 20
+  archive_path: mporg/fddd9a81-a943-4548-96be-6591846530a5/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.

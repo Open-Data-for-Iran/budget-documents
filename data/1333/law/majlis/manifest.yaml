@@ -1,0 +1,89 @@
+schema_version: 1
+fiscal_year: 1333
+kind: law
+source: majlis
+files:
+- path: 94444/extracted.html
+  document_id: ir-budget-1333-majlis-94444
+  source_id: '94444'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت اردیبهشت ماه ۱۳۳۳
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94444
+  source_page: https://rc.majlis.ir/fa/law/show/94444
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2168
+  sha256: b3dcd39a10847f1cfdc51531abf039b525858815cd3ceee05c0ef0939da89074
+  pdf_pages: null
+  archive_path: majlis/94444/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94445/extracted.html
+  document_id: ir-budget-1333-majlis-94445
+  source_id: '94445'
+  title: قانون اجازه پرداخت دو دوازدهم حقوق و هزینه کل کشور بابت دوماهه خرداد و تیر ماه ۱۳۳۳
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94445
+  source_page: https://rc.majlis.ir/fa/law/show/94445
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2559
+  sha256: cea4fb519ab31ff59a9e35d4ebb05d31c54dbdb0d7e48ba02de3d09ed137c55f
+  pdf_pages: null
+  archive_path: majlis/94445/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94446/extracted.html
+  document_id: ir-budget-1333-majlis-94446
+  source_id: '94446'
+  title: قانون اجازه پرداخت دو دوازدهم حقوق و هزینه کل کشور بابت دوماهه مرداد و شهریور ماه ۱۳۳۳
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94446
+  source_page: https://rc.majlis.ir/fa/law/show/94446
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2500
+  sha256: 9f1517bb716541e9b0ad7784433ec7701a0791130cfec74fb570ce1cfe087e8a
+  pdf_pages: null
+  archive_path: majlis/94446/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94448/extracted.html
+  document_id: ir-budget-1333-majlis-94448
+  source_id: '94448'
+  title: قانون اجازه پرداخت چهار دوازدهم حقوق و هزینه کل کشور بابت آذر و دی و بهمن و اسفند ماه ۱۳۳۳
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94448
+  source_page: https://rc.majlis.ir/fa/law/show/94448
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2997
+  sha256: 3ec34b9876a29e9e637a74eb58bbb9d476e6d280862570c358c226f1df6d750c
+  pdf_pages: null
+  archive_path: majlis/94448/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true

@@ -1,0 +1,85 @@
+schema_version: 1
+fiscal_year: 1339
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1339-law
+  source_id: '3008748126262050072'
+  title: قانون بودجه سال 1339 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3008748126262050072
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3008748126262050072
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 398286
+  sha256: 00e19d3c8686397b3a77115d98d55b53c0aef807fbf5cd7e4e1b15f1cb0d3325
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1338-12-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84144'
+  path: 3008748126262050072/gazette-scans.zip
+  bundle_pages: 10
+  bundle_manifest: manifest.yaml
+- path: 3008748126262050072/letter-scans.zip
+  document_id: ir-budget-1339-law
+  source_id: '3008748126262050072'
+  title: قانون بودجه سال 1339 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3008748126262050072
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3008748126262050072
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 43619
+  sha256: 220c48f0d59ec5de5706ed1d120d6dd0d869f758a92205bcd576fe48421a97b8
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1338-12-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84144'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 3008748126262050072/original.html
+  document_id: ir-budget-1339-law
+  source_id: '3008748126262050072'
+  title: قانون بودجه سال 1339 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3008748126262050072
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3008748126262050072
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 428200
+  sha256: 7b9309f02767e02aa6ef1ede4ef2d0b48d5f6856da5c3bff1d6ab8a1b3d95084
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1338-12-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '84144'
+  archive_path: qavanin/3008748126262050072/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,109 @@
+schema_version: 1
+fiscal_year: 1404
+kind: law
+source: mporg
+files:
+- path: 541f1938-0ef1-4d5b-a1fb-9e8215661e65/original.pdf
+  document_id: ir-budget-1404-law
+  source_id: 541f1938-0ef1-4d5b-a1fb-9e8215661e65
+  title: قانون بودجه سال ۱۴۰۴ کل کشور - ماده واحده و جداول کلان منابع و مصارف بودجه
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=541f1938-0ef1-4d5b-a1fb-9e8215661e65&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 5232541
+  sha256: d632b7ae2c453ea8f41218f07398c6d73a1bb38b788a513e0fc01d8c33b2abac
+  pdf_pages: 433
+  archive_path: mporg/541f1938-0ef1-4d5b-a1fb-9e8215661e65/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 73de23dd-54fd-4ef2-8eb7-35af405da712/original.pdf
+  document_id: ir-budget-1404-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 73de23dd-54fd-4ef2-8eb7-35af405da712
+  title: 'قانون بودجه سال ۱۴۰۴ کل کشور — پیوست شماره سه: بودجه شرکت‌های دولتی، بانک‌ها و مؤسسات انتفاعی وابسته به دولت (مصوب
+    ۲۲/۱۲/۱۴۰۳ مجلس شورای اسلامی)'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=73de23dd-54fd-4ef2-8eb7-35af405da712
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 11464036
+  sha256: 7e9d3d915a3887a92cf63d34f0adefeab83c096518098d44bd87dcec0607deb0
+  pdf_pages: 215
+  archive_path: mporg/73de23dd-54fd-4ef2-8eb7-35af405da712/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 932ad141-0d91-4097-89e7-f2dd431d0b69/original.pdf
+  document_id: ir-budget-1404-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 932ad141-0d91-4097-89e7-f2dd431d0b69
+  title: قانون بودجه سال 1404 کل کشور - پیوست شماره 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=932ad141-0d91-4097-89e7-f2dd431d0b69&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=a0c129fc-ad20-4c9a-a97c-b5c17f43e97a&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 3269923
+  sha256: 99099395e6c83fecf801d3df1117fb537adc9fde22941be6ad0d1f2986b23a54
+  pdf_pages: 444
+  archive_path: mporg/932ad141-0d91-4097-89e7-f2dd431d0b69/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 98db91b9-bc04-43fc-812b-5bdc957eab58/original.pdf
+  document_id: ir-budget-1404-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 98db91b9-bc04-43fc-812b-5bdc957eab58
+  title: قانون بودجه سال 1404 کل کشور - پیوست شماره 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=98db91b9-bc04-43fc-812b-5bdc957eab58&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 2009039
+  sha256: b1a60698cc33507128314a81d56a93eb74f36de39c650604e9f8bd3833d26614
+  pdf_pages: 278
+  archive_path: mporg/98db91b9-bc04-43fc-812b-5bdc957eab58/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: b489882e-5d18-4bde-a667-3f9eefd65b33/original.pdf
+  document_id: ir-budget-1404-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: b489882e-5d18-4bde-a667-3f9eefd65b33
+  title: قانون بودجه سال 1404 کل کشور - پیوست شماره 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=b489882e-5d18-4bde-a667-3f9eefd65b33&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 13096395
+  sha256: 83e40058589c51da72f0f3f5e83ee82696824a8b1ab0739643ca1567a7859bf4
+  pdf_pages: 444
+  archive_path: mporg/b489882e-5d18-4bde-a667-3f9eefd65b33/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

@@ -1,0 +1,31 @@
+schema_version: 1
+fiscal_year: 1326
+kind: bill
+source: qavanin
+files:
+- path: 14451962326532564612/original.html
+  document_id: ir-budget-1326-qavanin-14451962326532564612
+  source_id: '14451962326532564612'
+  title: بودجه پيشنهادي سال 1326 كل كشور
+  document_type: proposed_budget
+  category: Proposed budget
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14451962326532564612
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14451962326532564612
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 27145
+  sha256: f74eba98c88c6fb5dc89d7485932faaf46e98ee6a997af675dcb71b9630c589e
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1326-02-19'
+  authority: هيات وزيران
+  qavanin_document_id: '205644'
+  archive_path: qavanin/14451962326532564612/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

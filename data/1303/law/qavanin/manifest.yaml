@@ -1,0 +1,31 @@
+schema_version: 1
+fiscal_year: 1303
+kind: law
+source: qavanin
+files:
+- path: 16121769616256811181/original.html
+  document_id: ir-budget-1303-law
+  source_id: '16121769616256811181'
+  title: قانون بودجه مملكتي سنه 1303 شمسي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=16121769616256811181
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16121769616256811181
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 63282
+  sha256: 9d5e43eb87e9b004a1f64cb079c1711ba3876a6a9b53b407dea2e4a090aef8b1
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1303-10-11'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115865'
+  archive_path: qavanin/16121769616256811181/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

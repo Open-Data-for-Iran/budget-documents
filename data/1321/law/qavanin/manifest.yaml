@@ -1,0 +1,134 @@
+schema_version: 1
+fiscal_year: 1321
+kind: law
+source: qavanin
+files:
+- path: 1477570950673162566/gazette-scans.zip
+  document_id: ir-budget-1321-law
+  source_id: '1477570950673162566'
+  title: قانون بودجه كل سال 1321 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1477570950673162566
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1477570950673162566
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 180724
+  sha256: ec1b1b52b90ee3379ff3a2456f0a6d588f55a9d14b3c77629adc4592acf3f14c
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1321-01-30'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112798'
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- path: 1477570950673162566/gazette.pdf
+  document_id: ir-budget-1321-law
+  source_id: '1477570950673162566'
+  title: قانون بودجه كل سال 1321 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112798.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1477570950673162566
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 202002
+  sha256: 04206ea858eec41a399d12e0c52cbb0db8a36eaa290a52929c929ee0096aeffa
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1321-01-30'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112798'
+  archive_path: qavanin/1477570950673162566/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 1477570950673162566/original.html
+  document_id: ir-budget-1321-law
+  source_id: '1477570950673162566'
+  title: قانون بودجه كل سال 1321 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1477570950673162566
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1477570950673162566
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 61168
+  sha256: d6abf01fe5faad011552b5d22c933358e6e7ea8df955c571d8cafcf5e17874fc
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1321-01-30'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112798'
+  archive_path: qavanin/1477570950673162566/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1321-supplement
+  source_id: '5400704027743229395'
+  title: قانون متمم بودجه سال 1321 كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5400704027743229395
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5400704027743229395
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 389418
+  sha256: 8a67bbd11dbb4643960f1861a23690e04dd35e92063a2c6ea66cd4cf56ca9154
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1321-09-05'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112848'
+  path: 5400704027743229395/gazette-scans.zip
+  bundle_pages: 7
+  bundle_manifest: manifest.yaml
+- path: 5400704027743229395/original.html
+  document_id: ir-budget-1321-supplement
+  source_id: '5400704027743229395'
+  title: قانون متمم بودجه سال 1321 كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5400704027743229395
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5400704027743229395
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 74237
+  sha256: 6d17f570e2c97676bb675862b7a412dd07cb36583ae12c0b3800985a6972e708
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1321-09-05'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112848'
+  archive_path: qavanin/5400704027743229395/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: false

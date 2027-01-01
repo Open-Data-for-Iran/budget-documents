@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1316
+kind: law
+source: qavanin
+files:
+- path: 2394033998485445230/gazette-scans.zip
+  document_id: ir-budget-1316-law
+  source_id: '2394033998485445230'
+  title: قانون بودجه كل كشور سال 1316 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=2394033998485445230
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2394033998485445230
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 196592
+  sha256: b8a8ce69c8142dc00afd7459039364b0fe93f69ba51b1d3aed02c95acc965afc
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1315-12-23'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112576'
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- path: 2394033998485445230/gazette.pdf
+  document_id: ir-budget-1316-law
+  source_id: '2394033998485445230'
+  title: قانون بودجه كل كشور سال 1316 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112576.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2394033998485445230
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 230560
+  sha256: 58afc5af72066e782d7683d0750785a64d4eb5fabb87c3d9fb77326017e61d0b
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1315-12-23'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112576'
+  archive_path: qavanin/2394033998485445230/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 2394033998485445230/original.html
+  document_id: ir-budget-1316-law
+  source_id: '2394033998485445230'
+  title: قانون بودجه كل كشور سال 1316 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=2394033998485445230
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2394033998485445230
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 62446
+  sha256: 1bf2a0a8cb0d0c8be20e8273b110eb01cdee9dd988e306309de9937f669610a6
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1315-12-23'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112576'
+  archive_path: qavanin/2394033998485445230/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 6479079344554218404/gazette.pdf
+  document_id: ir-budget-1316-supplement
+  source_id: '6479079344554218404'
+  title: قانون متمم بودجه سال 1316 كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112589.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6479079344554218404
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 121100
+  sha256: 6346394445f23758b3a9058d66bb8fb2759ed4a8e8dbe21182c81997dc18bdae
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1316-01-21'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112589'
+  archive_path: qavanin/6479079344554218404/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 6479079344554218404/original.html
+  document_id: ir-budget-1316-supplement
+  source_id: '6479079344554218404'
+  title: قانون متمم بودجه سال 1316 كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6479079344554218404
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6479079344554218404
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 31289
+  sha256: f5a87656950d8446e45ba51f984e636282f7f4df0c023efc97192d6f7dca8c46
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1316-01-21'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112589'
+  archive_path: qavanin/6479079344554218404/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: false

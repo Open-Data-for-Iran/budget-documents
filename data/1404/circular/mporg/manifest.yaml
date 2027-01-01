@@ -1,0 +1,172 @@
+schema_version: 1
+fiscal_year: 1404
+kind: circular
+source: mporg
+files:
+- source_id: 17cb45ef-f8af-444d-99c0-10d076a6cbf0
+  document_id: ir-budget-1404-circular-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1404 - پيوست شماره دو (ضوابط مالي)
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=17cb45ef-f8af-444d-99c0-10d076a6cbf0
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/1957c0b2-30a6-4cbc-9197-33f643610e7c/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-1404---%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 17cb45ef-f8af-444d-99c0-10d076a6cbf0/original.pdf
+  format: pdf
+  role: publication
+  sha256: 4382a2a8b49ef6f3d8ea16a764e95712140c782e0ffa5c298a8116755e0b5524
+  bytes: 1079221
+  pdf_pages: 16
+  archive_path: mporg/17cb45ef-f8af-444d-99c0-10d076a6cbf0/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 2f723ae7-7182-4c05-95d2-014b557b9062
+  document_id: ir-budget-1404-circular-annex-7
+  annex_number: 7
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1404 - پيوست شماره هفت (دستورالعمل تنظيم تسهيلات بانكي و هزينه هاي فرابودجه اي)
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=2f723ae7-7182-4c05-95d2-014b557b9062
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/1957c0b2-30a6-4cbc-9197-33f643610e7c/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-1404---%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 2f723ae7-7182-4c05-95d2-014b557b9062/original.pdf
+  format: pdf
+  role: publication
+  sha256: 33ce376e3d18102bacf00e7d501b947fb62550fcc4e5bb383d3c424cae590442
+  bytes: 313137
+  pdf_pages: 4
+  archive_path: mporg/2f723ae7-7182-4c05-95d2-014b557b9062/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 34fc4572-1a27-48d6-bd9b-a165e2543eae
+  document_id: ir-budget-1404-circular-annex-5
+  annex_number: 5
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1404 - پيوست شماره پنج (دستورالعمل تهيه و تنظيم بودجه شركت هاي دولتي، بانكها و موسسات انتفاعي وابسته
+    به دولت
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=34fc4572-1a27-48d6-bd9b-a165e2543eae
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/1957c0b2-30a6-4cbc-9197-33f643610e7c/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-1404---%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 34fc4572-1a27-48d6-bd9b-a165e2543eae/original.pdf
+  format: pdf
+  role: publication
+  sha256: 05b772f0acd4f6cc6af4a4a273047e942bf583da09c09700c98036be281d4538
+  bytes: 4778912
+  pdf_pages: 144
+  archive_path: mporg/34fc4572-1a27-48d6-bd9b-a165e2543eae/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 656f3ce3-1b60-46c6-b539-fd63dcf8d77c
+  document_id: ir-budget-1404-circular-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1404 - پيوست شماره سه (دستورالعمل و فرمهاي تهيه و تدوين بودجه دستگاههاي اجرايي)
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=656f3ce3-1b60-46c6-b539-fd63dcf8d77c
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/1957c0b2-30a6-4cbc-9197-33f643610e7c/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-1404---%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 656f3ce3-1b60-46c6-b539-fd63dcf8d77c/original.pdf
+  format: pdf
+  role: publication
+  sha256: 6afa0c17a33944ae74f473c64f6c87a4ac78be3f061ebab08f446125a21a1a6c
+  bytes: 1131438
+  pdf_pages: 15
+  archive_path: mporg/656f3ce3-1b60-46c6-b539-fd63dcf8d77c/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 9783c7ac-167e-452a-823c-297ddb8f453e
+  document_id: ir-budget-1404-circular
+  title: بخشنامه بودجه سال 1404 کل کشور
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=9783c7ac-167e-452a-823c-297ddb8f453e
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/1957c0b2-30a6-4cbc-9197-33f643610e7c/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-1404---%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 9783c7ac-167e-452a-823c-297ddb8f453e/original.pdf
+  format: pdf
+  role: publication
+  sha256: 9a9789f32d5a3f2098c5ec25181408515752ffc5419f77eb2101e7d2f0684f84
+  bytes: 334404
+  pdf_pages: 9
+  archive_path: mporg/9783c7ac-167e-452a-823c-297ddb8f453e/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: 9ca5ab26-9bfe-41b0-97fa-13385b775ce8
+  document_id: ir-budget-1404-circular-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1404 - پيوست شماره يك (برنامه زمان بندي)
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=9ca5ab26-9bfe-41b0-97fa-13385b775ce8
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/1957c0b2-30a6-4cbc-9197-33f643610e7c/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-1404---%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 9ca5ab26-9bfe-41b0-97fa-13385b775ce8/original.pdf
+  format: pdf
+  role: publication
+  sha256: 3ae9342de0c1c05631410a030fd2050560159ea47716342cdf46e155d198b1a6
+  bytes: 176183
+  pdf_pages: 1
+  archive_path: mporg/9ca5ab26-9bfe-41b0-97fa-13385b775ce8/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: f0e73240-9c0e-4b4a-93f8-cb908de533db
+  document_id: ir-budget-1404-circular-annex-6
+  annex_number: 6
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1404 - پيوست شماره شش (دستورالعمل غربالگري طرح ها و پروژه هاي تملك دارائي هاي سرمايه اي)
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=f0e73240-9c0e-4b4a-93f8-cb908de533db
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/1957c0b2-30a6-4cbc-9197-33f643610e7c/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-1404---%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: f0e73240-9c0e-4b4a-93f8-cb908de533db/original.pdf
+  format: pdf
+  role: publication
+  sha256: c994b9da0c29c01e0c19b2e698ce37c8d4e47b8beea56dd3e3e00b9dff4127eb
+  bytes: 711734
+  pdf_pages: 11
+  archive_path: mporg/f0e73240-9c0e-4b4a-93f8-cb908de533db/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- source_id: ff2b2182-1f63-4ace-a6e9-15b92466c47d
+  document_id: ir-budget-1404-circular-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1404 - پيوست شماره چهار (دستورالعمل بودجه ريزي مبتني بر عملكرد و برنامه عملياتي سالانه)
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=ff2b2182-1f63-4ace-a6e9-15b92466c47d
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/1957c0b2-30a6-4cbc-9197-33f643610e7c/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-1404---%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: ff2b2182-1f63-4ace-a6e9-15b92466c47d/original.pdf
+  format: pdf
+  role: publication
+  sha256: d539873e3b7b26f156c5e0ba29301b2cec64f3c3f5e45a9913237f8efa4543bd
+  bytes: 1718965
+  pdf_pages: 43
+  archive_path: mporg/ff2b2182-1f63-4ace-a6e9-15b92466c47d/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.

@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1363
+kind: law
+source: majlis
+files:
+- path: 90866/extracted.html
+  document_id: ir-budget-1363-law
+  source_id: '90866'
+  title: قانون بودجه سال ۱۳۶۳ کل کشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/90866
+  source_page: https://rc.majlis.ir/fa/law/show/90866
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 132096
+  sha256: 63bb41a3d27bfb5d1b45a8c844203e4fee24d9bc4f55ee90c98a078017835da6
+  pdf_pages: null
+  archive_path: majlis/90866/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

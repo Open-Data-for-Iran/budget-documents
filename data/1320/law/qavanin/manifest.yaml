@@ -1,0 +1,179 @@
+schema_version: 1
+fiscal_year: 1320
+kind: law
+source: qavanin
+files:
+- path: 10946088840774160052/gazette-scans.zip
+  document_id: ir-budget-1320-law
+  source_id: '10946088840774160052'
+  title: قانون بودجه كل سال 1320 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10946088840774160052
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10946088840774160052
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 302271
+  sha256: 290839d65df6e8938d9f50cefcee854dd970488ca47035a538a100cfe5551c9d
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1319-12-15'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112810'
+  bundle_pages: 8
+  bundle_manifest: manifest.yaml
+- path: 10946088840774160052/gazette.pdf
+  document_id: ir-budget-1320-law
+  source_id: '10946088840774160052'
+  title: قانون بودجه كل سال 1320 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112810.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10946088840774160052
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 344595
+  sha256: aac96a42591aef4d9cdc836a45f1352b62ac85b2b092e9705dcc239121bec232
+  pdf_pages: 8
+  scan_page: null
+  approved_on: '1319-12-15'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112810'
+  archive_path: qavanin/10946088840774160052/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10946088840774160052/original.html
+  document_id: ir-budget-1320-law
+  source_id: '10946088840774160052'
+  title: قانون بودجه كل سال 1320 كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10946088840774160052
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10946088840774160052
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 88396
+  sha256: 1b2c5ce06ce26a3b25f9b919ce0a09577df47b73ec982e5e9dc0da0bd6256847
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1319-12-15'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112810'
+  archive_path: qavanin/10946088840774160052/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 11280851952448130326/gazette.pdf
+  document_id: ir-budget-1320-supplement
+  source_id: '11280851952448130326'
+  title: قانون متمم بودجه سال 1320 كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112811.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11280851952448130326
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 170125
+  sha256: 7f187932e90610d7d1fac412d7fc023b3fabfa1d2734028359bbefc4aa8a4887
+  pdf_pages: 3
+  scan_page: null
+  approved_on: '1319-12-29'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112811'
+  archive_path: qavanin/11280851952448130326/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 11280851952448130326/original.html
+  document_id: ir-budget-1320-supplement
+  source_id: '11280851952448130326'
+  title: قانون متمم بودجه سال 1320 كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11280851952448130326
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11280851952448130326
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 52400
+  sha256: 474df33ee461c3854b404e9fae082f9f2540f403216cdd6883c9f5974fb249ae
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1319-12-29'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112811'
+  archive_path: qavanin/11280851952448130326/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 17703589552135033050/gazette.pdf
+  document_id: ir-budget-1320-qavanin-17703589552135033050
+  source_id: '17703589552135033050'
+  title: قانون اصلاح قانون بودجه كل سال 1320 كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112766.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17703589552135033050
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 114824
+  sha256: 3c0c57db1df55c729bb87706ac2b8d6081fc9567d5d88e010865d9f4ce5f8a5f
+  pdf_pages: 2
+  scan_page: null
+  approved_on: '1320-08-08'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112766'
+  archive_path: qavanin/17703589552135033050/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 17703589552135033050/original.html
+  document_id: ir-budget-1320-qavanin-17703589552135033050
+  source_id: '17703589552135033050'
+  title: قانون اصلاح قانون بودجه كل سال 1320 كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17703589552135033050
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17703589552135033050
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 34565
+  sha256: ba44e2da9d9e8d4512c31575c5a2fa64204f20f587ae9826475064f026e4c066
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1320-08-08'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112766'
+  archive_path: qavanin/17703589552135033050/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

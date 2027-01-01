@@ -1,0 +1,24 @@
+schema_version: 1
+fiscal_year: 1399
+kind: law
+source: mporg
+files:
+- path: 216af493-4582-4453-803a-deca1962e364/original.pdf
+  document_id: ir-budget-1399-law
+  source_id: 216af493-4582-4453-803a-deca1962e364
+  title: قانون بودجه سال ۱۳۹۹ کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=216af493-4582-4453-803a-deca1962e364
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=2db0bc40-cbb9-454f-99e9-204ef800dc89
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 11215450
+  sha256: c477d85fbba0e92a863fa8459535d55cf3b804ece7f9db73e40a1fba774f3cd1
+  pdf_pages: 112
+  archive_path: mporg/216af493-4582-4453-803a-deca1962e364/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20201101013812id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=2db0bc40-cbb9-454f-99e9-204ef800dc89

@@ -1,0 +1,34 @@
+schema_version: 1
+fiscal_year: 1338
+kind: law
+source: majlis-law-collection
+files:
+- path: 1338-annual-law-scan-scan1338/document.pdf
+  document_id: ir-budget-1338-law
+  source_id: 1338-annual-law-scan-scan1338
+  title: Majlis_Melli_Vol_19_3.pdf, PDF pp. 482–528
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_Vol_19_3.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: law_book_excerpt
+  format: pdf
+  bytes: 1425956
+  sha256: 9e5ac5799ec031db5fa38ed3d234a8cfee7fcc2c49b0d0846e00e5cfec373cd4
+  pdf_pages: 47
+  archive_path: wikimedia/1338-annual-law-scan-scan1338/document.pdf
+  availability_evidence: Full parent PDF now archived in Khazen; excerpt-to-parent page correspondence verified.
+  scan_page: null
+  parent_pdf_filename: Majlis_Melli_Vol_19_3.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Majlis_Melli_Vol_19_3.pdf
+  parent_pdf_sha256: cb410c65ee923e1bb44af3785b46b672805585ce60af1f1a1d57f645036426e4
+  parent_pdf_pages: 482-528
+  parent_page_verification: All specified physical PDF pages match the archived parent rendered at 36 dpi grayscale (same
+    dimensions and pixels); page ranges are 1-based inclusive.
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Majlis_Melli_Vol_19_3.pdf

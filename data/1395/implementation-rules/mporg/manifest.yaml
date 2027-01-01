@@ -1,0 +1,25 @@
+schema_version: 1
+fiscal_year: 1395
+kind: implementation-rules
+source: mporg
+files:
+- source_id: ee1a90d7-7d47-4e26-bee5-b9c432f36ad5
+  document_id: ir-budget-1395-implementation-rules
+  title: ضوابط اجرايي بودجه1395.pdf ضوابط اجرايي بودجه1395.pdf 201081
+  document_type: implementation_rules
+  category: Annual implementation rules
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=ee1a90d7-7d47-4e26-bee5-b9c432f36ad5
+  source_page: https://www.mporg.ir/home/wid/432ab5ef-3758-463e-ac9a-eb87ffd845cb/id/77eb9059-ac18-4161-8a48-a09a7eb4de2d/
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 201081
+  sha256: 32d09fc8068f3fba95080c21d51bcb187f52b043731650e8f66763a0980e5d0c
+  pdf_pages: 10
+  archive_path: mporg/ee1a90d7-7d47-4e26-bee5-b9c432f36ad5/original.pdf
+  availability_evidence: 'Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. '
+  path: ee1a90d7-7d47-4e26-bee5-b9c432f36ad5/original.pdf

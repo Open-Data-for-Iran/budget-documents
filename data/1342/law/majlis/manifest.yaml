@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1342
+kind: law
+source: majlis
+files:
+- path: 95566/extracted.html
+  document_id: ir-budget-1342-qavanin-8310076269071775681
+  source_id: '95566'
+  title: قانون اصلاح بودجه سال ۱۳۴۲ کل کشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/95566
+  source_page: https://rc.majlis.ir/fa/law/show/95566
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 5334
+  sha256: 09cb84ea342bc7d43dc2a292e28f281b5337e62a540d0241a7fe06db9be5f8bf
+  pdf_pages: null
+  archive_path: majlis/95566/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1342
+kind: law
+source: qavanin
+files:
+- path: 6441246097426192966/gazette-scans.zip
+  document_id: ir-budget-1342-law
+  source_id: '6441246097426192966'
+  title: قانون بودجه سال 1342 ‌
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6441246097426192966
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6441246097426192966
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 392907
+  sha256: cfe129025a234fdc081bfd75a83009bf50cf8d9717b144c2e573e5390e3fabfd
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1343-08-24'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114811'
+  bundle_pages: 10
+  bundle_manifest: manifest.yaml
+- path: 6441246097426192966/gazette.pdf
+  document_id: ir-budget-1342-law
+  source_id: '6441246097426192966'
+  title: قانون بودجه سال 1342 ‌
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/114811.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6441246097426192966
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 472161
+  sha256: 78578cf0ae6c244cc602c223a414391a530a95688b991f7c81a776bdf04337f5
+  pdf_pages: 10
+  scan_page: null
+  approved_on: '1343-08-24'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114811'
+  archive_path: qavanin/6441246097426192966/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 6441246097426192966/original.html
+  document_id: ir-budget-1342-law
+  source_id: '6441246097426192966'
+  title: قانون بودجه سال 1342 ‌
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6441246097426192966
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6441246097426192966
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 153614
+  sha256: d90a73c1696846a37b1cea73568015fdd5e17054efeb41ca3725e613db4c4655
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1343-08-24'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114811'
+  archive_path: qavanin/6441246097426192966/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 8310076269071775681/gazette.pdf
+  document_id: ir-budget-1342-qavanin-8310076269071775681
+  source_id: '8310076269071775681'
+  title: قانون اصلاح بودجه سال 1342 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/114262.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8310076269071775681
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 63960
+  sha256: 95c81715afd7d569b6826afd169974cb8cffb776af8294fbe09dc6cfad108915
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1343-03-31'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114262'
+  archive_path: qavanin/8310076269071775681/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 8310076269071775681/original.html
+  document_id: ir-budget-1342-qavanin-8310076269071775681
+  source_id: '8310076269071775681'
+  title: قانون اصلاح بودجه سال 1342 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8310076269071775681
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8310076269071775681
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 29258
+  sha256: 0c88ad2c5b12016ef5514c9a9477d019851d5ee9a8ab0d956718e9ae588ed17f
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1343-03-31'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114262'
+  archive_path: qavanin/8310076269071775681/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

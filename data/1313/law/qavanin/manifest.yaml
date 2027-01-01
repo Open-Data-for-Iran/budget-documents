@@ -1,0 +1,206 @@
+schema_version: 1
+fiscal_year: 1313
+kind: law
+source: qavanin
+files:
+- path: 11640718388078042889/gazette-scans.zip
+  document_id: ir-budget-1313-parliament
+  source_id: '11640718388078042889'
+  title: قانون بودجه سال 313 [1313]مجلس شوراي ملي
+  document_type: parliament_budget
+  category: Parliament only
+  scope: Institution
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11640718388078042889
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11640718388078042889
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 135512
+  sha256: d4c740e279fb04eb74052c9409113b9fe4a99a3c715f702550a3e48588dfd552
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1312-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115908'
+  bundle_pages: 5
+  bundle_manifest: manifest.yaml
+- path: 11640718388078042889/gazette.pdf
+  document_id: ir-budget-1313-parliament
+  source_id: '11640718388078042889'
+  title: قانون بودجه سال 313 [1313]مجلس شوراي ملي
+  document_type: parliament_budget
+  category: Parliament only
+  scope: Institution
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/115908.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11640718388078042889
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 147594
+  sha256: 26c8603576c86d9e0633c2f319d1c0480af3503d8b9b7e341cc7934577f8d37d
+  pdf_pages: 5
+  scan_page: null
+  approved_on: '1312-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115908'
+  archive_path: qavanin/11640718388078042889/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 11640718388078042889/original.html
+  document_id: ir-budget-1313-parliament
+  source_id: '11640718388078042889'
+  title: قانون بودجه سال 313 [1313]مجلس شوراي ملي
+  document_type: parliament_budget
+  category: Parliament only
+  scope: Institution
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11640718388078042889
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11640718388078042889
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 72344
+  sha256: 975447f6df009cd0490ace414a474918c7d368cdd7cdac798a512f2b720a1439
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1312-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115908'
+  archive_path: qavanin/11640718388078042889/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 17830233831953880215/gazette.pdf
+  document_id: ir-budget-1313-supplement
+  source_id: '17830233831953880215'
+  title: قانون متمم بودجه سال 313 مملكتي مصوب 26 اسفندماه 312
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/115907.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17830233831953880215
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 242335
+  sha256: 36d2bb9e3c24d383fe6a78909f9248212abff555d8949aabb07358acd092d109
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1312-12-26'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115907'
+  archive_path: qavanin/17830233831953880215/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 17830233831953880215/original.html
+  document_id: ir-budget-1313-supplement
+  source_id: '17830233831953880215'
+  title: قانون متمم بودجه سال 313 مملكتي مصوب 26 اسفندماه 312
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17830233831953880215
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17830233831953880215
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 75503
+  sha256: 57f257b0b6cd316002952012f0f3b77b5b95bc1c096e24cde92ed430e8c3a057
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1312-12-26'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115907'
+  archive_path: qavanin/17830233831953880215/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 4056008758076538733/gazette-scans.zip
+  document_id: ir-budget-1313-law
+  source_id: '4056008758076538733'
+  title: قانون بودجه كل سال هزار و سيصد و سيزده مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4056008758076538733
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4056008758076538733
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 211239
+  sha256: 8d71647dcd57ba3ebe6e3ca3c62fe03943ed9ebbd456f02569a461cc077d47e7
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1312-12-13'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112322'
+  bundle_pages: 8
+  bundle_manifest: manifest.yaml
+- path: 4056008758076538733/gazette.pdf
+  document_id: ir-budget-1313-law
+  source_id: '4056008758076538733'
+  title: قانون بودجه كل سال هزار و سيصد و سيزده مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112322.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4056008758076538733
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 238264
+  sha256: 13e92650b621a01213c489ba3db3888733e81af84c3aa806704e281262076546
+  pdf_pages: 8
+  scan_page: null
+  approved_on: '1312-12-13'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112322'
+  archive_path: qavanin/4056008758076538733/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 4056008758076538733/original.html
+  document_id: ir-budget-1313-law
+  source_id: '4056008758076538733'
+  title: قانون بودجه كل سال هزار و سيصد و سيزده مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4056008758076538733
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4056008758076538733
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 84031
+  sha256: 86a555b21276aa06e6d8391f7f102b211fc9690692816d250db5df0426fcbd29
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1312-12-13'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112322'
+  archive_path: qavanin/4056008758076538733/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

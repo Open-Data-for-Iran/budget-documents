@@ -1,0 +1,154 @@
+schema_version: 1
+fiscal_year: 1400
+kind: circular
+source: mporg
+files:
+- source_id: 00835c9a-9e22-4293-8090-8fa4e5b0a76a
+  document_id: ir-budget-1400-circular-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1400 - پيوست شماره يك-برنامه زمانبندي تهيه لايحه
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=00835c9a-9e22-4293-8090-8fa4e5b0a76a
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/cd9cf429-167c-4a3b-9b43-e31089068760/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-1400-%D9%88-%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 00835c9a-9e22-4293-8090-8fa4e5b0a76a/original.pdf
+  format: pdf
+  role: publication
+  sha256: eca750cf49b96af53e1529521858da107af320b2425ac783cfd4ca98ba57b943
+  bytes: 320158
+  pdf_pages: 1
+  archive_path: mporg/00835c9a-9e22-4293-8090-8fa4e5b0a76a/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- source_id: 1a69c92b-2796-4fe1-a38e-739aab63abc1
+  document_id: ir-budget-1400-circular-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1400 - پيوست شماره چهار-دستورالعمل بودجه ريزي مبتني بر عملكرد
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=1a69c92b-2796-4fe1-a38e-739aab63abc1
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/cd9cf429-167c-4a3b-9b43-e31089068760/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-1400-%D9%88-%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 1a69c92b-2796-4fe1-a38e-739aab63abc1/original.pdf
+  format: pdf
+  role: publication
+  sha256: 3dd07d5c93c2a7e4cce5aa83948b8e4d7e5aeab647e41afb5a64ee8af831981b
+  bytes: 1421176
+  pdf_pages: 57
+  archive_path: mporg/1a69c92b-2796-4fe1-a38e-739aab63abc1/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- path: 1c0a3bc3-21c6-4124-9b4a-f7c25223bfff/original.pdf
+  document_id: ir-budget-1400-circular
+  source_id: 1c0a3bc3-21c6-4124-9b4a-f7c25223bfff
+  title: بخشنامه بودجه سال 1400 كل كشور (به انضمام پیوست‌ها)
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=1c0a3bc3-21c6-4124-9b4a-f7c25223bfff
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+  acquisition: direct portal download 2026-12-31; page seen in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 6974653
+  sha256: 07ae79a2cee6fc09c373c4b90d005bb82d18689e227b609467dfe9efe6b9070a
+  pdf_pages: 298
+  archive_path: mporg/1c0a3bc3-21c6-4124-9b4a-f7c25223bfff/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20201202090548id_/https://www.mporg.ir/Portal/View/Page.aspx?PageId=0c912056-97f8-4378-bdb4-48239fbcb0dc
+- source_id: 213aab9e-6e2b-42d2-9ce4-2d474c9e0a96
+  document_id: ir-budget-1400-circular
+  title: بخشنامه بودجه سال 1400 کل کشور
+  document_type: circular
+  category: Budget circular
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=213aab9e-6e2b-42d2-9ce4-2d474c9e0a96
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/cd9cf429-167c-4a3b-9b43-e31089068760/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-1400-%D9%88-%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 213aab9e-6e2b-42d2-9ce4-2d474c9e0a96/original.pdf
+  format: pdf
+  role: publication
+  sha256: 23920d4e652d20cc57aaf14788f6ab0f4f5e7671191639a4c879cbb9d2f6c1ea
+  bytes: 371389
+  pdf_pages: 10
+  archive_path: mporg/213aab9e-6e2b-42d2-9ce4-2d474c9e0a96/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- source_id: b9fa10bb-4e41-4604-bb73-d75568b7f9bb
+  document_id: ir-budget-1400-circular-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1400 - پيوست شماره دو (ضوابط مالي ناظر بر تهيه و تنظيم بودجه ﺳﺎل ١٤٠٠)
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=b9fa10bb-4e41-4604-bb73-d75568b7f9bb
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/cd9cf429-167c-4a3b-9b43-e31089068760/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-1400-%D9%88-%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: b9fa10bb-4e41-4604-bb73-d75568b7f9bb/original.pdf
+  format: pdf
+  role: publication
+  sha256: 15a94c7bdd9d2e39a029954b007f1cb64a3c466e758b01dfa811e139e72c0e13
+  bytes: 557835
+  pdf_pages: 15
+  archive_path: mporg/b9fa10bb-4e41-4604-bb73-d75568b7f9bb/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- source_id: c3436cef-3ed8-42f7-8b08-b24f5e9d03d0
+  document_id: ir-budget-1400-circular-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1400 - پيوست شماره سه-دستورالعمل دستگاه هاي اجرايي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=c3436cef-3ed8-42f7-8b08-b24f5e9d03d0
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/cd9cf429-167c-4a3b-9b43-e31089068760/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-1400-%D9%88-%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: c3436cef-3ed8-42f7-8b08-b24f5e9d03d0/original.pdf
+  format: pdf
+  role: publication
+  sha256: 75d46054881e57242806673bd5ae04333316e3b27ee5d30fc27f97f51efbe6bb
+  bytes: 426766
+  pdf_pages: 13
+  archive_path: mporg/c3436cef-3ed8-42f7-8b08-b24f5e9d03d0/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.
+- source_id: c9c64530-738b-4ea3-a281-584781e2dbd4
+  document_id: ir-budget-1400-circular-annex-5
+  annex_number: 5
+  annex_number_source: raw_metadata
+  title: بخشنامه بودجه سال 1400 - پيوست شماره پنج-دستورالعمل بودجه شركتهاي دولتي
+  document_type: circular_annex
+  category: Circular annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=c9c64530-738b-4ea3-a281-584781e2dbd4
+  source_page: https://www.mporg.ir/home/wid/70155595-27a8-49ab-81fa-457d28ac8fd4/id/cd9cf429-167c-4a3b-9b43-e31089068760/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-1400-%D9%88-%D9%BE%D9%8A%D9%88%D8%B3%D8%AA-%D9%87%D8%A7
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: c9c64530-738b-4ea3-a281-584781e2dbd4/original.pdf
+  format: pdf
+  role: publication
+  sha256: 143453c78f1fcfcfe3e21ae7f04719545af5a124c66fdd3207dec1850fb4c63f
+  bytes: 2539046
+  pdf_pages: 152
+  archive_path: mporg/c9c64530-738b-4ea3-a281-584781e2dbd4/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Separate original release from the combined printed circular volume; no exact page or file equivalence established.

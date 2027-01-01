@@ -1,0 +1,383 @@
+schema_version: 1
+fiscal_year: 1404
+kind: law
+source: qavanin
+files:
+- path: 1097044646241489397/gazette-scans.zip
+  document_id: ir-budget-1404-qavanin-1097044646241489397
+  source_id: '1097044646241489397'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم) - (موارد از قلم افتاده)
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1097044646241489397
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1097044646241489397
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 258741
+  sha256: 18d1af4cbcddbc389add3183026e5e21f57595a781b63f5c80694ab1d1c13a58
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '312275'
+  bundle_pages: 3
+  bundle_manifest: manifest.yaml
+- path: 1097044646241489397/gazette.pdf
+  document_id: ir-budget-1404-qavanin-1097044646241489397
+  source_id: '1097044646241489397'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم) - (موارد از قلم افتاده)
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/312275.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1097044646241489397
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 202030
+  sha256: 9ee616800ab8639edebac7345f781746ebb05eaf6b0c12884c790e6c364d8124
+  pdf_pages: 3
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '312275'
+  archive_path: qavanin/1097044646241489397/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 1097044646241489397/letter-scans.zip
+  document_id: ir-budget-1404-qavanin-1097044646241489397
+  source_id: '1097044646241489397'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم) - (موارد از قلم افتاده)
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1097044646241489397
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1097044646241489397
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 2596397
+  sha256: 57df074dcfd441841e22dd71732d58286e154b6034f09d4743f20f0e6a4b3760
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '312275'
+  bundle_pages: 10
+  bundle_manifest: manifest.yaml
+- path: 1097044646241489397/letter.pdf
+  document_id: ir-budget-1404-qavanin-1097044646241489397
+  source_id: '1097044646241489397'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم) - (موارد از قلم افتاده)
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/312275.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1097044646241489397
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 2620730
+  sha256: 0bc36173703a766c91d875d137e7798e6961e92152378cd55c495ae058c4da99
+  pdf_pages: 10
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '312275'
+  archive_path: qavanin/1097044646241489397/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 1097044646241489397/original.html
+  document_id: ir-budget-1404-qavanin-1097044646241489397
+  source_id: '1097044646241489397'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم) - (موارد از قلم افتاده)
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1097044646241489397
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1097044646241489397
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 150129
+  sha256: 7b82cd1fe9d3a19421ce4326604d650007ad7a3672aa5d039c2766c74172f3e7
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '312275'
+  archive_path: qavanin/1097044646241489397/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: false
+- path: 17600221941604054209/gazette-scans.zip
+  document_id: ir-budget-1404-qavanin-17600221941604054209
+  source_id: '17600221941604054209'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم)
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17600221941604054209
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17600221941604054209
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 79922
+  sha256: 4c4a891c5ab586cae9924a697b2c37ee17e1b7e11d59f415c009392802d5b541
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311859'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 17600221941604054209/gazette.pdf
+  document_id: ir-budget-1404-qavanin-17600221941604054209
+  source_id: '17600221941604054209'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم)
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/311859.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17600221941604054209
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 67175
+  sha256: 17f6effd9bbbd5a74259fc032c16e310bb9dc277a7351d006a9bd115c78a63df
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311859'
+  archive_path: qavanin/17600221941604054209/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 17600221941604054209/letter-scans.zip
+  document_id: ir-budget-1404-qavanin-17600221941604054209
+  source_id: '17600221941604054209'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم)
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17600221941604054209
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17600221941604054209
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 21065522
+  sha256: 1f27a3c3cdfeb2e6360eb383e3139dee4a0c81a15296357ca5fee17a16a772ef
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311859'
+  bundle_pages: 327
+  bundle_manifest: manifest.yaml
+- path: 17600221941604054209/letter.pdf
+  document_id: ir-budget-1404-qavanin-17600221941604054209
+  source_id: '17600221941604054209'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم)
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/311859.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17600221941604054209
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 16023242
+  sha256: 8ed18ae055444b3e2735d52a7a551bc1fef83f06c24eee1f37253cc1f4f26aaf
+  pdf_pages: 327
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311859'
+  archive_path: qavanin/17600221941604054209/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 17600221941604054209/original.html
+  document_id: ir-budget-1404-qavanin-17600221941604054209
+  source_id: '17600221941604054209'
+  title: قانون بودجه سال 1404 كل كشور (بخش دوم)
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17600221941604054209
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17600221941604054209
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 354089
+  sha256: ace1430c1662b1cb67afe7ccd6913070ff60bc507837c23da308e1190ea26a28
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1403-12-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311859'
+  archive_path: qavanin/17600221941604054209/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 9519516521697556277/gazette-scans.zip
+  document_id: ir-budget-1404-qavanin-9519516521697556277
+  source_id: '9519516521697556277'
+  title: قانون بودجه سال 1404 كل كشور (بخش اول) «سقف منابع عمومي دولت و مفروضات منابع و مصارف»
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9519516521697556277
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9519516521697556277
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 2998326
+  sha256: 312ffa9179055b2d81f995412afced12896b4f9654481d9fe6c98359576d5c49
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1403-11-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311265'
+  bundle_pages: 24
+  bundle_manifest: manifest.yaml
+- path: 9519516521697556277/gazette.pdf
+  document_id: ir-budget-1404-qavanin-9519516521697556277
+  source_id: '9519516521697556277'
+  title: قانون بودجه سال 1404 كل كشور (بخش اول) «سقف منابع عمومي دولت و مفروضات منابع و مصارف»
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/311265.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9519516521697556277
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 2244209
+  sha256: 28615736946a8724707b383fec5664f90c8e5922041494bc01daa9ff398a0dfe
+  pdf_pages: 24
+  scan_page: null
+  approved_on: '1403-11-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311265'
+  archive_path: qavanin/9519516521697556277/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 9519516521697556277/letter-scans.zip
+  document_id: ir-budget-1404-qavanin-9519516521697556277
+  source_id: '9519516521697556277'
+  title: قانون بودجه سال 1404 كل كشور (بخش اول) «سقف منابع عمومي دولت و مفروضات منابع و مصارف»
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9519516521697556277
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9519516521697556277
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 6511541
+  sha256: e4e262d08933cc6618dfa560d42d1251beda0a50446224d61eaf97a96b79d093
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1403-11-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311265'
+  bundle_pages: 101
+  bundle_manifest: manifest.yaml
+- path: 9519516521697556277/letter.pdf
+  document_id: ir-budget-1404-qavanin-9519516521697556277
+  source_id: '9519516521697556277'
+  title: قانون بودجه سال 1404 كل كشور (بخش اول) «سقف منابع عمومي دولت و مفروضات منابع و مصارف»
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/311265.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9519516521697556277
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 6085825
+  sha256: 0be20d9cf701169c2dcbd259974d901f7c9a860e65a40a552fa4e27b48a36c13
+  pdf_pages: 101
+  scan_page: null
+  approved_on: '1403-11-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311265'
+  archive_path: qavanin/9519516521697556277/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 9519516521697556277/original.html
+  document_id: ir-budget-1404-qavanin-9519516521697556277
+  source_id: '9519516521697556277'
+  title: قانون بودجه سال 1404 كل كشور (بخش اول) «سقف منابع عمومي دولت و مفروضات منابع و مصارف»
+  document_type: law_section
+  category: Law section
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9519516521697556277
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9519516521697556277
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 929535
+  sha256: 72db9c14a0f4201b55a6c372a454f97fae4835019e4c0e95ab1ab95fc6d7b5df
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1403-11-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '311265'
+  archive_path: qavanin/9519516521697556277/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

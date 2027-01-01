@@ -1,0 +1,25 @@
+schema_version: 1
+fiscal_year: 1402
+kind: implementation-rules
+source: mporg
+files:
+- source_id: eab67681-22b6-46ef-b202-bf83651297ca
+  document_id: ir-budget-1402-implementation-rules
+  title: ضوابط اجرایی قانون بودجه سال 1402 کل کشور
+  document_type: implementation_rules
+  category: Annual implementation rules
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=eab67681-22b6-46ef-b202-bf83651297ca
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=a883708c-1592-4323-9bb8-aa7aa8476699
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 5749061
+  sha256: 0d11eeb719cec69cdf9c847a4d32275b0c09bf011e82c4a61e3e0aa1224dad2f
+  pdf_pages: 16
+  archive_path: mporg/eab67681-22b6-46ef-b202-bf83651297ca/original.pdf
+  availability_evidence: 'Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. '
+  path: eab67681-22b6-46ef-b202-bf83651297ca/original.pdf

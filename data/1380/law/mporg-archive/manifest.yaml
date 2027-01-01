@@ -1,0 +1,72 @@
+schema_version: 1
+fiscal_year: 1380
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1380-P1.pdf
+  document_id: ir-budget-1380-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1380-gbud1380-p1
+  title: قانون بودجه سال 1380 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2301616
+  sha256: 44a173ae13851ef54dd79e35f262ad0e29119d8de10890923ad25d3e04a4558b
+  pdf_pages: 78
+  archive_path: mporg-library/1380-gbud1380-p1/GBUD1380-P1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1380-P2.pdf
+  document_id: ir-budget-1380-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1380-gbud1380-p2
+  title: قانون بودجه سال 1380 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1910937
+  sha256: 4e5cd0e5e70d13804f536f39acc228379f1fb6d9199dae0fbb36505aa7a253d5
+  pdf_pages: 79
+  archive_path: mporg-library/1380-gbud1380-p2/GBUD1380-P2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main/GBUD1380.pdf
+  document_id: ir-budget-1380-law
+  source_id: 1380-gbud1380
+  title: قانون بودجه سال 1380 کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 19942999
+  sha256: 0b7570b4907b772e0d9fe6925a577e9c7a4eceb36849f0144675aec968a83132
+  pdf_pages: 1071
+  archive_path: mporg-library/1380-gbud1380/GBUD1380.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.

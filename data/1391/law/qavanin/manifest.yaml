@@ -1,0 +1,233 @@
+schema_version: 1
+fiscal_year: 1391
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1391-qavanin-14151607760873717269
+  source_id: '14151607760873717269'
+  title: قانون الحاق يك تبصره به بند (44) و يك تبصره به بند (45) قانون بودجه سال 1391 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1391-08-23'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '194243'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14151607760873717269
+  path: 14151607760873717269/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14151607760873717269
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 120376
+  sha256: c43bac27f2f8d8259834efce9d6b31bc3dd4e6b0d32185bff9b8d3795a01fbf3
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1391-qavanin-14151607760873717269
+  source_id: '14151607760873717269'
+  title: قانون الحاق يك تبصره به بند (44) و يك تبصره به بند (45) قانون بودجه سال 1391 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1391-08-23'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '194243'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14151607760873717269
+  path: 14151607760873717269/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14151607760873717269
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 120375
+  sha256: 266ae2da8f775253319d4ea79ddc981d71040e44d59fe511dfddba107ccb9e46
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1391-qavanin-14151607760873717269
+  source_id: '14151607760873717269'
+  title: قانون الحاق يك تبصره به بند (44) و يك تبصره به بند (45) قانون بودجه سال 1391 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1391-08-23'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '194243'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14151607760873717269
+  path: 14151607760873717269/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/194243.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 136890
+  sha256: 2479f61da3e6d14d4e0b5d5bb09fb0174f2865a9b26931c2438ba87e602a44d9
+  pdf_pages: 2
+  scan_page: null
+  archive_path: qavanin/14151607760873717269/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1391-qavanin-14151607760873717269
+  source_id: '14151607760873717269'
+  title: قانون الحاق يك تبصره به بند (44) و يك تبصره به بند (45) قانون بودجه سال 1391 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1391-08-23'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '194243'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14151607760873717269
+  path: 14151607760873717269/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14151607760873717269
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24508
+  sha256: 0b779a631ecb7ec3783b24cad518fd9edc5ca095cec68ee96c25ca63cccc3ed6
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/14151607760873717269/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 1820251246242849030/gazette-scans.zip
+  document_id: ir-budget-1391-law
+  source_id: '1820251246242849030'
+  title: قانون بودجه سال 1391 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1820251246242849030
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1820251246242849030
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 2744051
+  sha256: 4d004668958db895ea08c18cb7ece34be106829e90f532d97a66ad1561ce659f
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1391-02-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '185836'
+  bundle_pages: 12
+  bundle_manifest: manifest.yaml
+- path: 1820251246242849030/gazette.pdf
+  document_id: ir-budget-1391-law
+  source_id: '1820251246242849030'
+  title: قانون بودجه سال 1391 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/185836.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1820251246242849030
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 3174675
+  sha256: c3b7c7f665b038511817634eb3ae5d5111ad9d74e37b20e9ce639615260350f1
+  pdf_pages: 12
+  scan_page: null
+  approved_on: '1391-02-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '185836'
+  archive_path: qavanin/1820251246242849030/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 1820251246242849030/letter-scans.zip
+  document_id: ir-budget-1391-law
+  source_id: '1820251246242849030'
+  title: قانون بودجه سال 1391 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1820251246242849030
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1820251246242849030
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 32125003
+  sha256: d5e32fa061b796287965871406eb734eeaa1d115ba755e3bb1309f1b791b5120
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1391-02-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '185836'
+  bundle_pages: 163
+  bundle_manifest: manifest.yaml
+- path: 1820251246242849030/letter.pdf
+  document_id: ir-budget-1391-law
+  source_id: '1820251246242849030'
+  title: قانون بودجه سال 1391 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/185836.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1820251246242849030
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 32109759
+  sha256: 49d67767a634aa17e92786e32a9f9c6df398a958d3a9e0a3cc4ceadf4a738183
+  pdf_pages: 163
+  scan_page: null
+  approved_on: '1391-02-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '185836'
+  archive_path: qavanin/1820251246242849030/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 1820251246242849030/original.html
+  document_id: ir-budget-1391-law
+  source_id: '1820251246242849030'
+  title: قانون بودجه سال 1391 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=1820251246242849030
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=1820251246242849030
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 274527
+  sha256: f6ffb151cb608b72ce50d442b509fb76bf03a23c59fd46665c943cf67f8ca2ee
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1391-02-30'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '185836'
+  archive_path: qavanin/1820251246242849030/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,38 @@
+schema_version: 1
+fiscal_year: 1358
+kind: law
+source: majlis-law-collection
+files:
+- path: islamic-majlis-01-p121/document.pdf
+  document_id: ir-budget-1358-wikimedia-islamic-majlis-01-p121
+  source_id: islamic-majlis-01-p121
+  title: قانون راجع به اصلاح بند ج لایحه قانونی تجدید نظر در اختیارات کمیته موضوع تبصره ۱۸ قانون بودجه سال ۱۳۵۸ و چگونگی ادامه
+    فعالیت مدیران تصفیه دستگاه‌هایی که منحل شده‌اند
+  document_type: amendment
+  category: Amendment
+  scope: National
+  edition: Second printing
+  language: fa
+  source_url: null
+  approved_on: '1360-10-01'
+  authority: Islamic Consultative Assembly
+  source_page: https://commons.wikimedia.org/wiki/File:%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_(%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3)_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  acquisition: Extracted without rasterizing from the user-downloaded SHA-1 verified Commons parent law book.
+  format: pdf
+  role: law_book_excerpt
+  bytes: 24411
+  sha256: 6a7b4004c312b00e9615e0ad6a14ab6f6250fea65c69b22b88e06cf667f5c3d1
+  pdf_pages: 1
+  parent_pdf_filename: مجموعه_قوانین_اولین_دوره_مجلس_شورای_اسلامی_(۷_خرداد_۱۳۵۹_تا_۶_خرداد_۱۳۶۳)_-_اداره_کل_امور_فرهنگی_و_روابط_عمومی_مجلس_شورای_اسلامی.pdf
+  parent_pdf_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf
+  parent_pdf_sha256: bc1bad99f4e07f3ceeec77251501b10cc12880c2459ca7ef91ed8fb24caf79bb
+  parent_pdf_pages: '219'
+  parent_page_verification: Extracted original PDF pages using PyMuPDF; all page dimensions and grayscale pixel bytes equal
+    to parent at 36 dpi. Printed law start and ending page checked against contents.
+  archive_path: wikimedia/islamic-majlis-01-p121/document.pdf
+  availability_evidence: Printed subject and chronological indexes checked against source pages; printed pages 121, physical
+    PDF pages 219. Full original scan pages retained; adjacent laws may share boundary pages. Not a claim that external annexes
+    are present.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/d/da/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86_%D8%A7%D9%88%D9%84%DB%8C%D9%86_%D8%AF%D9%88%D8%B1%D9%87_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C_%28%DB%B7_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B5%DB%B9_%D8%AA%D8%A7_%DB%B6_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B3%DB%B6%DB%B3%29_-_%D8%A7%D8%AF%D8%A7%D8%B1%D9%87_%DA%A9%D9%84_%D8%A7%D9%85%D9%88%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%88_%D8%B1%D9%88%D8%A7%D8%A8%D8%B7_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%85%D8%AC%D9%84%D8%B3_%D8%B4%D9%88%D8%B1%D8%A7%DB%8C_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C.pdf

@@ -1,0 +1,181 @@
+schema_version: 1
+fiscal_year: 1387
+kind: law
+source: qavanin
+files:
+- path: 2818836633449522459/gazette-scans.zip
+  document_id: ir-budget-1387-law
+  source_id: '2818836633449522459'
+  title: قانون بودجه سال 1387 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=2818836633449522459
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2818836633449522459
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 107443
+  sha256: b36c8623ed7fa7aaa9f2ae6eab58b285d28ff24b7f43326b3596326da48fd81c
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1386-12-01'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '119706'
+  bundle_pages: 5
+  bundle_manifest: manifest.yaml
+- path: 2818836633449522459/gazette.pdf
+  document_id: ir-budget-1387-law
+  source_id: '2818836633449522459'
+  title: قانون بودجه سال 1387 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/119706.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2818836633449522459
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 129954
+  sha256: 237d48dc7b64e7d3be36c3019eaeb1a1db3e1d494fe013965849f29fd859257b
+  pdf_pages: 5
+  scan_page: null
+  approved_on: '1386-12-01'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '119706'
+  archive_path: qavanin/2818836633449522459/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 2818836633449522459/original.html
+  document_id: ir-budget-1387-law
+  source_id: '2818836633449522459'
+  title: قانون بودجه سال 1387 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=2818836633449522459
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2818836633449522459
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 112980
+  sha256: 45d07f8ab95b6a48aa1e837716552b4ecf4decb29fb27b95be56bb460b9b36eb
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1386-12-01'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '119706'
+  archive_path: qavanin/2818836633449522459/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 3134026736177535761/letter.pdf
+  document_id: ir-budget-1387-supplement
+  source_id: '3134026736177535761'
+  title: قانون متمم قانون بودجه سال 1387 كل كشور جهت تأمين اعتبار موردنياز واردات كالاهاي اساسي و ضروري و جبران خسارت ناشي
+    از خشكسالي و سرمازدگي
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/120554.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3134026736177535761
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 35235
+  sha256: 424253f7c4bbd0130c14d02dcd01f47c8cecc2f1fee1cb4b5ce53ec5976fa9ed
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1387-04-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '120554'
+  archive_path: qavanin/3134026736177535761/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 3134026736177535761/original.html
+  document_id: ir-budget-1387-supplement
+  source_id: '3134026736177535761'
+  title: قانون متمم قانون بودجه سال 1387 كل كشور جهت تأمين اعتبار موردنياز واردات كالاهاي اساسي و ضروري و جبران خسارت ناشي
+    از خشكسالي و سرمازدگي
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3134026736177535761
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3134026736177535761
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 27764
+  sha256: 2a3337f74d88e71d9e5e03c1ad6cefd5a700d81a909a4baead58ea9cb7a6c6c1
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1387-04-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '120554'
+  archive_path: qavanin/3134026736177535761/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: false
+- path: 8007326171510277784/letter.pdf
+  document_id: ir-budget-1387-qavanin-8007326171510277784
+  source_id: '8007326171510277784'
+  title: قانون اصلاح قانون بودجه سال 1387 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/122483.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8007326171510277784
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 23893
+  sha256: 19febf8478ec530ac1340779139300559545ddbdd67820b9af4a989e0099ea6d
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1387-11-15'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '122483'
+  archive_path: qavanin/8007326171510277784/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 8007326171510277784/original.html
+  document_id: ir-budget-1387-qavanin-8007326171510277784
+  source_id: '8007326171510277784'
+  title: قانون اصلاح قانون بودجه سال 1387 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8007326171510277784
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8007326171510277784
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 36119
+  sha256: a84f625e18bac54bab2a3f0df44c7e82972fe7a0a4fd519183ab5d3d60676206
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1387-11-15'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '122483'
+  archive_path: qavanin/8007326171510277784/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

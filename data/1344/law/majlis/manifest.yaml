@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1344
+kind: law
+source: majlis
+files:
+- path: 95915/extracted.html
+  document_id: ir-budget-1344-supplement
+  source_id: '95915'
+  title: قانون متمم بودجه سال ۱۳۴۴ کل کشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/95915
+  source_page: https://rc.majlis.ir/fa/law/show/95915
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 31144
+  sha256: f8aa68674566763ff186aaff3c624e1b800cf1c2ff6a7975a5bc04e8dd3fff1c
+  pdf_pages: null
+  archive_path: majlis/95915/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

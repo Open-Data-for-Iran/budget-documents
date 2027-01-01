@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1348
+kind: law
+source: qavanin
+files:
+- path: 15244961448975945277/gazette.pdf
+  document_id: ir-budget-1348-qavanin-15244961448975945277
+  source_id: '15244961448975945277'
+  title: نامه اصلاحي در خصوص قانون بودجه سال 1348 كل كشور
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/289025.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15244961448975945277
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 550876
+  sha256: 0f46027fb0732c42ce312e83a920765ebb73d27fdeb6d8dfa45d2666cb016351
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1347-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '289025'
+  archive_path: qavanin/15244961448975945277/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 15244961448975945277/original.html
+  document_id: ir-budget-1348-qavanin-15244961448975945277
+  source_id: '15244961448975945277'
+  title: نامه اصلاحي در خصوص قانون بودجه سال 1348 كل كشور
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15244961448975945277
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15244961448975945277
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 23230
+  sha256: 166115819189c5a2b21f6e731152ad190d7429e9ca161ad290d6954ba4ba07d6
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1347-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '289025'
+  archive_path: qavanin/15244961448975945277/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 6527990345157547919/gazette-scans.zip
+  document_id: ir-budget-1348-law
+  source_id: '6527990345157547919'
+  title: قانون بودجه سال 1348 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6527990345157547919
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6527990345157547919
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 177744
+  sha256: 374b88f8a1c30c38b26251be843343086883f8c88f8e9c7821cfff000a6d6b27
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1347-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114926'
+  bundle_pages: 3
+  bundle_manifest: manifest.yaml
+- path: 6527990345157547919/gazette.pdf
+  document_id: ir-budget-1348-law
+  source_id: '6527990345157547919'
+  title: قانون بودجه سال 1348 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/114926.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6527990345157547919
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 215561
+  sha256: 2e9744688dd8464e4af7503970985fd3c70aa71d0bd2ddf8b152d0afe28884c0
+  pdf_pages: 3
+  scan_page: null
+  approved_on: '1347-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114926'
+  archive_path: qavanin/6527990345157547919/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 6527990345157547919/original.html
+  document_id: ir-budget-1348-law
+  source_id: '6527990345157547919'
+  title: قانون بودجه سال 1348 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6527990345157547919
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6527990345157547919
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 52120
+  sha256: 44c61eb142b2a2028d2fbc9d72fa9d18a4fc0612a7e31c8b85ea4a2f293a2065
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1347-12-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '114926'
+  archive_path: qavanin/6527990345157547919/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

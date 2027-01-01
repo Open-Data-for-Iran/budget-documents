@@ -1,0 +1,45 @@
+schema_version: 1
+fiscal_year: 1405
+kind: bill
+source: mporg
+files:
+- path: 3504f270-461e-44cf-ba1a-18fe1a620866/original.pdf
+  document_id: ir-budget-1405-bill-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 3504f270-461e-44cf-ba1a-18fe1a620866
+  title: 'لایحه بودجه سال ۱۴۰۵ کل کشور — پیوست شماره سه: بودجه شرکت‌های دولتی، بانک‌ها و مؤسسات انتفاعی وابسته به دولت'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=3504f270-461e-44cf-ba1a-18fe1a620866
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 8261308
+  sha256: f2e205cb984066a8fc40d58711cfb0a23c02732ff97a1d8582f3f33aee350640
+  pdf_pages: 251
+  archive_path: mporg/3504f270-461e-44cf-ba1a-18fe1a620866/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: e40a52a0-ef07-4f1f-b4c2-4b49aada5fd3/original.pdf
+  document_id: ir-budget-1405-bill
+  source_id: e40a52a0-ef07-4f1f-b4c2-4b49aada5fd3
+  title: لایحه بودجه سال ۱۴۰۵ کل کشور — ماده واحده شامل الزامات منابع و مصارف، جداول کلان و تفصیلی و برنامه‌ها
+  document_type: budget_bill
+  category: Bill
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=e40a52a0-ef07-4f1f-b4c2-4b49aada5fd3
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 3227369
+  sha256: e68e4311935fb27d89e2f588566cfbbcf468185ac0c004221aaa2c88bc83a7a1
+  pdf_pages: 319
+  archive_path: mporg/e40a52a0-ef07-4f1f-b4c2-4b49aada5fd3/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1358
+kind: law
+source: majlis
+files:
+- path: 97932/extracted.html
+  document_id: ir-budget-1358-law
+  source_id: '97932'
+  title: قانون بودجه سال ۱۳۵۸
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/97932
+  source_page: https://rc.majlis.ir/fa/law/show/97932
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 37340
+  sha256: eb5b1bc9513f0f1c098f906d5e058f928bd64e053985ecbf48f0c13e3e4966dd
+  pdf_pages: null
+  archive_path: majlis/97932/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

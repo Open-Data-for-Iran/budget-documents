@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1350
+kind: law
+source: majlis
+files:
+- path: 96755/extracted.html
+  document_id: ir-budget-1350-supplement
+  source_id: '96755'
+  title: قانون متمم بودجه سال ۱۳۵۰ کل کشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/96755
+  source_page: https://rc.majlis.ir/fa/law/show/96755
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 11918
+  sha256: 58b16108d123e055bb7b9b27d3750eaad1e42796932bea7f3b8a85cf8b17280f
+  pdf_pages: null
+  archive_path: majlis/96755/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1314
+kind: law
+source: majlis
+files:
+- path: 92994/extracted.html
+  document_id: ir-budget-1314-supplement
+  source_id: '92994'
+  title: قانون متمم بودجه سال ۱۳۱۴ مملکتی
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/92994
+  source_page: https://rc.majlis.ir/fa/law/show/92994
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 17093
+  sha256: 5f98c5a9ad80f0eea172597210dfdab6ec69f35db7bb994ca59e642d205409bb
+  pdf_pages: null
+  archive_path: majlis/92994/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

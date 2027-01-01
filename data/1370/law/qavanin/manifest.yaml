@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1370
+kind: law
+source: qavanin
+files:
+- path: 16731678194355926420/gazette-scans.zip
+  document_id: ir-budget-1370-law
+  source_id: '16731678194355926420'
+  title: قانون بودجه سال 1370 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=16731678194355926420
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16731678194355926420
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 726762
+  sha256: f8acf341a424cf9eb41c2d1070febaef7a59f150f2ab3e3ce00245e1e12b465c
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1369-11-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83423'
+  bundle_pages: 15
+  bundle_manifest: manifest.yaml
+- path: 16731678194355926420/gazette.pdf
+  document_id: ir-budget-1370-law
+  source_id: '16731678194355926420'
+  title: قانون بودجه سال 1370 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/83423.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16731678194355926420
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 765031
+  sha256: 2add2b163f41bd7b9c8296468df72bebfbde83f292311e140eaad181f847c753
+  pdf_pages: 15
+  scan_page: null
+  approved_on: '1369-11-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83423'
+  archive_path: qavanin/16731678194355926420/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 16731678194355926420/original.html
+  document_id: ir-budget-1370-law
+  source_id: '16731678194355926420'
+  title: قانون بودجه سال 1370 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=16731678194355926420
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16731678194355926420
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 279244
+  sha256: 42f9168554a7e276d3d3400c400e61d8df0f501dc590226d47e5b464547fca3e
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1369-11-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83423'
+  archive_path: qavanin/16731678194355926420/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: false
+- path: 5789815426912690053/gazette.pdf
+  document_id: ir-budget-1370-qavanin-5789815426912690053
+  source_id: '5789815426912690053'
+  title: قانون اصلاح قانون بودجه سال 1370 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/84572.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5789815426912690053
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 60959
+  sha256: aa52ff14f14dc70bcf21d3972267528458cc129a775b742c8d21e630ea922266
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1370-06-21'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84572'
+  archive_path: qavanin/5789815426912690053/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 5789815426912690053/original.html
+  document_id: ir-budget-1370-qavanin-5789815426912690053
+  source_id: '5789815426912690053'
+  title: قانون اصلاح قانون بودجه سال 1370 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=5789815426912690053
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=5789815426912690053
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 22719
+  sha256: 61bddae8efc5572a5c977864e2663cd300834b2901575e07f1be55f455bc8a6a
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1370-06-21'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84572'
+  archive_path: qavanin/5789815426912690053/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: false

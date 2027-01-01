@@ -1,0 +1,24 @@
+schema_version: 1
+fiscal_year: 1404
+kind: implementation-rules
+source: mporg
+files:
+- path: a47a4f1d-e959-4083-9972-287faa5b1015/original.pdf
+  document_id: ir-budget-1404-rules
+  source_id: a47a4f1d-e959-4083-9972-287faa5b1015
+  title: ضوابط اجرایی قانون بودجه سال 1404
+  document_type: implementation_rules
+  category: Implementation rules
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=a47a4f1d-e959-4083-9972-287faa5b1015
+  source_page: http://www.mporg.ir/Portal/View/Page.aspx?PageId=d6969c49-53e2-4194-8548-82aa82e94fe3&t=2
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 444280
+  sha256: bddd4c4e10468fca374c27642e409423e6546dbfeb77567b3d69636d6fecd461
+  pdf_pages: 25
+  archive_path: mporg/a47a4f1d-e959-4083-9972-287faa5b1015/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

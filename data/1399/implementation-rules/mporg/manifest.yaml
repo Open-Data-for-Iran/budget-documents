@@ -1,0 +1,25 @@
+schema_version: 1
+fiscal_year: 1399
+kind: implementation-rules
+source: mporg
+files:
+- source_id: 707e6474-5ea4-4169-a614-6a87ff836f6a
+  document_id: ir-budget-1399-implementation-rules
+  title: ضوابط اجرایی بودجه 1399
+  document_type: implementation_rules
+  category: Annual implementation rules
+  scope: National
+  edition: MPORG official-hosted attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?Mode=Download&FileId=707e6474-5ea4-4169-a614-6a87ff836f6a
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=876453ff-5bf7-463f-af6f-c2533c80b697
+  acquisition: Direct official MPORG attachment recovered via live archival/legacy page, 2027-01-01
+  role: publication
+  format: pdf
+  bytes: 919588
+  sha256: 887c1d93ada6b21d32396d1c49f5e8409ece254735cc9717ce519f746d8ce867
+  pdf_pages: 11
+  archive_path: mporg/707e6474-5ea4-4169-a614-6a87ff836f6a/original.pdf
+  availability_evidence: 'Live official MPORG file downloaded and validated; recovered using historical
+    PageId discovery or circular/rules archive widget. '
+  path: 707e6474-5ea4-4169-a614-6a87ff836f6a/original.pdf

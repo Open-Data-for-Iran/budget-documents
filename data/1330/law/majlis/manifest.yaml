@@ -1,0 +1,110 @@
+schema_version: 1
+fiscal_year: 1330
+kind: law
+source: majlis
+files:
+- path: 94246/extracted.html
+  document_id: ir-budget-1330-majlis-94246
+  source_id: '94246'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت فروردین ماه ۱۳۳۰
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94246
+  source_page: https://rc.majlis.ir/fa/law/show/94246
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 3222
+  sha256: 07b357b01393342cf4e1b1d584fb416650abf247163b7aa77b34b2c81aec01bd
+  pdf_pages: null
+  archive_path: majlis/94246/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94247/extracted.html
+  document_id: ir-budget-1330-majlis-94247
+  source_id: '94247'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت اردیبهشت ماه ۱۳۳۰
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94247
+  source_page: https://rc.majlis.ir/fa/law/show/94247
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1456
+  sha256: 41dc54a377c2858e99d21cbeb54d4f390c1b7641d10f7588a5176258afea14de
+  pdf_pages: null
+  archive_path: majlis/94247/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94248/extracted.html
+  document_id: ir-budget-1330-majlis-94248
+  source_id: '94248'
+  title: قانون اجازه پرداخت دو دوازدهم حقوق و هزینه کل کشور بابت دوماهه خرداد و تیر ۱۳۳۰
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94248
+  source_page: https://rc.majlis.ir/fa/law/show/94248
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1604
+  sha256: 2b849ca48f1eb392dda8ad1bafec30562b15da4be267e96618d46c88e2cbb49d
+  pdf_pages: null
+  archive_path: majlis/94248/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94251/extracted.html
+  document_id: ir-budget-1330-majlis-94251
+  source_id: '94251'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت آبان ماه ۱۳۳۰
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94251
+  source_page: https://rc.majlis.ir/fa/law/show/94251
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1632
+  sha256: 5e4571dbb76a2627b6825f3f22bc6041682a6590f1046ae71ec759e016c7ae23
+  pdf_pages: null
+  archive_path: majlis/94251/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 94252/extracted.html
+  document_id: ir-budget-1330-majlis-94252
+  source_id: '94252'
+  title: قانون اجازه پرداخت یک دوازدهم حقوق و هزینه کل کشور بابت آذر ماه سال ۱۳۳۰
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/94252
+  source_page: https://rc.majlis.ir/fa/law/show/94252
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1611
+  sha256: ec6a41abaa230c3264e13dd736aaf3ab57954008732bbd99324466e16c663c65
+  pdf_pages: null
+  archive_path: majlis/94252/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true

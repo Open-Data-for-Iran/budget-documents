@@ -1,0 +1,31 @@
+schema_version: 1
+fiscal_year: 1306
+kind: law
+source: qavanin
+files:
+- path: 4749882466771436962/original.html
+  document_id: ir-budget-1306-law
+  source_id: '4749882466771436962'
+  title: قانون بودجه سال 1306 مملكتي و اجازه پرداخت مخارج مملكتي بر طبق تشخيص كميسيون بودجه در اسفند ماه 1306
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=4749882466771436962
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=4749882466771436962
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 26462
+  sha256: 1ebdf77627aaf96801e5a97fcf8efe4706ae0ee8dd18d207b9c5a7098176800e
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1306-12-13'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '115771'
+  archive_path: qavanin/4749882466771436962/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

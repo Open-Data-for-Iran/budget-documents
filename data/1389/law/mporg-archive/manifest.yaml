@@ -1,0 +1,121 @@
+schema_version: 1
+fiscal_year: 1389
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1389-p1.PDF
+  document_id: ir-budget-1389-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1389-gbud1389-p1
+  title: قانون بودجه سال 1389 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1971248
+  sha256: cf849a0e9b8564205f76b838dd6e0cf370a455dbb59a88cc4093ee1041527956
+  pdf_pages: 283
+  archive_path: mporg-library/1389-gbud1389-p1/GBUD1389-p1.PDF
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1389-p2.PDF
+  document_id: ir-budget-1389-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1389-gbud1389-p2
+  title: قانون بودجه سال 1389 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1481233
+  sha256: 6d64c44b8a5f83a84692da452aa4fd59318c6fd54189dc16cb6d2f020949ee3b
+  pdf_pages: 253
+  archive_path: mporg-library/1389-gbud1389-p2/GBUD1389-p2.PDF
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1389-p3.PDF
+  document_id: ir-budget-1389-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1389-gbud1389-p3
+  title: قانون بودجه سال 1389 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1799660
+  sha256: 025d5c1928f40c46c41d820d754be0bbfcbc08c2e67f87538d09513d824cf458
+  pdf_pages: 101
+  archive_path: mporg-library/1389-gbud1389-p3/GBUD1389-p3.PDF
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-04/GBUD1389-p4.PDF
+  document_id: ir-budget-1389-law-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  source_id: 1389-gbud1389-p4
+  title: قانون بودجه سال 1389 کل کشور - پیوست 4
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1077851
+  sha256: 96e0bbb914415a9f554d1c303c1aaeed74fab81a3234bd59d8703956cafc3dec
+  pdf_pages: 169
+  archive_path: mporg-library/1389-gbud1389-p4/GBUD1389-p4.PDF
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main/document.pdf
+  document_id: ir-budget-1389-law
+  source_id: 1389-annual-budget-syracuse
+  title: قانون بودجه سال 1389 کل کشور
+  document_type: budget_law
+  category: Law and main budget tables
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 3212045
+  sha256: b3092ab73298abd68672a31dc7d9971efbb6b23e1687fe42d9f5f01ade5fb281
+  pdf_pages: 257
+  archive_path: iran-data-portal/1389-annual-budget-syracuse/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1389-gbud1389, SHA-256 b3092ab73298abd68672a31dc7d9971efbb6b23e1687fe42d9f5f01ade5fb281.
+    Byte-identical public copy of the archived PBO budget law and main tables. Grouped under mporg-archive as a PBO-origin
+    publication; the acquisition mirror is recorded separately, and the original MPORG URL/history is not verified.
+  retrieval_source: iran-data-portal
+  retrieval_url: https://irandataportal.syr.edu/wp-content/uploads/budget-1389.pdf

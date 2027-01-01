@@ -1,0 +1,131 @@
+schema_version: 1
+fiscal_year: 1405
+kind: law
+source: qavanin
+files:
+- path: 17235897393895510166/gazette-scans.zip
+  document_id: ir-budget-1405-law
+  source_id: '17235897393895510166'
+  title: قانون بودجه سال 1405 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17235897393895510166
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17235897393895510166
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 72540
+  sha256: f2c0f4dce117032821188e4b139d8c2154488a7d6ee43847e76a8ecda8022011
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1404-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '315433'
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- path: 17235897393895510166/gazette.pdf
+  document_id: ir-budget-1405-law
+  source_id: '17235897393895510166'
+  title: قانون بودجه سال 1405 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/315433.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17235897393895510166
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 61028
+  sha256: 66511f295af2e227b15802d6f88c8e8fffc13f32f0bcc05b173ccc1833441251
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1404-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '315433'
+  archive_path: qavanin/17235897393895510166/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- document_id: ir-budget-1405-law
+  source_id: '17235897393895510166'
+  title: قانون بودجه سال 1405 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17235897393895510166
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17235897393895510166
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 22250016
+  sha256: 96784f16b12cb37aa2740d3de792413b58603b1f9add3a4aa171c283302e8c36
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured letter scan series has
+    356 images; the separately captured letter PDF has 11 pages. Page equivalence not assumed. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml.
+  scan_page: null
+  approved_on: '1404-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '315433'
+  path: 17235897393895510166/letter-scans.zip
+  bundle_pages: 356
+  bundle_manifest: manifest.yaml
+- path: 17235897393895510166/letter.pdf
+  document_id: ir-budget-1405-law
+  source_id: '17235897393895510166'
+  title: قانون بودجه سال 1405 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/315433.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17235897393895510166
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 401085
+  sha256: 99e8ba2e6698b89244fad3bc3fb35b6ad229c8bac8154f8b42572fdcf3829cbc
+  pdf_pages: 11
+  scan_page: null
+  approved_on: '1404-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '315433'
+  archive_path: qavanin/17235897393895510166/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 17235897393895510166/original.html
+  document_id: ir-budget-1405-law
+  source_id: '17235897393895510166'
+  title: قانون بودجه سال 1405 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17235897393895510166
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17235897393895510166
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 401807
+  sha256: 116fa5d1151d4ddb9575514073854c5b3daae7792a06dcfe6d0b38d72bcb147a
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1404-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '315433'
+  archive_path: qavanin/17235897393895510166/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

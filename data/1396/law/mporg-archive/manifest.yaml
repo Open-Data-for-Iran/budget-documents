@@ -1,0 +1,122 @@
+schema_version: 1
+fiscal_year: 1396
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1396-p1.pdf
+  document_id: ir-budget-1396-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1396-gbud1396-p1
+  title: قانون بودجه سال 1396 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 2418555
+  sha256: 961f0a77234be70add738ced09230ea52dd9966657570dc9478604ed26070b84
+  pdf_pages: 277
+  archive_path: mporg-library/1396-gbud1396-p1/GBUD1396-p1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1396-p2.pdf
+  document_id: ir-budget-1396-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1396-gbud1396-p2
+  title: قانون بودجه سال 1396 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1767575
+  sha256: 450ae073b1955ab55b1717796925dbd78296ad2568f123a70603f3ee53303bc5
+  pdf_pages: 247
+  archive_path: mporg-library/1396-gbud1396-p2/GBUD1396-p2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1396-p3.pdf
+  document_id: ir-budget-1396-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1396-gbud1396-p3
+  title: قانون بودجه سال 1396 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1627762
+  sha256: bf89ed74880c81643b9b4b82330bbc49ff1e2c8a9d02ea38aa6eb4c08a855ea2
+  pdf_pages: 80
+  archive_path: mporg-library/1396-gbud1396-p3/GBUD1396-p3.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-04/GBUD1396-p4.pdf
+  document_id: ir-budget-1396-law-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  source_id: 1396-gbud1396-p4
+  title: قانون بودجه سال 1396 کل کشور - پیوست 4
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 6785365
+  sha256: 8c42d731cbef12e1a880069abe05c4125e8a6951d98be47075c2955374fe4275
+  pdf_pages: 1128
+  archive_path: mporg-library/1396-gbud1396-p4/GBUD1396-p4.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main/document.pdf
+  document_id: ir-budget-1396-law
+  source_id: 1396-law-datahub
+  title: قانون بودجه سال 1396 کل کشور
+  document_type: budget_law
+  category: Law and main budget tables
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 15755006
+  sha256: 684632fc7ae3eda5bfd058eb6ae3f9a7246e7a609cb692f23296d8b56f7ffef6
+  pdf_pages: 272
+  archive_path: irdatahub/1396-law-datahub/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1396-gbud1396, SHA-256 4168d26f7dd20dc58463bd6311e0f7d8d2d132508905721ee661a5f540b665ab.
+    All 259 meaningful text pages match the 272-page public counterpart; sampled interior renders match. Public edition includes
+    extra cover pages. Grouped under mporg-archive as a PBO-origin publication; the acquisition mirror is recorded separately,
+    and the original MPORG URL/history is not verified.
+  retrieval_source: irdatahub
+  retrieval_url: https://files.irdatahub.com/BUDGET/1396/BUDGET-1396.pdf

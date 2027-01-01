@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1351
+kind: law
+source: qavanin
+files:
+- path: 11218092177266879014/gazette-scans.zip
+  document_id: ir-budget-1351-law
+  source_id: '11218092177266879014'
+  title: قانون بودجه سال 1351 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11218092177266879014
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11218092177266879014
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 224191
+  sha256: 89bbfe51d3d9d841606678bdc5dda39f464bc5a56701ec712ee2147a04c8216e
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1350-12-24'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '123157'
+  bundle_pages: 4
+  bundle_manifest: manifest.yaml
+- path: 11218092177266879014/gazette.pdf
+  document_id: ir-budget-1351-law
+  source_id: '11218092177266879014'
+  title: قانون بودجه سال 1351 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/123157.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11218092177266879014
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 268029
+  sha256: 8246688d682a4529c3bb67005d3c92eca82e2499a53bae7ae4d7dac18a315049
+  pdf_pages: 4
+  scan_page: null
+  approved_on: '1350-12-24'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '123157'
+  archive_path: qavanin/11218092177266879014/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 11218092177266879014/original.html
+  document_id: ir-budget-1351-law
+  source_id: '11218092177266879014'
+  title: قانون بودجه سال 1351 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11218092177266879014
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11218092177266879014
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 79417
+  sha256: 672b39f20566a793104f86fb5a2db2e810370761d5d8954020f96613f49cd5a0
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1350-12-24'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '123157'
+  archive_path: qavanin/11218092177266879014/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 6242581055104338801/gazette.pdf
+  document_id: ir-budget-1351-supplement
+  source_id: '6242581055104338801'
+  title: قانون متمم بودجه سال 1351كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/86920.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6242581055104338801
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 479335
+  sha256: ba7c0022afd76b68a2636d7fb91a8a82794f2ce858905fc4a3ac875348972bc5
+  pdf_pages: 9
+  scan_page: null
+  approved_on: '1351-10-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '86920'
+  archive_path: qavanin/6242581055104338801/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 6242581055104338801/original.html
+  document_id: ir-budget-1351-supplement
+  source_id: '6242581055104338801'
+  title: قانون متمم بودجه سال 1351كل كشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6242581055104338801
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6242581055104338801
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 44252
+  sha256: 06c110c93e3841527c2e2f6f1d7366d0242ecdae406d328b44d3dd0355179367
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1351-10-19'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '86920'
+  archive_path: qavanin/6242581055104338801/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

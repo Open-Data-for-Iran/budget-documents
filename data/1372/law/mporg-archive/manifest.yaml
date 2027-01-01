@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1372
+kind: law
+source: mporg-archive
+files:
+- path: main/GBUD1372.pdf
+  document_id: ir-budget-1372-law
+  source_id: 1372-gbud1372
+  title: قانون بودجه سال 1372 کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 18855810
+  sha256: 0a28feefde978bc41fd1d0a4f950353c2a75f7ab6f08830b8d50846680c28b52
+  pdf_pages: 942
+  archive_path: mporg-library/1372-gbud1372/GBUD1372.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.

@@ -1,0 +1,107 @@
+schema_version: 1
+fiscal_year: 1360
+kind: law
+source: qavanin
+files:
+- path: 18372239509119135797/gazette-scans.zip
+  document_id: ir-budget-1360-law
+  source_id: '18372239509119135797'
+  title: لايحه بودجه سال 1360
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=18372239509119135797
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18372239509119135797
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 423471
+  sha256: ce05d12a03fead21cd6c9cf2fb3ec4851ccdeb354d557b1199e145486d48a11a
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1360-05-07'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84531'
+  bundle_pages: 7
+  bundle_manifest: manifest.yaml
+- path: 18372239509119135797/gazette.pdf
+  document_id: ir-budget-1360-law
+  source_id: '18372239509119135797'
+  title: لايحه بودجه سال 1360
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/84531.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18372239509119135797
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 488906
+  sha256: 7b34076630cb4d0d500f8d305a477f001d876e3a20da68b9f721ded3f4c0cf06
+  pdf_pages: 7
+  scan_page: null
+  approved_on: '1360-05-07'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84531'
+  archive_path: qavanin/18372239509119135797/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 18372239509119135797/original.html
+  document_id: ir-budget-1360-law
+  source_id: '18372239509119135797'
+  title: لايحه بودجه سال 1360
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=18372239509119135797
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18372239509119135797
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 151514
+  sha256: 402ac179cc5a2798f8f8eac7a21951224a00d7024781e3cbaf4de950a0c81382
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1360-05-07'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84531'
+  archive_path: qavanin/18372239509119135797/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 3832711649142015671/original.html
+  document_id: ir-budget-1360-parliament
+  source_id: '3832711649142015671'
+  title: قانون بودجه سال 1360 مجلس شوراي اسلامي
+  document_type: parliament_budget
+  category: Parliament only
+  scope: Institution
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=3832711649142015671
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=3832711649142015671
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24499
+  sha256: 038e35c4eade71dd562b0d179d19fbeca0c6ae373b4e700191d7d9aa1b8b4b2e
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1360-05-07'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '118089'
+  archive_path: qavanin/3832711649142015671/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: false

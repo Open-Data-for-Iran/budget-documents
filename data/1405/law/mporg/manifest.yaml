@@ -1,0 +1,87 @@
+schema_version: 1
+fiscal_year: 1405
+kind: law
+source: mporg
+files:
+- path: 423c324b-5ee9-4850-8969-c713172c55ad/original.pdf
+  document_id: ir-budget-1405-law-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  source_id: 423c324b-5ee9-4850-8969-c713172c55ad
+  title: 'قانون بودجه سال ۱۴۰۵ کل کشور — پیوست شماره چهار: بودجه‌ریزی مبتنی بر عملکرد (اهداف عملکردی)'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=423c324b-5ee9-4850-8969-c713172c55ad
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 2268988
+  sha256: 1cdeaa8ca9b5583ed797e879eea75e8f1df9f74d758b0c999c5afabe0a5efc5e
+  pdf_pages: 262
+  archive_path: mporg/423c324b-5ee9-4850-8969-c713172c55ad/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: 62eec4f0-322c-474a-aceb-33fc7f0955cd/original.pdf
+  document_id: ir-budget-1405-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 62eec4f0-322c-474a-aceb-33fc7f0955cd
+  title: 'قانون بودجه سال ۱۴۰۵ کل کشور — پیوست شماره یک: اعتبارات تملک دارایی‌های سرمایه‌ای'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=62eec4f0-322c-474a-aceb-33fc7f0955cd
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 2922694
+  sha256: 40c4c3c7e6285636886f8a53b7a837bc23a97bc5a5b35f0ef30637d5f520609c
+  pdf_pages: 484
+  archive_path: mporg/62eec4f0-322c-474a-aceb-33fc7f0955cd/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: baf752dd-2550-4866-a031-fbe0b1febfe5/original.pdf
+  document_id: ir-budget-1405-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: baf752dd-2550-4866-a031-fbe0b1febfe5
+  title: 'قانون بودجه سال ۱۴۰۵ کل کشور — پیوست شماره دو: درآمدها و واگذاری دارایی‌های سرمایه‌ای و مالی'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=baf752dd-2550-4866-a031-fbe0b1febfe5
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 2072075
+  sha256: 4c8078b4be8fe376c2c3c1e9d2744c8d40de85b57ae8e5ac267cd1d16dc848a6
+  pdf_pages: 294
+  archive_path: mporg/baf752dd-2550-4866-a031-fbe0b1febfe5/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: e167d821-6472-4a34-872b-1e4991dc3909/original.pdf
+  document_id: ir-budget-1405-law
+  source_id: e167d821-6472-4a34-872b-1e4991dc3909
+  title: قانون بودجه سال ۱۴۰۵ کل کشور — ماده واحده شامل الزامات منابع و مصارف، جداول کلان و تفصیلی و برنامه‌ها
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=e167d821-6472-4a34-872b-1e4991dc3909
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 4284599
+  sha256: c8785d21c167cdaab9d430525ce8ac01e2029cf2809222ff1ea6497ed9489896
+  pdf_pages: 338
+  archive_path: mporg/e167d821-6472-4a34-872b-1e4991dc3909/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

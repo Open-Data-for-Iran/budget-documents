@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1346
+kind: law
+source: majlis
+files:
+- path: 96181/extracted.html
+  document_id: ir-budget-1346-supplement
+  source_id: '96181'
+  title: قانون متمم بودجه سال ۱۳۴۶ کل کشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/96181
+  source_page: https://rc.majlis.ir/fa/law/show/96181
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 17152
+  sha256: 652b3b3f1065bfcbdd2a9d00213b1fdea9d2d804161157e10076b1c1ffb84374
+  pdf_pages: null
+  archive_path: majlis/96181/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

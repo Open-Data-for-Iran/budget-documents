@@ -1,0 +1,98 @@
+schema_version: 1
+fiscal_year: 1387
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1387-P1.pdf
+  document_id: ir-budget-1387-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1387-gbud1387-p1
+  title: قانون بودجه سال 1387 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1728635
+  sha256: 37b0b86d01e70b9c063690151b3bc10c0e9ac6b952e53c8a80d25dcc01957681
+  pdf_pages: 344
+  archive_path: mporg-library/1387-gbud1387-p1/GBUD1387-P1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1387-P2.pdf
+  document_id: ir-budget-1387-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1387-gbud1387-p2
+  title: قانون بودجه سال 1387 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 1237427
+  sha256: 63064a59daa0fcfd06ba8d7dc6f0801876b8ca4cdeebad2df44e8f37c6a10d07
+  pdf_pages: 263
+  archive_path: mporg-library/1387-gbud1387-p2/GBUD1387-P2.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1387-P3.pdf
+  document_id: ir-budget-1387-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1387-gbud1387-p3
+  title: قانون بودجه سال 1387 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 460538
+  sha256: 3476c7ff75bbe285ed54702473fc26b6bcb8bdbb985fd4ec4336a1bd6aa1e61f
+  pdf_pages: 107
+  archive_path: mporg-library/1387-gbud1387-p3/GBUD1387-P3.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main/document.pdf
+  document_id: ir-budget-1387-law
+  source_id: 1387-annual-budget-syracuse
+  title: قانون بودجه سال 1387 کل کشور
+  document_type: budget_law
+  category: Law and main budget tables
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 1684057
+  sha256: 5701cf841bf194bd1f8dc18bd40c87e03bb15d5f9f454eecdfecc74b3c90f900
+  pdf_pages: 401
+  archive_path: iran-data-portal/1387-annual-budget-syracuse/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1387-gbud1387, SHA-256 5701cf841bf194bd1f8dc18bd40c87e03bb15d5f9f454eecdfecc74b3c90f900.
+    Byte-identical public copy of the archived PBO budget law and main tables. Grouped under mporg-archive as a PBO-origin
+    publication; the acquisition mirror is recorded separately, and the original MPORG URL/history is not verified.
+  retrieval_source: iran-data-portal
+  retrieval_url: https://irandataportal.syr.edu/wp-content/uploads/budget-1387.pdf

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.parquet binary
+data/** -text
+data/**/manifest.yaml text eol=lf

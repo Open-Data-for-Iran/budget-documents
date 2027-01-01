@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1365
+kind: law
+source: majlis
+files:
+- path: 91184/extracted.html
+  document_id: ir-budget-1365-law
+  source_id: '91184'
+  title: قانون بودجه سال ۱۳۶۵ کل کشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91184
+  source_page: https://rc.majlis.ir/fa/law/show/91184
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 98594
+  sha256: 819322cefc0f662be5e615c507235697e6d18e44b36378d5ece3f9e7f21de2ee
+  pdf_pages: null
+  archive_path: majlis/91184/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

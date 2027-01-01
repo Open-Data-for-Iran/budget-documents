@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1349
+kind: law
+source: majlis
+files:
+- path: 96532/extracted.html
+  document_id: ir-budget-1349-supplement
+  source_id: '96532'
+  title: قانون متمم بودجه سال ۱۳۴۹ کل کشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/96532
+  source_page: https://rc.majlis.ir/fa/law/show/96532
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 4274
+  sha256: f823a94d56b5da97d8006c8ce055376ab75cc31b91e3a94c5527c68049288925
+  pdf_pages: null
+  archive_path: majlis/96532/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

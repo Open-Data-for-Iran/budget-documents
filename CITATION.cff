@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the catalogue revision and the original sources you use."
+title: "BudgetIR — Iranian Budget Documents"
+type: dataset
+authors:
+  - name: OD4IR
+version: "0.1.0rc1"
+keywords:
+  - Iran
+  - public finance
+  - budget laws
+  - Persian

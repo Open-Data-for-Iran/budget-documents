@@ -1,0 +1,458 @@
+schema_version: 1
+fiscal_year: 1401
+kind: law
+source: qavanin
+files:
+- path: 11216586422214005467/gazette-scans.zip
+  document_id: ir-budget-1401-qavanin-11216586422214005467
+  source_id: '11216586422214005467'
+  title: '[نامه اصلاحي] اصلاحات قانون بودجه سال 1401 كل كشور در متن، جداول، پيوست ها و تغييرات متفرقه'
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11216586422214005467
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11216586422214005467
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 3248503
+  sha256: 76f7dc1d6d0397473af5188ed5a458afc1061b8e2337976e9f5c76e188358942
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297943'
+  bundle_pages: 12
+  bundle_manifest: manifest.yaml
+- path: 11216586422214005467/gazette.pdf
+  document_id: ir-budget-1401-qavanin-11216586422214005467
+  source_id: '11216586422214005467'
+  title: '[نامه اصلاحي] اصلاحات قانون بودجه سال 1401 كل كشور در متن، جداول، پيوست ها و تغييرات متفرقه'
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/297943.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11216586422214005467
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 3253116
+  sha256: 4477d50799414cf69f2b33dd48243dd161371cd90a75ef002007ea171d783889
+  pdf_pages: 12
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297943'
+  archive_path: qavanin/11216586422214005467/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 11216586422214005467/letter-scans.zip
+  document_id: ir-budget-1401-qavanin-11216586422214005467
+  source_id: '11216586422214005467'
+  title: '[نامه اصلاحي] اصلاحات قانون بودجه سال 1401 كل كشور در متن، جداول، پيوست ها و تغييرات متفرقه'
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11216586422214005467
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11216586422214005467
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 3669289
+  sha256: 5dff8d55bb2ac7017a0eca1a47b83b60942b7cb831ca3b72e7adb33218ec71d5
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297943'
+  bundle_pages: 54
+  bundle_manifest: manifest.yaml
+- path: 11216586422214005467/letter.pdf
+  document_id: ir-budget-1401-qavanin-11216586422214005467
+  source_id: '11216586422214005467'
+  title: '[نامه اصلاحي] اصلاحات قانون بودجه سال 1401 كل كشور در متن، جداول، پيوست ها و تغييرات متفرقه'
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/297943.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11216586422214005467
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 3440112
+  sha256: bab5568781e6f8787de5a70186861fabe33dbd0bcb33c0544ac34cc858604e56
+  pdf_pages: 54
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297943'
+  archive_path: qavanin/11216586422214005467/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 11216586422214005467/original.html
+  document_id: ir-budget-1401-qavanin-11216586422214005467
+  source_id: '11216586422214005467'
+  title: '[نامه اصلاحي] اصلاحات قانون بودجه سال 1401 كل كشور در متن، جداول، پيوست ها و تغييرات متفرقه'
+  document_type: correction
+  category: Correction
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=11216586422214005467
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=11216586422214005467
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 73760
+  sha256: 5e9d1437d896c674ceb14941cdc439e5ccf0d6847b1338cd99493d2082bf4111
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297943'
+  archive_path: qavanin/11216586422214005467/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 12930233357627286673/gazette-scans.zip
+  document_id: ir-budget-1401-law
+  source_id: '12930233357627286673'
+  title: قانون بودجه سال 1401 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12930233357627286673
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12930233357627286673
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 4331152
+  sha256: d0d84aa2180cbe65390876f9d61e3d314c8267a3e8c8460aa9852b0f58d29a4d
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297402'
+  bundle_pages: 32
+  bundle_manifest: manifest.yaml
+- path: 12930233357627286673/gazette.pdf
+  document_id: ir-budget-1401-law
+  source_id: '12930233357627286673'
+  title: قانون بودجه سال 1401 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/297402.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12930233357627286673
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 3216085
+  sha256: d9095fb3ced2325d442322e96de39322d8f70158e5ef9ebdf04cca5bacb27367
+  pdf_pages: 32
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297402'
+  archive_path: qavanin/12930233357627286673/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 12930233357627286673/letter-scans.zip
+  document_id: ir-budget-1401-law
+  source_id: '12930233357627286673'
+  title: قانون بودجه سال 1401 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12930233357627286673
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12930233357627286673
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 36377588
+  sha256: 85d91aa58b1d290263436463971e93652e6be8db41bec93ce1be405a58712464
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297402'
+  bundle_pages: 414
+  bundle_manifest: manifest.yaml
+- path: 12930233357627286673/letter.pdf
+  document_id: ir-budget-1401-law
+  source_id: '12930233357627286673'
+  title: قانون بودجه سال 1401 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/297402.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12930233357627286673
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 33203889
+  sha256: 16c3d94b48fca0c84f917c59e9f8b7c3628e56e3915b276bd144c71f1cfd76e8
+  pdf_pages: 414
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297402'
+  archive_path: qavanin/12930233357627286673/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. The first 112 ordered pages of
+    the official MPORG signed law PDF match 112 distinct, non-sequential pages of this 414-page source PDF (32x40 grayscale
+    thumbnail mean absolute differences all below 2/255, median 0.21); source PDF appears page-scrambled. Original bytes retained;
+    use page-order verification before OCR.
+- path: 12930233357627286673/original.html
+  document_id: ir-budget-1401-law
+  source_id: '12930233357627286673'
+  title: قانون بودجه سال 1401 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=12930233357627286673
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=12930233357627286673
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 634359
+  sha256: 141649e70ea198de141f64a6b2fc566b7d1bf1591908e1ba42b7637b66d01d80
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1400-12-25'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '297402'
+  archive_path: qavanin/12930233357627286673/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 13831120812436856143/gazette.pdf
+  document_id: ir-budget-1401-qavanin-13831120812436856143
+  source_id: '13831120812436856143'
+  title: قانون اصلاح قانون بودجه سال 1401 كل كشور و ترميم حقوق كاركنان و بازنشستگان كشوري و لشكري
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/299686.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13831120812436856143
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 104374
+  sha256: bfa39b24fe0f04f9378e8000ae4af4c4d814d0a83bb851059e0dea173c38aaac
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1401-08-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '299686'
+  archive_path: qavanin/13831120812436856143/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 13831120812436856143/letter.pdf
+  document_id: ir-budget-1401-qavanin-13831120812436856143
+  source_id: '13831120812436856143'
+  title: قانون اصلاح قانون بودجه سال 1401 كل كشور و ترميم حقوق كاركنان و بازنشستگان كشوري و لشكري
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/299686.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13831120812436856143
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 1107137
+  sha256: e8fad25cb7b279fedf1048ee3b4fda4af71841d55fd8cb1976cf9fc5d98dd887
+  pdf_pages: 5
+  scan_page: null
+  approved_on: '1401-08-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '299686'
+  archive_path: qavanin/13831120812436856143/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 13831120812436856143/original.html
+  document_id: ir-budget-1401-qavanin-13831120812436856143
+  source_id: '13831120812436856143'
+  title: قانون اصلاح قانون بودجه سال 1401 كل كشور و ترميم حقوق كاركنان و بازنشستگان كشوري و لشكري
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=13831120812436856143
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13831120812436856143
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 43322
+  sha256: 3580d5fd520d4ca986a57a375206d25b21e1d04b6e14825f3d3961b2305c52ac
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1401-08-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '299686'
+  archive_path: qavanin/13831120812436856143/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1401-qavanin-18248126103901786850
+  source_id: '18248126103901786850'
+  title: قانون الحاق يك جزء به بند «هـ» تبصره (7) قانون بودجه سال 1401 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1401-07-17'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '233916'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18248126103901786850
+  path: 18248126103901786850/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=18248126103901786850
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 181080
+  sha256: 4dff931f6bffe330ebbc0b7d32ff4ba54967d1a86114a16e1582ed6bbdeb78fd
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1401-qavanin-18248126103901786850
+  source_id: '18248126103901786850'
+  title: قانون الحاق يك جزء به بند «هـ» تبصره (7) قانون بودجه سال 1401 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1401-07-17'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '233916'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18248126103901786850
+  path: 18248126103901786850/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/233916.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 168532
+  sha256: 7fb7cc6fd15e27e7d11aa6f6a7c266d0224c6fa273a04b41c8661cf37f32e8fb
+  pdf_pages: 2
+  scan_page: null
+  archive_path: qavanin/18248126103901786850/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1401-qavanin-18248126103901786850
+  source_id: '18248126103901786850'
+  title: قانون الحاق يك جزء به بند «هـ» تبصره (7) قانون بودجه سال 1401 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1401-07-17'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '233916'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18248126103901786850
+  path: 18248126103901786850/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=18248126103901786850
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 393835
+  sha256: a3b950b300a787bfab4b336bdd80e723ce531a16fd9a69a180431b7c029ba71f
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 3
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1401-qavanin-18248126103901786850
+  source_id: '18248126103901786850'
+  title: قانون الحاق يك جزء به بند «هـ» تبصره (7) قانون بودجه سال 1401 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1401-07-17'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '233916'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18248126103901786850
+  path: 18248126103901786850/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/233916.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 377951
+  sha256: e25de90d2107f12dc396efb403d14e819981a92ddc82258545e23fd405d3eb37
+  pdf_pages: 3
+  scan_page: null
+  archive_path: qavanin/18248126103901786850/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1401-qavanin-18248126103901786850
+  source_id: '18248126103901786850'
+  title: قانون الحاق يك جزء به بند «هـ» تبصره (7) قانون بودجه سال 1401 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1401-07-17'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '233916'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=18248126103901786850
+  path: 18248126103901786850/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=18248126103901786850
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24788
+  sha256: c2b869a27fc90984aef52532e211dd85a972da40869945630bac6cc6e50eacdc
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/18248126103901786850/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,108 @@
+schema_version: 1
+fiscal_year: 1395
+kind: bill
+source: mporg
+files:
+- path: 13e2cdaf-5cc2-44ca-aa3d-93cedafc2abd/original.pdf
+  document_id: ir-budget-1395-bill-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 13e2cdaf-5cc2-44ca-aa3d-93cedafc2abd
+  title: 'لایحه بودجه سال 1395 کل کشور — پیوست شماره یک: اعتبار طرح‌های تملک دارایی‌های سرمایه‌ای'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=13e2cdaf-5cc2-44ca-aa3d-93cedafc2abd
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 1831594
+  sha256: 8124794a84e00ff79312e56b35889335f69240d5c9a26f8803d821f80e8d72c1
+  pdf_pages: 249
+  archive_path: mporg/13e2cdaf-5cc2-44ca-aa3d-93cedafc2abd/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20160206215133id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759
+- path: 3772dde5-6674-467c-83d4-d3015d4a1640/original.pdf
+  document_id: ir-budget-1395-bill-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 3772dde5-6674-467c-83d4-d3015d4a1640
+  title: 'لایحه بودجه سال 1395 کل کشور — پیوست شماره سه: بودجه شرکت‌های دولتی، بانک‌ها و مؤسسات انتفاعی وابسته به دولت'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=3772dde5-6674-467c-83d4-d3015d4a1640
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 934997
+  sha256: 4c60ce4430b00e83651a235aad9b8a511e91bfb7e9d6d2ad74580abb3b8141be
+  pdf_pages: 78
+  archive_path: mporg/3772dde5-6674-467c-83d4-d3015d4a1640/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20160206215133id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759
+- path: 87b89c25-d41c-4371-8e69-ac21aeb801d2/original.pdf
+  document_id: ir-budget-1395-bill-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 87b89c25-d41c-4371-8e69-ac21aeb801d2
+  title: 'لایحه بودجه سال 1395 کل کشور — پیوست شماره دو: درآمدها و واگذاری دارایی‌های سرمایه‌ای و مالی'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=87b89c25-d41c-4371-8e69-ac21aeb801d2
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 1292168
+  sha256: 91599891bc415d36075e35f298fb753bbc75e9565004d433b90e7b8a42904901
+  pdf_pages: 231
+  archive_path: mporg/87b89c25-d41c-4371-8e69-ac21aeb801d2/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20160206215133id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759
+- path: 9f9ba842-1514-4d9a-be74-a140caa007e6/original.pdf
+  document_id: ir-budget-1395-bill-annex-4
+  annex_number: 4
+  annex_number_source: raw_metadata
+  source_id: 9f9ba842-1514-4d9a-be74-a140caa007e6
+  title: 'لایحه بودجه سال 1395 کل کشور — پیوست شماره چهار: اعتبارات هزینه‌ای و تملک دارایی‌های سرمایه‌ای بر حسب برنامه و فعالیت'
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=9f9ba842-1514-4d9a-be74-a140caa007e6
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 4102814
+  sha256: e15fd586efb6bb055714078f16ee177743eebc2cf0bc18a4f3e1022ed0a306a6
+  pdf_pages: 853
+  archive_path: mporg/9f9ba842-1514-4d9a-be74-a140caa007e6/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20160206215133id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759
+- path: e144c095-a797-4c25-9c48-7a3089d9510f/original.pdf
+  document_id: ir-budget-1395-bill
+  source_id: e144c095-a797-4c25-9c48-7a3089d9510f
+  title: لایحه بودجه سال 1395 کل کشور — ماده واحده و جداول کلان منابع و مصارف بودجه
+  document_type: budget_bill
+  category: Bill
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=e144c095-a797-4c25-9c48-7a3089d9510f
+  source_page: http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759
+  acquisition: direct portal download 2026-12-31; referring page captured in Wayback Machine
+  role: publication
+  format: pdf
+  bytes: 1733140
+  sha256: e6a1e94a30b3a056948e47eded55541ece252df27f8b28fa48fc1c683bab552b
+  pdf_pages: 238
+  archive_path: mporg/e144c095-a797-4c25-9c48-7a3089d9510f/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; referring page archived at https://web.archive.org/web/20160206215133id_/http://www.mporg.ir:80/Portal/View/Page.aspx?PageId=896cb63e-676a-4d10-87c6-d4a46c726759

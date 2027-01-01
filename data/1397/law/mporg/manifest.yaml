@@ -1,0 +1,181 @@
+schema_version: 1
+fiscal_year: 1397
+kind: law
+source: mporg
+files:
+- path: 2601bbbf-f30f-4c3a-aaf9-5197f125aaba/original.pdf
+  document_id: ir-budget-1397-law
+  source_id: 2601bbbf-f30f-4c3a-aaf9-5197f125aaba
+  title: قانون بودجه سال ۱۳۹۷ کل کشور — ماده واحده و جداول کلان منابع و مصارف بودجه
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=2601bbbf-f30f-4c3a-aaf9-5197f125aaba
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 2928269
+  sha256: 11157b90bea09ef60d292408a245a8fd3afee6f55147af458f99732bc97f610c
+  pdf_pages: 416
+  archive_path: mporg/2601bbbf-f30f-4c3a-aaf9-5197f125aaba/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: 45c68c63-ea3e-4120-b7a6-1dc368a42ac1/original.pdf
+  document_id: ir-budget-1397-law-annex-4-part-1
+  annex_number: 4
+  parent_document_id: ir-budget-1397-law-annex-4
+  part_number: 1
+  annex_number_source: raw_metadata
+  source_id: 45c68c63-ea3e-4120-b7a6-1dc368a42ac1
+  title: 'قانون بودجه سال ۱۳۹۷ کل کشور — پیوست شماره چهار (بخش اول): اعتبارات هزینه‌ای دستگاه‌های اجرایی بر حسب برنامه، فعالیت
+    و بهای تمام شده'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=45c68c63-ea3e-4120-b7a6-1dc368a42ac1
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 2579303
+  sha256: ad9c929346b08cfef9291857ef1c51e8b44c6f5d616c8d5ac89de92ee4caa106
+  pdf_pages: 428
+  archive_path: mporg/45c68c63-ea3e-4120-b7a6-1dc368a42ac1/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: 6b692d58-59a7-46c5-a9b8-1a4eb8e6d2b4/original.pdf
+  document_id: ir-budget-1397-law
+  source_id: 6b692d58-59a7-46c5-a9b8-1a4eb8e6d2b4
+  title: قانون بودجه سال ۱۳۹۷ کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=6b692d58-59a7-46c5-a9b8-1a4eb8e6d2b4
+  source_page: null
+  acquisition: direct portal download 2026-12-31; archived Web capture; identified from PDF title page
+  role: publication
+  format: pdf
+  bytes: 3592214
+  sha256: d8e34a3a4a97d66c75536c692680e0adaabf896a362af510619ae3c99d70dd53
+  pdf_pages: 165
+  archive_path: mporg/6b692d58-59a7-46c5-a9b8-1a4eb8e6d2b4/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; no archived referring page; identified from PDF title
+    page
+- path: 9b4a6ee9-c02a-4242-a35d-61416c97b94b/original.pdf
+  document_id: ir-budget-1397-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 9b4a6ee9-c02a-4242-a35d-61416c97b94b
+  title: 'قانون بودجه سال ۱۳۹۷ کل کشور — پیوست شماره سه: بودجه شرکت‌های دولتی، بانک‌ها و مؤسسات انتفاعی وابسته به دولت'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=9b4a6ee9-c02a-4242-a35d-61416c97b94b
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 1222379
+  sha256: 2a181b7a4a4306b15daa572ed22a38c2a0ddb701d28923ddb3101bdde267be5a
+  pdf_pages: 78
+  archive_path: mporg/9b4a6ee9-c02a-4242-a35d-61416c97b94b/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: a8bae41b-0a0e-442c-a4b9-a47e1ff49562/original.pdf
+  document_id: ir-budget-1397-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: a8bae41b-0a0e-442c-a4b9-a47e1ff49562
+  title: 'قانون بودجه سال ۱۳۹۷ کل کشور — پیوست شماره دو: درآمدها و واگذاری دارایی‌های سرمایه‌ای و مالی'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=a8bae41b-0a0e-442c-a4b9-a47e1ff49562
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 1448915
+  sha256: 66590c49c097c68986839cdcd33f8fb1e05b15681adb674e7afa8eb271f81cfc
+  pdf_pages: 260
+  archive_path: mporg/a8bae41b-0a0e-442c-a4b9-a47e1ff49562/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: cac2911b-0ec9-4d9b-8877-dffe97d58096/original.pdf
+  document_id: ir-budget-1397-law-annex-4-part-2
+  annex_number: 4
+  parent_document_id: ir-budget-1397-law-annex-4
+  part_number: 2
+  annex_number_source: raw_metadata
+  source_id: cac2911b-0ec9-4d9b-8877-dffe97d58096
+  title: 'قانون بودجه سال ۱۳۹۷ کل کشور — پیوست شماره چهار (بخش دوم): اعتبارات هزینه‌ای دستگاه‌های اجرایی بر حسب برنامه، فعالیت
+    و بهای تمام شده'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=cac2911b-0ec9-4d9b-8877-dffe97d58096
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 3549991
+  sha256: 7ee69ce3270442bd557005fc8020cada987880a25b230444325c50021599b28e
+  pdf_pages: 622
+  archive_path: mporg/cac2911b-0ec9-4d9b-8877-dffe97d58096/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- path: f77d7699-39e5-46b5-8acd-397ec7129154/original.pdf
+  document_id: ir-budget-1397-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: f77d7699-39e5-46b5-8acd-397ec7129154
+  title: 'قانون بودجه سال ۱۳۹۷ کل کشور — پیوست شماره یک: اعتبار طرح‌های تملک دارایی‌های سرمایه‌ای'
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=f77d7699-39e5-46b5-8acd-397ec7129154
+  source_page: null
+  acquisition: Wayback-archived URL list (no page label); downloaded from live portal 2026-12-31
+  role: publication
+  format: pdf
+  bytes: 2452904
+  sha256: 5d03969d84878a0c4cdfd1fd747854dbb063c8c1b90ce233d1ec7beda473be6f
+  pdf_pages: 322
+  archive_path: mporg/f77d7699-39e5-46b5-8acd-397ec7129154/original.pdf
+  availability_evidence: downloaded from live mporg.ir on 2026-12-31; file id listed in Wayback captures of File.aspx; no
+    archived referring page (identified from PDF title page)
+- source_id: f90ca868-809c-4ed9-98e1-f52147216cc3
+  document_id: ir-budget-1397-law
+  title: ماده واحده قانون بودجه سال 1397 کل کشور به انضمام ضوابط اجرایی
+  document_type: budget_law
+  category: Published law text and implementation rules
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=f90ca868-809c-4ed9-98e1-f52147216cc3
+  source_page: https://www.mporg.ir/home/wid/news/id/80697/
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: f90ca868-809c-4ed9-98e1-f52147216cc3/original.pdf
+  format: pdf
+  role: publication
+  sha256: b225fdac2e7aa4b5d351a06b8a419da49a2e66bc9b27c5a87cc21fdcbca4e61d
+  bytes: 796308
+  pdf_pages: 126
+  archive_path: mporg/f90ca868-809c-4ed9-98e1-f52147216cc3/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+    Official 126-page printed book announced separately; distinct layout from 416-page annual volume and 165-page signed scan.

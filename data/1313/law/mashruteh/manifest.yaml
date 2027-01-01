@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1313
+kind: law
+source: mashruteh
+files:
+- path: 1313-text/extracted.html
+  document_id: ir-budget-1313-law
+  source_id: 1313-text
+  title: قانون بودجه کل سال ۱۳۱۳ مملکتی - مشروطه
+  document_type: budget_law
+  category: Law text
+  scope: National
+  edition: First
+  language: fa
+  source_url: https://www.mashruteh.info/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D9%88%D8%AF%D8%AC%D9%87_%DA%A9%D9%84_%D8%B3%D8%A7%D9%84_%DB%B1%DB%B3%DB%B1%DB%B3_%D9%85%D9%85%D9%84%DA%A9%D8%AA%DB%8C
+  source_page: https://www.mashruteh.info/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D9%88%D8%AF%D8%AC%D9%87_%DA%A9%D9%84_%D8%B3%D8%A7%D9%84_%DB%B1%DB%B3%DB%B1%DB%B3_%D9%85%D9%85%D9%84%DA%A9%D8%AA%DB%8C
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 3460
+  sha256: 7dff3c6768cf5abb383f4bc03717c844dd2e0d91b98c5d758fa6c055339dbfb2
+  pdf_pages: null
+  archive_path: mashruteh/1313-text/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

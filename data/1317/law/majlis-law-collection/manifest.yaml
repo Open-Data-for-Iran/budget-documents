@@ -1,0 +1,63 @@
+schema_version: 1
+fiscal_year: 1317
+kind: law
+source: majlis-law-collection
+files:
+- path: 1317-annual-law-scan-scan1317/document.pdf
+  document_id: ir-budget-1317-law
+  source_id: 1317-annual-law-scan-scan1317
+  title: Majlis_Melli_11.pdf, PDF pp. 494–504
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_11.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: law_book_excerpt
+  format: pdf
+  bytes: 1025368
+  sha256: dbed57c6e4aa15e17a91e9c87ff7aadd522663b72659448af5d714a9f1c18d95
+  pdf_pages: 11
+  archive_path: mashruteh/1317-annual-law-scan-scan1317/document.pdf
+  availability_evidence: Full parent PDF now archived in Khazen; excerpt-to-parent page correspondence verified.
+  scan_page: null
+  parent_pdf_filename: Majlis_Melli_11.pdf
+  parent_pdf_url: https://mashruteh.org/wiki/images/4/4a/Majlis_Melli_11.pdf
+  parent_pdf_sha256: db5bd89a0b9e7cb8fb5925f6cc6c082eba1d0f1edf30785522f85de3a7097de2
+  parent_pdf_pages: 494-504
+  parent_page_verification: All specified physical PDF pages match the archived parent rendered at 36 dpi grayscale (same
+    dimensions and pixels); page ranges are 1-based inclusive.
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/4/4a/Majlis_Melli_11.pdf
+- path: 1317-supplementary-law-supp1317/document.pdf
+  document_id: ir-budget-1317-supplement
+  source_id: 1317-supplementary-law-supp1317
+  title: Majlis_Melli_11.pdf, PDF pp. 504–521
+  document_type: supplementary_law
+  category: Supplementary law
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_11.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: law_book_excerpt
+  format: pdf
+  bytes: 1533478
+  sha256: 0dcf67a46d582739fc09392c063204ee0feac61d1501fc26e649740041ca0d7f
+  pdf_pages: 18
+  archive_path: mashruteh/1317-supplementary-law-supp1317/document.pdf
+  availability_evidence: Full parent PDF now archived in Khazen; excerpt-to-parent page correspondence verified.
+  scan_page: null
+  parent_pdf_filename: Majlis_Melli_11.pdf
+  parent_pdf_url: https://mashruteh.org/wiki/images/4/4a/Majlis_Melli_11.pdf
+  parent_pdf_sha256: db5bd89a0b9e7cb8fb5925f6cc6c082eba1d0f1edf30785522f85de3a7097de2
+  parent_pdf_pages: 504-521
+  parent_page_verification: All specified physical PDF pages match the archived parent rendered at 36 dpi grayscale (same
+    dimensions and pixels); page ranges are 1-based inclusive.
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/4/4a/Majlis_Melli_11.pdf

@@ -1,0 +1,45 @@
+schema_version: 1
+fiscal_year: 1406
+kind: bill
+source: mporg
+files:
+- path: 7b945fa8-aaa2-4419-a47e-30d375c70031/original.pdf
+  document_id: ir-budget-1406-bill-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 7b945fa8-aaa2-4419-a47e-30d375c70031
+  title: پیوست شماره ۳ لایحه بودجه سال ۱۴۰۶ کل کشور
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=7b945fa8-aaa2-4419-a47e-30d375c70031&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3d3ca4b4-4678-4436-a651-8ac3f03b9c7c&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 1948822
+  sha256: d0671d38e327d013428169f81b096fd7ddef78ef1b700c8ddb8ae2079044faa0
+  pdf_pages: 249
+  archive_path: mporg/7b945fa8-aaa2-4419-a47e-30d375c70031/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: cc0d59a6-171c-41ea-8677-1916cbaa356a/original.pdf
+  document_id: ir-budget-1406-bill
+  source_id: cc0d59a6-171c-41ea-8677-1916cbaa356a
+  title: لايحه بودجه سال 1406 كل كشور
+  document_type: budget_bill
+  category: Bill
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=cc0d59a6-171c-41ea-8677-1916cbaa356a&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3d3ca4b4-4678-4436-a651-8ac3f03b9c7c&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 796017
+  sha256: fb667605f2705003354627a78c5496f470d9096d658ddd9ff50b62a5603df8ee
+  pdf_pages: 26
+  archive_path: mporg/cc0d59a6-171c-41ea-8677-1916cbaa356a/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

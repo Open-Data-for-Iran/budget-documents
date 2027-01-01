@@ -1,0 +1,108 @@
+schema_version: 1
+fiscal_year: 1403
+kind: law
+source: mporg
+files:
+- source_id: 6b2234f9-0cb9-4695-85fb-8a74973eafe7
+  document_id: ir-budget-1403-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  title: قانون بودجه سال 1403 کل کشور - پیوست شماره 3 (بودجه شرکت‌های دولتی، بانک‌ها و مؤسسات انتفاعی وابسته به دولت به انضمام
+    برنامه و فعالیت)
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG news / official attachment
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=6b2234f9-0cb9-4695-85fb-8a74973eafe7
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=4b51f956-8d76-4241-a8df-7e0ab206309b&t=29
+  acquisition: direct MPORG news-linked download 2027-01-01
+  path: 6b2234f9-0cb9-4695-85fb-8a74973eafe7/original.pdf
+  format: pdf
+  role: publication
+  sha256: c892a656e282d1d8c6b310a4e88062826d8b1fd3e60adba7566186d251976a91
+  bytes: 1719271
+  pdf_pages: 216
+  archive_path: mporg/6b2234f9-0cb9-4695-85fb-8a74973eafe7/original.pdf
+  availability_evidence: Official MPORG news attachment or linked publication page, downloaded and verified on 2027-01-01.
+- path: 99916007-56e9-4b12-b442-d17df8ca1970/original.pdf
+  document_id: ir-budget-1403-law
+  source_id: 99916007-56e9-4b12-b442-d17df8ca1970
+  title: قانون بودجهٔ سال ۱۴۰۳ کل کشور — ماده واحده و جداول کلان منابع و مصارف بودجه
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=99916007-56e9-4b12-b442-d17df8ca1970
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 6527788
+  sha256: 0650c44d9f8292ae6bab64295fb59957ceeb59d757820dcec0f9cbd578575965
+  pdf_pages: 235
+  archive_path: mporg/99916007-56e9-4b12-b442-d17df8ca1970/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: cced3a3b-d00c-4703-ac8c-8ff819b29c81/original.pdf
+  document_id: ir-budget-1403-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: cced3a3b-d00c-4703-ac8c-8ff819b29c81
+  title: قانون بودجه سال 1403 کل کشور - پیوست شماره 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=cced3a3b-d00c-4703-ac8c-8ff819b29c81&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=a0c129fc-ad20-4c9a-a97c-b5c17f43e97a&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 2422665
+  sha256: e9c7723021f97a0fa499fed731a87f02017f723851b596eff295b3da5ee22681
+  pdf_pages: 148
+  archive_path: mporg/cced3a3b-d00c-4703-ac8c-8ff819b29c81/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: d2401f0c-e1b3-42ef-b887-35be79a19728/original.pdf
+  document_id: ir-budget-1403-law
+  source_id: d2401f0c-e1b3-42ef-b887-35be79a19728
+  title: قانون بودجه سال ۱۴۰۳ کل کشور — ماده واحده و جداول کلان منابع و مصارف بودجه (مصوب ۱۴۰۲/۱۲/۲۱ بخش اول و ۱۴۰۳/۰۲/۳۱
+    بخش دوم)
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=d2401f0c-e1b3-42ef-b887-35be79a19728
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=3fe6d0bd-7a7b-435d-a33a-4d1cc698d750&t=0
+  acquisition: local MPORG website snapshot
+  role: publication
+  format: pdf
+  bytes: 3085405
+  sha256: 9752f314ff489bcd25757c8b28fa91abf6401a78c79a2d438a1360ad7d350881
+  pdf_pages: 236
+  archive_path: mporg/d2401f0c-e1b3-42ef-b887-35be79a19728/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified
+- path: f90a3783-f623-4e4e-91a9-70ead7ae45d4/original.pdf
+  document_id: ir-budget-1403-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: f90a3783-f623-4e4e-91a9-70ead7ae45d4
+  title: قانون بودجه سال 1403 کل کشور - پیوست شماره 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=f90a3783-f623-4e4e-91a9-70ead7ae45d4
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 2590255
+  sha256: c45be834597c502d30e979fc25f8863519c6add2306aee90284509799ffe166c
+  pdf_pages: 150
+  archive_path: mporg/f90a3783-f623-4e4e-91a9-70ead7ae45d4/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

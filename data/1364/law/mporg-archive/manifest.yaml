@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1364
+kind: law
+source: mporg-archive
+files:
+- path: main/GBud1364.pdf
+  document_id: ir-budget-1364-law
+  source_id: 1364-gbud1364
+  title: قانون بودجه سال 1364 کل کشور
+  document_type: budget_law
+  category: Law
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 17243732
+  sha256: e2742763eadf47e01c10455d7f3d4b816dcd7083c499a25f370c556e59ae49a6
+  pdf_pages: 407
+  archive_path: mporg-library/1364-gbud1364/GBud1364.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.

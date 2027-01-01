@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1361
+kind: law
+source: qavanin
+files:
+- path: 10361582797485502900/gazette.pdf
+  document_id: ir-budget-1361-supplement
+  source_id: '10361582797485502900'
+  title: قانون متمم بودجه سال 1361
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/83600.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10361582797485502900
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 172639
+  sha256: df1c99911977820439806b28b821b4e19ca433284a6c3fea3c27c5d1ce0ca3c5
+  pdf_pages: 3
+  scan_page: null
+  approved_on: '1361-08-27'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83600'
+  archive_path: qavanin/10361582797485502900/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 10361582797485502900/original.html
+  document_id: ir-budget-1361-supplement
+  source_id: '10361582797485502900'
+  title: قانون متمم بودجه سال 1361
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10361582797485502900
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10361582797485502900
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 65863
+  sha256: 3f3ff2e22b69664d7558903ab1ac5cbc53b4ddf647759099d24f93d4354d2f35
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1361-08-27'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '83600'
+  archive_path: qavanin/10361582797485502900/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 8534782284210221810/gazette-scans.zip
+  document_id: ir-budget-1361-law
+  source_id: '8534782284210221810'
+  title: قانون بودجه سال 1361 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8534782284210221810
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8534782284210221810
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 676843
+  sha256: 0b62ff45391de9177fbd9f536fc4421604205511a458ea3bedbfd20da529bc08
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1360-12-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '87654'
+  bundle_pages: 11
+  bundle_manifest: manifest.yaml
+- path: 8534782284210221810/gazette.pdf
+  document_id: ir-budget-1361-law
+  source_id: '8534782284210221810'
+  title: قانون بودجه سال 1361 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/87654.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8534782284210221810
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 772959
+  sha256: a56eca628af7db0ba1d4591abb061534c6ae5f35e2744e9f521e59f82f5e1e8b
+  pdf_pages: 11
+  scan_page: null
+  approved_on: '1360-12-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '87654'
+  archive_path: qavanin/8534782284210221810/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 8534782284210221810/original.html
+  document_id: ir-budget-1361-law
+  source_id: '8534782284210221810'
+  title: قانون بودجه سال 1361 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8534782284210221810
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8534782284210221810
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 228687
+  sha256: 11b78a17d877f968da0b80eeb1a0f6ac2b3162deffdade42a46082f1827c30b0
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1360-12-26'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '87654'
+  archive_path: qavanin/8534782284210221810/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

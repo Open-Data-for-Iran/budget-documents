@@ -1,0 +1,131 @@
+schema_version: 1
+fiscal_year: 1389
+kind: law
+source: qavanin
+files:
+- path: 9860652308737792188/gazette-scans.zip
+  document_id: ir-budget-1389-law
+  source_id: '9860652308737792188'
+  title: قانون بودجه سال 1389 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9860652308737792188
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9860652308737792188
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 647052
+  sha256: 04153546e52e1e75e0111b628d9345c7a15b10b457d2598937917bf725aa8364
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1388-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '132018'
+  bundle_pages: 10
+  bundle_manifest: manifest.yaml
+- path: 9860652308737792188/gazette.pdf
+  document_id: ir-budget-1389-law
+  source_id: '9860652308737792188'
+  title: قانون بودجه سال 1389 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/132018.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9860652308737792188
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 763851
+  sha256: a65da58b870ff73d7df572bc5d5221183b66cfe2e44a81716a275bc29fdeb65f
+  pdf_pages: 10
+  scan_page: null
+  approved_on: '1388-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '132018'
+  archive_path: qavanin/9860652308737792188/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 9860652308737792188/letter-scans.zip
+  document_id: ir-budget-1389-law
+  source_id: '9860652308737792188'
+  title: قانون بودجه سال 1389 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9860652308737792188
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9860652308737792188
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 8986906
+  sha256: 2534d7cbe7ade97a593bc3c001308cb1da5226bebdbdea69a83f26b4dae9784b
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1388-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '132018'
+  bundle_pages: 161
+  bundle_manifest: manifest.yaml
+- path: 9860652308737792188/letter.pdf
+  document_id: ir-budget-1389-law
+  source_id: '9860652308737792188'
+  title: قانون بودجه سال 1389 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/132018.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9860652308737792188
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 8674452
+  sha256: 56b5596b63d8a0c2a10c7861b50be4ee9a90643384f142f86b3d4c5a6df79e05
+  pdf_pages: 161
+  scan_page: null
+  approved_on: '1388-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '132018'
+  archive_path: qavanin/9860652308737792188/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 9860652308737792188/original.html
+  document_id: ir-budget-1389-law
+  source_id: '9860652308737792188'
+  title: قانون بودجه سال 1389 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9860652308737792188
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9860652308737792188
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 221676
+  sha256: 3f0da7132d6ee631e1104e4a3daae2d0fd868a6ea65585a2b13d5e6d4346e667
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1388-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '132018'
+  archive_path: qavanin/9860652308737792188/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

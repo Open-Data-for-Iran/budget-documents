@@ -1,0 +1,30 @@
+schema_version: 1
+fiscal_year: 1401
+kind: law
+source: mporg-archive
+files:
+- path: main/document.pdf
+  document_id: ir-budget-1401-law
+  source_id: 1401-law-datahub
+  title: قانون بودجه سال ۱۴۰۱ کل کشور - ماده واحده و جداول کلان منابع و مصارف بودجه
+  document_type: budget_law
+  category: Law and main budget tables
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive;
+    original MPORG direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 6200398
+  sha256: 75413cf0c3b1841a5e4a602bf00dd539f5f6f8de6d4626fc142a8f13e4b24066
+  pdf_pages: 276
+  archive_path: irdatahub/1401-law-datahub/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1401-gbud-1401-madeh-vahedeh, SHA-256 884a1d55cea618871b1985e631dcb4b757d8f946f71846521711193af78f05c6.
+    All 177 library table-only pages align to public pages 99-275 with grid MAE <=1; use complete 276-page
+    PBO volume rather than partial archived copy. Grouped under mporg-archive as a PBO-origin publication;
+    the acquisition mirror is recorded separately, and the original MPORG URL/history is not verified.
+  retrieval_source: irdatahub
+  retrieval_url: https://files.irdatahub.com/BUDGET/1401/BUDGET-1401.pdf

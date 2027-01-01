@@ -1,0 +1,47 @@
+schema_version: 1
+fiscal_year: 1369
+kind: law
+source: majlis
+files:
+- path: 91803/extracted.html
+  document_id: ir-budget-1369-qavanin-10724126351498848725
+  source_id: '91803'
+  title: قانون اصلاح قانون بودجه سال ۱۳۶۹ کل کشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91803
+  source_page: https://rc.majlis.ir/fa/law/show/91803
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 3563
+  sha256: eee7ee45c24cae53df8196ea1258872f6cec6a2cfae3af6365103afc016e3fab
+  pdf_pages: null
+  archive_path: majlis/91803/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false
+- path: 91839/extracted.html
+  document_id: ir-budget-1369-supplement
+  source_id: '91839'
+  title: قانون متمم بودجه سال ۱۳۶۹ کل کشور
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91839
+  source_page: https://rc.majlis.ir/fa/law/show/91839
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 19840
+  sha256: 0e40202abd868d4bec77257f8891bc9b33980ad2a7c93d90ab63f5d9edaf28ad
+  pdf_pages: null
+  archive_path: majlis/91839/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

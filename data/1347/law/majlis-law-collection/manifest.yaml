@@ -1,0 +1,29 @@
+schema_version: 1
+fiscal_year: 1347
+kind: law
+source: majlis-law-collection
+files:
+- path: 1347-annual-law-scan-majlis-melli-22-vol-3/document.pdf
+  document_id: ir-budget-1347-law
+  source_id: 1347-annual-law-scan-majlis-melli-22-vol-3
+  title: قانون بودجه ۱۳۴۷ کل کشور
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_22_Vol_3.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 134279000
+  sha256: b41640dd3d9b8007c5ed32508d207e578655040a24030de11e2533e121724b63
+  pdf_pages: 260
+  archive_path: mashruteh/1347-annual-law-scan-majlis-melli-22-vol-3/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/e/e3/Majlis_Melli_22_Vol_3.pdf

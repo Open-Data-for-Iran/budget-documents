@@ -1,0 +1,26 @@
+schema_version: 1
+fiscal_year: 1332
+kind: law
+source: wikimedia
+files:
+- path: 1332-plan-organization-only-budget-1332-majlis-melli-17/document.pdf
+  document_id: ir-budget-1332-wikimedia-1332-plan-organization-only-budget-1332-majlis-melli-17
+  source_id: 1332-plan-organization-only-budget-1332-majlis-melli-17
+  title: Plan Organization budget tables
+  document_type: plan_organization_only
+  category: Plan Organization only
+  scope: Institution
+  edition: New
+  language: fa
+  source_url: https://upload.wikimedia.org/wikipedia/commons/3/37/Budget_1332_Majlis_Melli_17.pdf
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 5773951
+  sha256: 77f5a4221ff3d27bb3b37f2653a92b7788cfa4e8edfeffcf8ba5a8b85cc3c2dc
+  pdf_pages: 27
+  archive_path: wikimedia/1332-plan-organization-only-budget-1332-majlis-melli-17/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null

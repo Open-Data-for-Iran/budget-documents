@@ -1,0 +1,47 @@
+schema_version: 1
+fiscal_year: 1368
+kind: law
+source: majlis
+files:
+- path: 91665/extracted.html
+  document_id: ir-budget-1368-law
+  source_id: '91665'
+  title: قانون بودجه سال ۱۳۶۸ کل کشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91665
+  source_page: https://rc.majlis.ir/fa/law/show/91665
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 249516
+  sha256: a86295b91d4874d005637c5448595a5173a159c972a3eb0e4f9e357360ad98c7
+  pdf_pages: null
+  archive_path: majlis/91665/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false
+- path: 91775/extracted.html
+  document_id: ir-budget-1368-qavanin-18126262573024114114
+  source_id: '91775'
+  title: قانون اصلاح بودجه سال ۱۳۶۸ کل کشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91775
+  source_page: https://rc.majlis.ir/fa/law/show/91775
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 4769
+  sha256: 915d45003ada3e85c3e61331efcb6182cfcb7fe5a4d1cd54caee33d7f70790bb
+  pdf_pages: null
+  archive_path: majlis/91775/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

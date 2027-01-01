@@ -1,0 +1,312 @@
+schema_version: 1
+fiscal_year: 1326
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1326-qavanin-15818336915629701648
+  source_id: '15818336915629701648'
+  title: اضافه شدن مبلغ نود و پنج ميليون ريال به قسمت مخارج بودجه سال 1326 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-05-02'
+  authority: هيات وزيران (دوره فترت)
+  qavanin_document_id: '184548'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15818336915629701648
+  path: 15818336915629701648/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15818336915629701648
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 32096
+  sha256: 7482d0ffe626afa57901b58c49fbd1061decec107c07b338932c3a1789342483
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1326-qavanin-15818336915629701648
+  source_id: '15818336915629701648'
+  title: اضافه شدن مبلغ نود و پنج ميليون ريال به قسمت مخارج بودجه سال 1326 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-05-02'
+  authority: هيات وزيران (دوره فترت)
+  qavanin_document_id: '184548'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15818336915629701648
+  path: 15818336915629701648/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/184548.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 35112
+  sha256: 3cda5eea8aef7f0994b5bf9a365ba9ec3860c1a9599bc2663d75f57f4634e091
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/15818336915629701648/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1326-qavanin-15818336915629701648
+  source_id: '15818336915629701648'
+  title: اضافه شدن مبلغ نود و پنج ميليون ريال به قسمت مخارج بودجه سال 1326 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-05-02'
+  authority: هيات وزيران (دوره فترت)
+  qavanin_document_id: '184548'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15818336915629701648
+  path: 15818336915629701648/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15818336915629701648
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 26763
+  sha256: 252b05462778a82b4d5a2850cf840607a79d05ff078fcdb2a8367ed7a392353e
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/15818336915629701648/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1326-qavanin-2123843868889814518
+  source_id: '2123843868889814518'
+  title: اجازه پرداخت حقوق و كمك كارمندان و خدمتگزاران دولت و كليه هزينه هاي جاري وزارتخانه ها و ادارات دولتي در حدد يك دوازدهم
+    اعتبارات مصوب سال 1325 به وزارت دارائي
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-02-02'
+  authority: هيات وزيران
+  qavanin_document_id: '205572'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2123843868889814518
+  path: 2123843868889814518/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=2123843868889814518
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 44991
+  sha256: 33199f8e8fbf1d3529d53801cd42e29e046a00a3e83e7dfcbc197cce38b17bc0
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1326-qavanin-2123843868889814518
+  source_id: '2123843868889814518'
+  title: اجازه پرداخت حقوق و كمك كارمندان و خدمتگزاران دولت و كليه هزينه هاي جاري وزارتخانه ها و ادارات دولتي در حدد يك دوازدهم
+    اعتبارات مصوب سال 1325 به وزارت دارائي
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-02-02'
+  authority: هيات وزيران
+  qavanin_document_id: '205572'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2123843868889814518
+  path: 2123843868889814518/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/205572.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 47486
+  sha256: 76392b2f269cdbbcf66d0ed3ca78522489a23ca5df222702dfa482b100c08cb9
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/2123843868889814518/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1326-qavanin-2123843868889814518
+  source_id: '2123843868889814518'
+  title: اجازه پرداخت حقوق و كمك كارمندان و خدمتگزاران دولت و كليه هزينه هاي جاري وزارتخانه ها و ادارات دولتي در حدد يك دوازدهم
+    اعتبارات مصوب سال 1325 به وزارت دارائي
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-02-02'
+  authority: هيات وزيران
+  qavanin_document_id: '205572'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2123843868889814518
+  path: 2123843868889814518/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=2123843868889814518
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 26172
+  sha256: c4f1375c92f8d7c113d246f820b45a1bfe2850becfa6a7c31ffe74a5df738943
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/2123843868889814518/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1326-qavanin-8329198177828716560
+  source_id: '8329198177828716560'
+  title: قانون اجازه پرداخت دو دوازدهم حقوق و هزينه كل كشور بابت آبان و آذرماه 1326
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-09-05'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112937'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8329198177828716560
+  path: 8329198177828716560/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8329198177828716560
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 60291
+  sha256: ecba8f26feedc4d8cf18cae2e0cad79e6f2ce5856553110bfb54b4a971440dc6
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1326-qavanin-8329198177828716560
+  source_id: '8329198177828716560'
+  title: قانون اجازه پرداخت دو دوازدهم حقوق و هزينه كل كشور بابت آبان و آذرماه 1326
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-09-05'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112937'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8329198177828716560
+  path: 8329198177828716560/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/112937.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 71324
+  sha256: 984856ca3e885bc1b24a0aabf4f58afabb515b2b723bcb141671586dde6732b1
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/8329198177828716560/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1326-qavanin-8329198177828716560
+  source_id: '8329198177828716560'
+  title: قانون اجازه پرداخت دو دوازدهم حقوق و هزينه كل كشور بابت آبان و آذرماه 1326
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-09-05'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112937'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8329198177828716560
+  path: 8329198177828716560/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8329198177828716560
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24499
+  sha256: 418b60b3dc6dda4da8fd6dc7417b3cdba13242e32e5f2db80719c93b1e05b3b0
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/8329198177828716560/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1326-qavanin-8665285977454677072
+  source_id: '8665285977454677072'
+  title: قانون اجازه پرداخت سه دوازدهم حقوق و هزينه سه ماهۀ آخر سال 1326
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-11-01'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112943'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8665285977454677072
+  path: 8665285977454677072/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8665285977454677072
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 90410
+  sha256: 648d7870ea29ed475cab156dd49c1ee206087e8be185f58fba1558fbc155df95
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1326-qavanin-8665285977454677072
+  source_id: '8665285977454677072'
+  title: قانون اجازه پرداخت سه دوازدهم حقوق و هزينه سه ماهۀ آخر سال 1326
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-11-01'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112943'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8665285977454677072
+  path: 8665285977454677072/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/112943.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 106505
+  sha256: 5b56cd6237d4b6072a51322248efdc9379d28cbac6d6031dd9e5f2ab827562d0
+  pdf_pages: 2
+  scan_page: null
+  archive_path: qavanin/8665285977454677072/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1326-qavanin-8665285977454677072
+  source_id: '8665285977454677072'
+  title: قانون اجازه پرداخت سه دوازدهم حقوق و هزينه سه ماهۀ آخر سال 1326
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1326-11-01'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112943'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8665285977454677072
+  path: 8665285977454677072/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8665285977454677072
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 29932
+  sha256: d3aa715d85402285af6531ede0c41939cb725b9fcf6ce0658c8a97d7610707c9
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/8665285977454677072/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

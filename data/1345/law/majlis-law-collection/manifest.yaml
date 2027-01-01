@@ -1,0 +1,29 @@
+schema_version: 1
+fiscal_year: 1345
+kind: law
+source: majlis-law-collection
+files:
+- path: 1345-annual-law-scan-majlis-melli-21-vol-5-budget1345/document.pdf
+  document_id: ir-budget-1345-law
+  source_id: 1345-annual-law-scan-majlis-melli-21-vol-5-budget1345
+  title: قانون بودجه سال ۱۳۴۵ کل کشور
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://commons.wikimedia.org/wiki/File:Majlis_Melli_21_Vol_5_Budget1345.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 100695714
+  sha256: 0c2af319fa562b0245a0695f85cb5a461766416942ba8093178cb5d19ecec331
+  pdf_pages: 174
+  archive_path: wikimedia/1345-annual-law-scan-majlis-melli-21-vol-5-budget1345/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Majlis_Melli_21_Vol_5_Budget1345.pdf

@@ -1,0 +1,130 @@
+schema_version: 1
+fiscal_year: 1314
+kind: law
+source: qavanin
+files:
+- path: 15083214646323703361/gazette-scans.zip
+  document_id: ir-budget-1314-law
+  source_id: '15083214646323703361'
+  title: قانون بودجه كل سال 1314 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15083214646323703361
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15083214646323703361
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 239093
+  sha256: 20815d3a75c1e9ac8f68ee9573e74cfda31454206a5020eff7e90a3545c5242d
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1313-12-15'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112513'
+  bundle_pages: 6
+  bundle_manifest: manifest.yaml
+- path: 15083214646323703361/gazette.pdf
+  document_id: ir-budget-1314-law
+  source_id: '15083214646323703361'
+  title: قانون بودجه كل سال 1314 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112513.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15083214646323703361
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 269850
+  sha256: b36da02f2c491403d24c8f512a524d5fc9f954d9c67617f7bdaf228df970fca8
+  pdf_pages: 6
+  scan_page: null
+  approved_on: '1313-12-15'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112513'
+  archive_path: qavanin/15083214646323703361/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 15083214646323703361/original.html
+  document_id: ir-budget-1314-law
+  source_id: '15083214646323703361'
+  title: قانون بودجه كل سال 1314 مملكتي
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15083214646323703361
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15083214646323703361
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 75752
+  sha256: ae33a15d1ffcf05a72b57c24f5d49aa995946c5000cd6a489a5c99d8f87b3d75
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1313-12-15'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112513'
+  archive_path: qavanin/15083214646323703361/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 9083983769097553859/gazette.pdf
+  document_id: ir-budget-1314-supplement
+  source_id: '9083983769097553859'
+  title: قانون متمم بودجه سال 1314 مملكتي
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/112517.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9083983769097553859
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 168911
+  sha256: aa007285d7f2a0892ace698417468f19e90fa1e7e3cf0baca7d640c8e6035b90
+  pdf_pages: 3
+  scan_page: null
+  approved_on: '1313-12-22'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112517'
+  archive_path: qavanin/9083983769097553859/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 9083983769097553859/original.html
+  document_id: ir-budget-1314-supplement
+  source_id: '9083983769097553859'
+  title: قانون متمم بودجه سال 1314 مملكتي
+  document_type: supplementary_law
+  category: Supplementary law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9083983769097553859
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9083983769097553859
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 49570
+  sha256: 40f51d48a41c23161e9d79ea7b136e6bcd331066fbc9bc950980a1e5a8a11bbf
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1313-12-22'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112517'
+  archive_path: qavanin/9083983769097553859/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

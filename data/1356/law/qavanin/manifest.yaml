@@ -1,0 +1,157 @@
+schema_version: 1
+fiscal_year: 1356
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1356-qavanin-15360791123423434551
+  source_id: '15360791123423434551'
+  title: لايحه قانوني الحاق يك بند به لايحه قانوني راجع به اصلاح تبصره 80 قانون بودجه سال 1356 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1359-02-20'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '84188'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15360791123423434551
+  path: 15360791123423434551/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15360791123423434551
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 42081
+  sha256: bf7c1276a9777cee50a8d1c2757ba3269398c846335822039c11f4c829fba018
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1356-qavanin-15360791123423434551
+  source_id: '15360791123423434551'
+  title: لايحه قانوني الحاق يك بند به لايحه قانوني راجع به اصلاح تبصره 80 قانون بودجه سال 1356 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1359-02-20'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '84188'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15360791123423434551
+  path: 15360791123423434551/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/84188.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 48759
+  sha256: 9c077205b30b76eb564671ae54d057ce47d5863f855b0f3921a2cf4c31e1d1f5
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/15360791123423434551/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1356-qavanin-15360791123423434551
+  source_id: '15360791123423434551'
+  title: لايحه قانوني الحاق يك بند به لايحه قانوني راجع به اصلاح تبصره 80 قانون بودجه سال 1356 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1359-02-20'
+  authority: شوراي انقلاب جمهوري اسلامي ايران
+  qavanin_document_id: '84188'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15360791123423434551
+  path: 15360791123423434551/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15360791123423434551
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24793
+  sha256: a2e093e8a7a41c2aef82b02e63f2b5c3c33aa6a178ee344a23d1034a14a670db
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/15360791123423434551/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 16549454196604797539/gazette-scans.zip
+  document_id: ir-budget-1356-law
+  source_id: '16549454196604797539'
+  title: قانون بودجه سال 2536 [1356] كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=16549454196604797539
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16549454196604797539
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 7852628
+  sha256: 8fe2a13ad609d550b4b7d9603a15242940f0689e66717ec6e94bd572d9a237bf
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1355-12-26'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '118051'
+  bundle_pages: 7
+  bundle_manifest: manifest.yaml
+- path: 16549454196604797539/gazette.pdf
+  document_id: ir-budget-1356-law
+  source_id: '16549454196604797539'
+  title: قانون بودجه سال 2536 [1356] كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/118051.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16549454196604797539
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 9208582
+  sha256: 302f5424b876202280b957f5c558ea9a5f9454b95269abd366a96f65631cb722
+  pdf_pages: 7
+  scan_page: null
+  approved_on: '1355-12-26'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '118051'
+  archive_path: qavanin/16549454196604797539/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 16549454196604797539/original.html
+  document_id: ir-budget-1356-law
+  source_id: '16549454196604797539'
+  title: قانون بودجه سال 2536 [1356] كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=16549454196604797539
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=16549454196604797539
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 149199
+  sha256: cabb393b51ca57c9006aaecd46cf1f6e8f21698e3219913e84559ad6e9a5afd8
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1355-12-26'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '118051'
+  archive_path: qavanin/16549454196604797539/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

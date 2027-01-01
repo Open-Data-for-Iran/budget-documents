@@ -1,0 +1,31 @@
+schema_version: 1
+fiscal_year: 1325
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1325-qavanin-7063015148218395605
+  source_id: '7063015148218395605'
+  title: تصويبنامه هيئت وزيران راجع به پرداخت دو دوازدهم آذر و دي سال 1325
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1325-09-20'
+  authority: هيات وزيران (دوره فترت)
+  qavanin_document_id: '229156'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=7063015148218395605
+  path: 7063015148218395605/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=7063015148218395605
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 38307
+  sha256: 3528da0f5078f7c00b62c3e47ce9a2c96495c8bc327e6110f174da5557c0a13f
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/7063015148218395605/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

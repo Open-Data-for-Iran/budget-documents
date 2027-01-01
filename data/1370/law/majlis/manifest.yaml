@@ -1,0 +1,47 @@
+schema_version: 1
+fiscal_year: 1370
+kind: law
+source: majlis
+files:
+- path: 91871/extracted.html
+  document_id: ir-budget-1370-law
+  source_id: '91871'
+  title: قانون بودجه سال ۱۳۷۰ کل کشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91871
+  source_page: https://rc.majlis.ir/fa/law/show/91871
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 163845
+  sha256: 781063e49d2c37b48ffff5f721297d7b648f7d8bdc33fdcad3755247a2b16f2a
+  pdf_pages: null
+  archive_path: majlis/91871/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false
+- path: 91939/extracted.html
+  document_id: ir-budget-1370-qavanin-5789815426912690053
+  source_id: '91939'
+  title: قانون اصلاح بودجه سال ۱۳۷۰ کل کشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/91939
+  source_page: https://rc.majlis.ir/fa/law/show/91939
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1096
+  sha256: cc646adaf8eab14cd3866d5425cbe40622b8f608da56902f9fb991767df95585
+  pdf_pages: null
+  archive_path: majlis/91939/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: false

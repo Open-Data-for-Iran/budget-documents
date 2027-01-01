@@ -1,0 +1,157 @@
+schema_version: 1
+fiscal_year: 1377
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1377-law
+  source_id: '246573971656698567'
+  title: قانون بودجه سال 1377 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=246573971656698567
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=246573971656698567
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 1059722
+  sha256: f15f9de7143e3d5ab34c0e46a9e1d2eec5c96d5a50112e685709099cb04af91a
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1376-11-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84082'
+  path: 246573971656698567/gazette-scans.zip
+  bundle_pages: 21
+  bundle_manifest: manifest.yaml
+- path: 246573971656698567/letter-scans.zip
+  document_id: ir-budget-1377-law
+  source_id: '246573971656698567'
+  title: قانون بودجه سال 1377 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=246573971656698567
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=246573971656698567
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 6931039
+  sha256: df5e196a8d24bf63c90a2807b551bc5a11f4b88df7991f817e6d6e50165ed5a8
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1376-11-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84082'
+  bundle_pages: 124
+  bundle_manifest: manifest.yaml
+- path: 246573971656698567/letter.pdf
+  document_id: ir-budget-1377-law
+  source_id: '246573971656698567'
+  title: قانون بودجه سال 1377 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/84082.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=246573971656698567
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 7273659
+  sha256: a3a35a42a4af547546344034e800d03e3d8c5b4d669c337df449a101ac1c98b6
+  pdf_pages: 124
+  scan_page: null
+  approved_on: '1376-11-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84082'
+  archive_path: qavanin/246573971656698567/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 246573971656698567/original.html
+  document_id: ir-budget-1377-law
+  source_id: '246573971656698567'
+  title: قانون بودجه سال 1377 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=246573971656698567
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=246573971656698567
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 412879
+  sha256: a24cd1b2f37473c69aae4f1da2481cfeb04a450707c0fd7e6367f6558fa7b128
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1376-11-08'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84082'
+  archive_path: qavanin/246573971656698567/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 2744847581425909151/letter.pdf
+  document_id: ir-budget-1377-qavanin-2744847581425909151
+  source_id: '2744847581425909151'
+  title: قانون اصلاح قانون بودجه سال 1377 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/84471.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2744847581425909151
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 152414
+  sha256: 1101cd4f2d6ce054c548d82bf4f4f4572c655fdccfbea0a4313779cf79976d1c
+  pdf_pages: 8
+  scan_page: null
+  approved_on: '1377-07-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84471'
+  archive_path: qavanin/2744847581425909151/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 2744847581425909151/original.html
+  document_id: ir-budget-1377-qavanin-2744847581425909151
+  source_id: '2744847581425909151'
+  title: قانون اصلاح قانون بودجه سال 1377 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=2744847581425909151
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=2744847581425909151
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 46071
+  sha256: b1d397d87c3f57ce25fe444a9db4e3c0bc55374a463ecfa6528f9abea085e4d1
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1377-07-22'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '84471'
+  archive_path: qavanin/2744847581425909151/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

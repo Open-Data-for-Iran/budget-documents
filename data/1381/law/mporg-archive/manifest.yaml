@@ -1,0 +1,98 @@
+schema_version: 1
+fiscal_year: 1381
+kind: law
+source: mporg-archive
+files:
+- path: annex-01/GBUD1381-P1.pdf
+  document_id: ir-budget-1381-law-annex-1
+  annex_number: 1
+  annex_number_source: raw_metadata
+  source_id: 1381-gbud1381-p1
+  title: قانون بودجه سال 1381 کل کشور - پیوست 1
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 18996045
+  sha256: 8120f9b39f791eb3b2e6de219e354af0404cdcb724f48eadca865948e9204083
+  pdf_pages: 265
+  archive_path: mporg-library/1381-gbud1381-p1/GBUD1381-P1.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-02/GBUD1381-P2__R.pdf
+  document_id: ir-budget-1381-law-annex-2
+  annex_number: 2
+  annex_number_source: raw_metadata
+  source_id: 1381-gbud1381-p2-r
+  title: قانون بودجه سال 1381 کل کشور - پیوست 2
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 18432674
+  sha256: b547c64a67e82ae394bc33aeae5d7d4c63a33525d327537a63900542c4ab019d
+  pdf_pages: 303
+  archive_path: mporg-library/1381-gbud1381-p2-r/GBUD1381-P2__R.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: annex-03/GBUD1381-P3.pdf
+  document_id: ir-budget-1381-law-annex-3
+  annex_number: 3
+  annex_number_source: raw_metadata
+  source_id: 1381-gbud1381-p3
+  title: قانون بودجه سال 1381 کل کشور - پیوست 3
+  document_type: annex
+  category: Annex
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown.
+  role: publication
+  format: pdf
+  bytes: 3194025
+  sha256: f918afcc668505fbd1d64a616a2cfe1477d09da1ebe319234e3e09fc16380689
+  pdf_pages: 142
+  archive_path: mporg-library/1381-gbud1381-p3/GBUD1381-P3.pdf
+  availability_evidence: Contributor reports that the original files are now out of reach. The library portal URL is known;
+    individual historical download URLs have not been verified.
+- path: main-part-02/GBUD1381-Part2.pdf
+  document_id: ir-budget-1381-law-main-part-2
+  source_id: 1381-gbud1381-part2
+  title: قانون بودجه سال 1381 کل کشور - بخش 2
+  document_type: law_section
+  category: Main budget volume part 2
+  scope: National
+  edition: MPORG library archive
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously downloaded by the archive contributor from the MPORG website's library section; original download
+    date unknown. Copied byte-for-byte from BudgetIR raw archive.
+  role: budget_law_section
+  format: pdf
+  bytes: 28154949
+  sha256: d89b784397ac11a4dde31706cd681fc926f01e7bfba47f7b2e3962cbcfebdae3
+  pdf_pages: 443
+  archive_path: mporg-library/1381-gbud1381-part2/GBUD1381-Part2.pdf
+  availability_evidence: Contributor reports the original historical files are now out of reach; library portal URL is known,
+    individual download URL unverified. Archived main budget volume part 2; first and last observed printed pages 580 and
+    1030 (443 PDF pages; intervening pagination not verified). No matching full table volume found in other collected sources.
+  parent_document_id: ir-budget-1381-law
+  part_number: 2

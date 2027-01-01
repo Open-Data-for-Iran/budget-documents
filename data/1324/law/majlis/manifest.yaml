@@ -1,0 +1,152 @@
+schema_version: 1
+fiscal_year: 1324
+kind: law
+source: majlis
+files:
+- path: 93928/extracted.html
+  document_id: ir-budget-1324-majlis-93928
+  source_id: '93928'
+  title: قانون اجازه پرداخت یکدوازدهم هزینه کل کشور بابت یک ماهه تیر ۱۳۲۴
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/93928
+  source_page: https://rc.majlis.ir/fa/law/show/93928
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2651
+  sha256: ffeb5fc30521c3d3242b5864d9287c3a48d7543fb941a4804ee2509f4e2ebf2a
+  pdf_pages: null
+  archive_path: majlis/93928/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 93930/extracted.html
+  document_id: ir-budget-1324-majlis-93930
+  source_id: '93930'
+  title: قانون اجازه پرداخت حقوق و هزینه های کشور بابت دو ماهه مرداد و شهریور ماه ۱۳۲۴
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/93930
+  source_page: https://rc.majlis.ir/fa/law/show/93930
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 4226
+  sha256: 0e00323e8f220921ae5c339bb6ede97732069238ddbd29522b73dc976b0d9ab4
+  pdf_pages: null
+  archive_path: majlis/93930/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 93932/extracted.html
+  document_id: ir-budget-1324-majlis-93932
+  source_id: '93932'
+  title: قانون اجازه پرداخت یکدوازدهم هزینه مهر ماه ۱۳۲۴ کل کشور
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/93932
+  source_page: https://rc.majlis.ir/fa/law/show/93932
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 3407
+  sha256: d9686d1d9cffd0b9d4d5718030be2fd56292441fb8fa52821a842927ddf61c47
+  pdf_pages: null
+  archive_path: majlis/93932/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 93934/extracted.html
+  document_id: ir-budget-1324-majlis-93934
+  source_id: '93934'
+  title: قانون اجازه پرداخت یکدوازدهم حقوق و هزینه کل کشور در آبان ماه ۱۳۲۴
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/93934
+  source_page: https://rc.majlis.ir/fa/law/show/93934
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 1458
+  sha256: 44f3a707af3348ba0045e7bac2af1931353bea9aad96e139ab8549288736a1e4
+  pdf_pages: null
+  archive_path: majlis/93934/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 93936/extracted.html
+  document_id: ir-budget-1324-majlis-93936
+  source_id: '93936'
+  title: قانون اجازه وصول درآمدهای سال ۱۳۲۴ و پرداخت یکدوازدهم حقوق و هزینه کل کشور در آذر ماه سال جاری
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/93936
+  source_page: https://rc.majlis.ir/fa/law/show/93936
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2284
+  sha256: 131e9621888aa4128d2dca3955a385e2213c8ab3ab10d88a72bd6ffddc541628
+  pdf_pages: null
+  archive_path: majlis/93936/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 93938/extracted.html
+  document_id: ir-budget-1324-majlis-93938
+  source_id: '93938'
+  title: قانون اجازه پرداخت یکدوازدهم حقوق و هزینه کل کشور بابت دی ماه ۱۳۲۴
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/93938
+  source_page: https://rc.majlis.ir/fa/law/show/93938
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2692
+  sha256: b6baee6a1a390f3704b3429cc031be69a61ea92c851af1feff783db6bd96eecf
+  pdf_pages: null
+  archive_path: majlis/93938/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true
+- path: 93940/extracted.html
+  document_id: ir-budget-1324-majlis-93940
+  source_id: '93940'
+  title: قانون اجازه پرداخت یکدوازدهم حقوق و هزینه کل کشور بابت بهمن ماه سال ۱۳۲۴
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: New
+  language: fa
+  source_url: https://rc.majlis.ir/fa/law/show/93940
+  source_page: https://rc.majlis.ir/fa/law/show/93940
+  acquisition: Extracted legal HTML retained byte-for-byte from BudgetIR raw archive; not a full original website capture.
+  role: legal_text
+  format: html
+  bytes: 2800
+  sha256: 0482edf9be77a6bcd79a4e22f100ca70b37f9a0c368a8fcae97fbd3b22eb7e4c
+  pdf_pages: null
+  archive_path: majlis/93940/extracted.html
+  availability_evidence: Previously captured; no current live retrieval assertion.
+  scan_page: null
+  preferred: true

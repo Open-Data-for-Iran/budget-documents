@@ -1,0 +1,263 @@
+schema_version: 1
+fiscal_year: 1382
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1382-law
+  source_id: '13170130231450148578'
+  title: قانون بودجه سال 1382 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=13170130231450148578
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13170130231450148578
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 920888
+  sha256: 5c0dfb5bf1ca9d49e0619d3d4946c5a3e6861e43b12db348e5cdd552d3f7629d
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. No Gazette PDF was captured for
+    this record; this is an original numbered page scan. ZIP created locally; original file URLs and hashes are preserved
+    inside manifest.yaml.
+  scan_page: null
+  approved_on: '1381-12-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85883'
+  path: 13170130231450148578/gazette-scans.zip
+  bundle_pages: 18
+  bundle_manifest: manifest.yaml
+- path: 13170130231450148578/letter-scans.zip
+  document_id: ir-budget-1382-law
+  source_id: '13170130231450148578'
+  title: قانون بودجه سال 1382 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=13170130231450148578
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13170130231450148578
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 7532429
+  sha256: f3843b1c260d7f418b2ea8976758af9b051fa54a084d7787630c435d31d4f7a8
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1381-12-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85883'
+  bundle_pages: 119
+  bundle_manifest: manifest.yaml
+- path: 13170130231450148578/letter.pdf
+  document_id: ir-budget-1382-law
+  source_id: '13170130231450148578'
+  title: قانون بودجه سال 1382 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/85883.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13170130231450148578
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 8053353
+  sha256: edf9f6edd348cf00d1871ac613fc40a45c2790b176e6150c93beeac2f7ad6308
+  pdf_pages: 119
+  scan_page: null
+  approved_on: '1381-12-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85883'
+  archive_path: qavanin/13170130231450148578/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 13170130231450148578/original.html
+  document_id: ir-budget-1382-law
+  source_id: '13170130231450148578'
+  title: قانون بودجه سال 1382 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=13170130231450148578
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=13170130231450148578
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 439019
+  sha256: 8a84ac55fc16396939806a2058923373b1551bd1a4ca10549563786713b60880
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1381-12-11'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '85883'
+  archive_path: qavanin/13170130231450148578/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- path: 6194375272915538170/letter.pdf
+  document_id: ir-budget-1382-qavanin-6194375272915538170
+  source_id: '6194375272915538170'
+  title: قانون اصلاح قانون بودجه 1382 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/letters/118185.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6194375272915538170
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 58070
+  sha256: 83faa2b42107829f7f395c7655c666588a77cd6f46d8ee8674cbd7a689b09b30
+  pdf_pages: 1
+  scan_page: null
+  approved_on: '1381-12-24'
+  authority: مجمع تشخيص مصلحت نظام
+  qavanin_document_id: '118185'
+  archive_path: qavanin/6194375272915538170/letter.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 6194375272915538170/original.html
+  document_id: ir-budget-1382-qavanin-6194375272915538170
+  source_id: '6194375272915538170'
+  title: قانون اصلاح قانون بودجه 1382 كل كشور
+  document_type: amendment
+  category: Amendment text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=6194375272915538170
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=6194375272915538170
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 25874
+  sha256: 76eceeb3594433b864b03e2e4a7ff97575647604975fcc22fac4f79ac1a2a965
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1381-12-24'
+  authority: مجمع تشخيص مصلحت نظام
+  qavanin_document_id: '118185'
+  archive_path: qavanin/6194375272915538170/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1382-qavanin-9516065279195183472
+  source_id: '9516065279195183472'
+  title: قانون الحاق پنج تبصره به ماده (1) قانون اصلاح ماده (60) و جدول شماره (2) قانون برنامه سوم توسعه اقتصادي، اجتماعي
+    و فرهنگي جمهوري اسلامي ايران و قانون بودجه سال 1382 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1382-12-26'
+  authority: مجمع تشخيص مصلحت نظام
+  qavanin_document_id: '2820'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9516065279195183472
+  path: 9516065279195183472/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9516065279195183472
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 102643
+  sha256: d2552e68049d11181afbe33e0e5124688a471eae60c0073f654315eb29391a60
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 2
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1382-qavanin-9516065279195183472
+  source_id: '9516065279195183472'
+  title: قانون الحاق پنج تبصره به ماده (1) قانون اصلاح ماده (60) و جدول شماره (2) قانون برنامه سوم توسعه اقتصادي، اجتماعي
+    و فرهنگي جمهوري اسلامي ايران و قانون بودجه سال 1382 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1382-12-26'
+  authority: مجمع تشخيص مصلحت نظام
+  qavanin_document_id: '2820'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9516065279195183472
+  path: 9516065279195183472/letter-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9516065279195183472
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 38630
+  sha256: 0a80f55cf8cbe122ee71700a01d07ebb29e02ff78d1017a1dd2e68aa2a39f7e0
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1382-qavanin-9516065279195183472
+  source_id: '9516065279195183472'
+  title: قانون الحاق پنج تبصره به ماده (1) قانون اصلاح ماده (60) و جدول شماره (2) قانون برنامه سوم توسعه اقتصادي، اجتماعي
+    و فرهنگي جمهوري اسلامي ايران و قانون بودجه سال 1382 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1382-12-26'
+  authority: مجمع تشخيص مصلحت نظام
+  qavanin_document_id: '2820'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9516065279195183472
+  path: 9516065279195183472/letter.pdf
+  source_url: https://qavanin.ir/Pdfs/letters/2820.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: letter_pdf
+  format: pdf
+  bytes: 40176
+  sha256: b2a1db5e01af3cff4feb88cdce2f01930e65bd479821eb59b429db9d99537472
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/9516065279195183472/letter.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1382-qavanin-9516065279195183472
+  source_id: '9516065279195183472'
+  title: قانون الحاق پنج تبصره به ماده (1) قانون اصلاح ماده (60) و جدول شماره (2) قانون برنامه سوم توسعه اقتصادي، اجتماعي
+    و فرهنگي جمهوري اسلامي ايران و قانون بودجه سال 1382 كل كشور
+  document_type: amendment
+  category: Budget amendment
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1382-12-26'
+  authority: مجمع تشخيص مصلحت نظام
+  qavanin_document_id: '2820'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9516065279195183472
+  path: 9516065279195183472/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9516065279195183472
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 30787
+  sha256: c2678b26f60f4b3a2190a41d45cf60848abc66aa5ab69c1a715cbc8b4e8826bb
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/9516065279195183472/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

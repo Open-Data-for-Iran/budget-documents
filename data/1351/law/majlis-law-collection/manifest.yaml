@@ -1,0 +1,315 @@
+schema_version: 1
+fiscal_year: 1351
+kind: law
+source: majlis-law-collection
+files:
+- path: 1351-annual-law-scan-majlis-melli-23-3/document.pdf
+  document_id: ir-budget-1351-law
+  source_id: 1351-annual-law-scan-majlis-melli-23-3
+  title: قانون بودجه سال ۱۳۵۱ کل کشور دوره قانونگذاری ۲۳ جلد سوم
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_Melli_23_3.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: publication
+  format: pdf
+  bytes: 47211118
+  sha256: ef6e54fee67ef172a3163f96e68676ce3276a946e41b33d39cf50c673f996ff4
+  pdf_pages: 280
+  archive_path: wikimedia/1351-annual-law-scan-majlis-melli-23-3/document.pdf
+  availability_evidence: Byte-identical to the independently archived Khazen PDF (SHA-256 verified); retained original source
+    URL.
+  scan_page: null
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/b/b4/Majlis_Melli_23_3.pdf
+- path: 1351-law-section-02-majlis-melli-23-3-sec2/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-02-majlis-melli-23-3-sec2
+  source_id: 1351-law-section-02-majlis-melli-23-3-sec2
+  title: قانون بودجه سال ۱۳۵۱ قسمت دوم جدول‌ها
+  document_type: law_section
+  category: Law section 02
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 2976970
+  sha256: f23afc71319803f66c9dde40afc3c529e764bc9d0af8481de9fe565b2f62ed4d
+  pdf_pages: 4
+  archive_path: wikimedia/1351-law-section-02-majlis-melli-23-3-sec2/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 2
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/4/46/Majlis_Melli_23_3_Sec2.pdf
+- path: 1351-law-section-03-majlis-melli-23-3-sec3/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-03-majlis-melli-23-3-sec3
+  source_id: 1351-law-section-03-majlis-melli-23-3-sec3
+  title: قانون بودجه سال ۱۳۵۱ قسمت سوم پیش‌بینی درآمدها
+  document_type: law_section
+  category: Law section 03
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 12179893
+  sha256: 40402fb8ed417441b54237fc72ee1f3c8d60558815b03171016b1f6b3226343e
+  pdf_pages: 20
+  archive_path: wikimedia/1351-law-section-03-majlis-melli-23-3-sec3/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 3
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/2/23/Majlis_Melli_23_3_Sec3.pdf
+- path: 1351-law-section-04-majlis-melli-23-3-sec4/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-04-majlis-melli-23-3-sec4
+  source_id: 1351-law-section-04-majlis-melli-23-3-sec4
+  title: قانون بودجه سال ۱۳۵۱ قسمت چهارم هزینه‌ها و پرداخت‌ها
+  document_type: law_section
+  category: Law section 04
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 11818259
+  sha256: fad47bd8502c75249172eccc96d4a869c7f257027103ef974b0d6421157c441a
+  pdf_pages: 15
+  archive_path: wikimedia/1351-law-section-04-majlis-melli-23-3-sec4/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 4
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Majlis_Melli_23_3_Sec4.pdf
+- path: 1351-law-section-05-majlis-melli-23-3-sec5/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-05-majlis-melli-23-3-sec5
+  source_id: 1351-law-section-05-majlis-melli-23-3-sec5
+  title: قانون بودجه سال ۱۳۵۱ قسمت پنجم هزینه‌ها و پرداخت‌ها بر اساس برنامه
+  document_type: law_section
+  category: Law section 05
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 35841710
+  sha256: 338e78a379e4ff32e647fa8ee9cdcda451826b2267c95ea9febd30bc24034cbd
+  pdf_pages: 39
+  archive_path: wikimedia/1351-law-section-05-majlis-melli-23-3-sec5/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 5
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/0/05/Majlis_Melli_23_3_Sec5.pdf
+- path: 1351-law-section-06-majlis-melli-23-3-sec6/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-06-majlis-melli-23-3-sec6
+  source_id: 1351-law-section-06-majlis-melli-23-3-sec6
+  title: قانون بودجه سال ۱۳۵۱ قسمت ششم هزینه‌ها و پرداخت‌ها بر اساس بخش، هزینه و برنامه
+  document_type: law_section
+  category: Law section 06
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 40308998
+  sha256: ce26c70a4f5bd13ba75f930b5774d1d94e76ab9cd4dbd16f05cbca5e57b635b4
+  pdf_pages: 56
+  archive_path: wikimedia/1351-law-section-06-majlis-melli-23-3-sec6/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 6
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/6/66/Majlis_Melli_23_3_Sec6.pdf
+- path: 1351-law-section-07-majlis-melli-23-3-sec7/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-07-majlis-melli-23-3-sec7
+  source_id: 1351-law-section-07-majlis-melli-23-3-sec7
+  title: قانون بودجه سال ۱۳۵۱ قسمت هفتم هزینه‌ها و پرداخت‌ها بر اساس مواد هزینه
+  document_type: law_section
+  category: Law section 07
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 27405852
+  sha256: 2d6ca6648c3f338eef4a8b689bfc7a740799426c8a33f6523e5133d7edb14531
+  pdf_pages: 28
+  archive_path: wikimedia/1351-law-section-07-majlis-melli-23-3-sec7/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 7
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/5/56/Majlis_Melli_23_3_Sec7.pdf
+- path: 1351-law-section-08-majlis-melli-23-3-sec8/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-08-majlis-melli-23-3-sec8
+  source_id: 1351-law-section-08-majlis-melli-23-3-sec8
+  title: قانون بودجه سال ۱۳۵۱ قسمت هشتم توزیع اعتبارات وزارت آموزش و پرورش
+  document_type: law_section
+  category: Law section 08
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 34045213
+  sha256: 88a707dfc10fb562462c6820cfa6aa1601cb4266daafc935dd984e120371598e
+  pdf_pages: 55
+  archive_path: wikimedia/1351-law-section-08-majlis-melli-23-3-sec8/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 8
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Majlis_Melli_23_3_Sec8.pdf
+- path: 1351-law-section-09-majlis-melli-23-3-sec9/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-09-majlis-melli-23-3-sec9
+  source_id: 1351-law-section-09-majlis-melli-23-3-sec9
+  title: قانون بودجه سال ۱۳۵۱ قسمت نهم بودجه برنامه عمرانی چهارم
+  document_type: law_section
+  category: Law section 09
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 5346661
+  sha256: 63b0ec29f913664e397adeeeceaa3cc2c091fc2eb0562ea51fee37a17c1cf10a
+  pdf_pages: 10
+  archive_path: wikimedia/1351-law-section-09-majlis-melli-23-3-sec9/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 9
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/d/df/Majlis_Melli_23_3_Sec9.pdf
+- path: 1351-law-section-10-majlis-melli-23-3-sec10/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-10-majlis-melli-23-3-sec10
+  source_id: 1351-law-section-10-majlis-melli-23-3-sec10
+  title: قانون بودجه سال ۱۳۵۱ قسمت دهم بودجه شرکت‌ها و موسسات انتفاعی وابسته به دولت
+  document_type: law_section
+  category: Law section 10
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 11974398
+  sha256: 1164e12b43489141165437fa05173ceb009661c75d510e9e52fd540b31f199ce
+  pdf_pages: 19
+  archive_path: wikimedia/1351-law-section-10-majlis-melli-23-3-sec10/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 10
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/2/2d/Majlis_Melli_23_3_Sec10.pdf
+- path: 1351-law-section-11-majlis-melli-23-3-sec11/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-11-majlis-melli-23-3-sec11
+  source_id: 1351-law-section-11-majlis-melli-23-3-sec11
+  title: قانون بودجه سال ۱۳۵۱ قسمت یازدهم درآمدها و منابع تامین اعتبار سایر موسسات
+  document_type: law_section
+  category: Law section 11
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 6620471
+  sha256: 0f0ca6a4a988d11b111556e7065a5c6e895400e1f7adc753a49260afb64ef896
+  pdf_pages: 9
+  archive_path: wikimedia/1351-law-section-11-majlis-melli-23-3-sec11/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 11
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/f/f1/Majlis_Melli_23_3_Sec11.pdf
+- path: 1351-law-section-12-majlis-melli-23-3-sec12/document.pdf
+  document_id: ir-budget-1351-wikimedia-1351-law-section-12-majlis-melli-23-3-sec12
+  source_id: 1351-law-section-12-majlis-melli-23-3-sec12
+  title: قانون بودجه سال ۱۳۵۱ قسمت دوازدهم هزینه‌ها و پرداخت‌های سایر موسسات
+  document_type: law_section
+  category: Law section 12
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: budget_law_section
+  format: pdf
+  bytes: 5256050
+  sha256: c16c93bc8214a1c51e546e5f4f9d44e5a5dfe6a0bf5db078be5264037db8d938
+  pdf_pages: 7
+  archive_path: wikimedia/1351-law-section-12-majlis-melli-23-3-sec12/document.pdf
+  availability_evidence: Previously captured; no current live retrieval assertion. Separate section edition; low-resolution
+    rendered pages did not exactly match the full-volume edition; retained for comparison.
+  scan_page: null
+  parent_document_id: ir-budget-1351-law
+  part_number: 12
+  retrieval_source: wikimedia
+  retrieval_url: https://upload.wikimedia.org/wikipedia/commons/d/d1/Majlis_Melli_23_3_Sec12.pdf

@@ -1,0 +1,24 @@
+schema_version: 1
+fiscal_year: 1404
+kind: supporting-documents
+source: mporg
+files:
+- path: aa1276c3-ef83-46f2-803e-258997c4c5ed/original.pdf
+  document_id: ir-budget-1404-supplementary-information
+  source_id: aa1276c3-ef83-46f2-803e-258997c4c5ed
+  title: اطلاعات تکمیلی قانون بودجه سال ۱۴۰۴ کل کشور
+  document_type: supplementary_information
+  category: Supplementary information
+  scope: National
+  edition: MPORG website
+  language: fa
+  source_url: https://www.mporg.ir/FileSystem/View/File.aspx?FileId=aa1276c3-ef83-46f2-803e-258997c4c5ed&Mode=Preview
+  source_page: https://www.mporg.ir/Portal/View/Page.aspx?PageId=59bb0ed5-bdec-48f4-bde6-a6b8d1e4486f&t=0
+  acquisition: direct portal download
+  role: publication
+  format: pdf
+  bytes: 2441229
+  sha256: 73fe1c3bb707831e48e12c042a47aed9639a7af40f6aa18bf9a0b06a4ffbdbf4
+  pdf_pages: 437
+  archive_path: mporg/aa1276c3-ef83-46f2-803e-258997c4c5ed/original.pdf
+  availability_evidence: previously captured; current retrieval not reverified

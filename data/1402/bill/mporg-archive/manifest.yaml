@@ -1,0 +1,108 @@
+schema_version: 1
+fiscal_year: 1402
+kind: bill
+source: mporg-archive
+files:
+- path: annex-01/document.pdf
+  document_id: ir-budget-1402-bill-annex-1
+  annex_number: 1
+  annex_number_source: publication_id
+  source_id: 1402-bill-annex-ep77-1
+  title: لایحه بودجه سال 1402 کل کشور - پیوست 1
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 2508614
+  sha256: 43c503ba5f61e7e5b32566def8338a3b7a7b7c2aa512806cefa77adbc6baf703
+  pdf_pages: 272
+  archive_path: ekhtebar/1402-bill-annex-ep77-1/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1402-1-1402, SHA-256 43c503ba5f61e7e5b32566def8338a3b7a7b7c2aa512806cefa77adbc6baf703.
+    Byte-identical public copy of PBO bill annex 1. Grouped under mporg-archive as a PBO-origin publication; the acquisition
+    mirror is recorded separately, and the original MPORG URL/history is not verified.
+  retrieval_source: ekhtebar
+  retrieval_url: https://www.ekhtebar.ir/wp-content/uploads/2023/01/%D9%BE%D9%8A%D9%88%D8%B3%D8%AA%D8%B4%D9%85%D8%A7%D8%B1%D9%871%D9%84%D8%A7%D9%8A%D8%AD%D9%871402.pdf
+- path: annex-02/document.pdf
+  document_id: ir-budget-1402-bill-annex-2
+  annex_number: 2
+  annex_number_source: publication_id
+  source_id: 1402-bill-annex-ep77-2
+  title: لایحه بودجه سال 1402 کل کشور - پیوست 2
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 2230626
+  sha256: adc134a42527c50b917aff26f0f72c113cb5877ef2d74aa37b4cf4f3d00f0172
+  pdf_pages: 234
+  archive_path: ekhtebar/1402-bill-annex-ep77-2/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1402-2-1402, SHA-256 adc134a42527c50b917aff26f0f72c113cb5877ef2d74aa37b4cf4f3d00f0172.
+    Byte-identical public copy of PBO bill annex 2. Grouped under mporg-archive as a PBO-origin publication; the acquisition
+    mirror is recorded separately, and the original MPORG URL/history is not verified.
+  retrieval_source: ekhtebar
+  retrieval_url: https://www.ekhtebar.ir/wp-content/uploads/2023/01/%D9%BE%D9%8A%D9%88%D8%B3%D8%AA%D8%B4%D9%85%D8%A7%D8%B1%D9%872%D9%84%D8%A7%D9%8A%D8%AD%D9%871402.pdf
+- path: annex-03/document.pdf
+  document_id: ir-budget-1402-bill-annex-3
+  annex_number: 3
+  annex_number_source: publication_id
+  source_id: 1402-bill-annex-ep77-3
+  title: لایحه بودجه سال 1402 کل کشور - پیوست 3
+  document_type: bill_annex
+  category: Bill annex
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 2548599
+  sha256: 2d8b8bbe0abd6df7d3e72df4119ac0dc65a1e06f9f85154b752cd894ff007d25
+  pdf_pages: 218
+  archive_path: ekhtebar/1402-bill-annex-ep77-3/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1402-3-1402, SHA-256 2d8b8bbe0abd6df7d3e72df4119ac0dc65a1e06f9f85154b752cd894ff007d25.
+    Byte-identical public copy of PBO bill annex 3. Grouped under mporg-archive as a PBO-origin publication; the acquisition
+    mirror is recorded separately, and the original MPORG URL/history is not verified.
+  retrieval_source: ekhtebar
+  retrieval_url: https://www.ekhtebar.ir/wp-content/uploads/2023/01/%D9%BE%D9%8A%D9%88%D8%B3%D8%AA%D8%B4%D9%85%D8%A7%D8%B1%D9%873%D9%84%D8%A7%D9%8A%D8%AD%D9%871402.pdf
+- path: main/document.pdf
+  document_id: ir-budget-1402-bill
+  source_id: 1402-bill-ep77-0
+  title: لایحه بودجه سال 1402 کل کشور
+  document_type: budget_bill
+  category: Bill
+  scope: National
+  edition: MPORG/PBO publication (archived mirror copy)
+  language: fa
+  source_url: null
+  source_page: null
+  acquisition: Previously archived public-mirror download, copied byte-for-byte from BudgetIR raw archive; original MPORG
+    direct URL unresolved.
+  role: publication
+  format: pdf
+  bytes: 2824510
+  sha256: c84db5116fe92fe4b1a8cd8b6d12611b99c5812410be93e8b10796c43b1ba546
+  pdf_pages: 244
+  archive_path: ekhtebar/1402-bill-ep77-0/document.pdf
+  availability_evidence: Reconciled with MPORG library record 1402-budgetbill-1402, SHA-256 761c39a4ba4dd2bb39d2b132b1fb1e19b642cfe15c5c58505d2d852bd2845e5d.
+    All 236 nontrivial text pages match; all 244 aligned visual pages have grid MAE <=1. Prefer the public-source copy. Grouped
+    under mporg-archive as a PBO-origin publication; the acquisition mirror is recorded separately, and the original MPORG
+    URL/history is not verified.
+  retrieval_source: ekhtebar
+  retrieval_url: https://www.ekhtebar.ir/wp-content/uploads/2023/01/%D9%85%D8%A7%D8%AF%D9%87%D9%88%D8%A7%D8%AD%D8%AF%D9%87%D9%88%D8%AC%D8%AF%D8%A7%D9%88%D9%84%D9%83%D9%84%D8%A7%D9%86%D9%84%D8%A7%D9%8A%D8%AD%D9%871402.pdf

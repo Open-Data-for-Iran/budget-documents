@@ -1,0 +1,487 @@
+schema_version: 1
+fiscal_year: 1323
+kind: law
+source: qavanin
+files:
+- document_id: ir-budget-1323-majlis-93918
+  source_id: '10804167263301191007'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه هاي بهمن ماه و اسفند ماه 1323 كل كشور
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-12-01'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113078'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10804167263301191007
+  path: 10804167263301191007/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10804167263301191007
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 62727
+  sha256: 8926a3786d1c2ee5749343861ad8a30521f4f077c63644cd78c21b8b8c74f536
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1323-majlis-93918
+  source_id: '10804167263301191007'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه هاي بهمن ماه و اسفند ماه 1323 كل كشور
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-12-01'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113078'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10804167263301191007
+  path: 10804167263301191007/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/113078.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 79679
+  sha256: 180821876b83f5748b9858941f6f9b202a6fd22e9a78a77e3fe9a5c9706fdbb6
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/10804167263301191007/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1323-majlis-93918
+  source_id: '10804167263301191007'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه هاي بهمن ماه و اسفند ماه 1323 كل كشور
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-12-01'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113078'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=10804167263301191007
+  path: 10804167263301191007/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=10804167263301191007
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 25288
+  sha256: 974cac3ca48496fcd4ca6d18d5f71960acaef490c6e93b53755d32514e0c37c6
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/10804167263301191007/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: false
+- document_id: ir-budget-1323-qavanin-14684761137761718661
+  source_id: '14684761137761718661'
+  title: قانون حدود اختيارات كميسيون بودجه مجلس شوراي ملي در مورد رسيدگي به بودجه هاي سال 1323 كل كشور
+  document_type: appropriation_authorization
+  category: Appropriation authorization
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-05-22'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113027'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14684761137761718661
+  path: 14684761137761718661/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14684761137761718661
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 45532
+  sha256: 0eb0ecb709b25527c44dd165db90c63f0f9639c749f5136c9dc8bfd792859adf
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1323-qavanin-14684761137761718661
+  source_id: '14684761137761718661'
+  title: قانون حدود اختيارات كميسيون بودجه مجلس شوراي ملي در مورد رسيدگي به بودجه هاي سال 1323 كل كشور
+  document_type: appropriation_authorization
+  category: Appropriation authorization
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-05-22'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113027'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14684761137761718661
+  path: 14684761137761718661/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/113027.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 54380
+  sha256: 91ddcb74a5c8265651f55ab3dfc0b541abb9ce5ff3ba7fa3ee1a49e888cf4061
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/14684761137761718661/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1323-qavanin-14684761137761718661
+  source_id: '14684761137761718661'
+  title: قانون حدود اختيارات كميسيون بودجه مجلس شوراي ملي در مورد رسيدگي به بودجه هاي سال 1323 كل كشور
+  document_type: appropriation_authorization
+  category: Appropriation authorization
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-05-22'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113027'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=14684761137761718661
+  path: 14684761137761718661/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=14684761137761718661
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 25194
+  sha256: 0b6f7a6879a10491169db29af0eca247dd4daf84ccb38ebcb5ac51de8dfc8be5
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/14684761137761718661/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: false
+- document_id: ir-budget-1323-qavanin-15615556636977870204
+  source_id: '15615556636977870204'
+  title: قانون اجازه پرداخت هزينه كل كشور در سه ماهۀ اول سال 1323
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-01-31'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112990'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15615556636977870204
+  path: 15615556636977870204/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15615556636977870204
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 51069
+  sha256: a582da7d88cdce7085364ec6fadf6b15644513a264aadd2ae23a550b846e2764
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1323-qavanin-15615556636977870204
+  source_id: '15615556636977870204'
+  title: قانون اجازه پرداخت هزينه كل كشور در سه ماهۀ اول سال 1323
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-01-31'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112990'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15615556636977870204
+  path: 15615556636977870204/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/112990.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 60859
+  sha256: bdc5ecec1c3d6905d51050bee9a7c0ac337b42effc9bbeaddaaa7cac0f4ad94b
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/15615556636977870204/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1323-qavanin-15615556636977870204
+  source_id: '15615556636977870204'
+  title: قانون اجازه پرداخت هزينه كل كشور در سه ماهۀ اول سال 1323
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-01-31'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '112990'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15615556636977870204
+  path: 15615556636977870204/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15615556636977870204
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 30731
+  sha256: f0434f29c98023e5aac5162e90456840589b7062a9fda5d56d7affd109e3c6ee
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/15615556636977870204/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1323-qavanin-15899984125911393376
+  source_id: '15899984125911393376'
+  title: قانون متمم قانون اجازه پرداخت دو دوازدهم هزينه هاي دي و آذر 1323 كل كشور
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-11-05'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113068'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15899984125911393376
+  path: 15899984125911393376/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15899984125911393376
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 70725
+  sha256: df5db6c8e604f6e1f228d22a24959ebf161e9598d3724976f25129f8a77edae3
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1323-qavanin-15899984125911393376
+  source_id: '15899984125911393376'
+  title: قانون متمم قانون اجازه پرداخت دو دوازدهم هزينه هاي دي و آذر 1323 كل كشور
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-11-05'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113068'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15899984125911393376
+  path: 15899984125911393376/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/113068.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 87452
+  sha256: 1765c39619a425ae6014f465a811d0a629fca6c4ee328ce4b0efcfb2e55b0bca
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/15899984125911393376/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1323-qavanin-15899984125911393376
+  source_id: '15899984125911393376'
+  title: قانون متمم قانون اجازه پرداخت دو دوازدهم هزينه هاي دي و آذر 1323 كل كشور
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-11-05'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113068'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=15899984125911393376
+  path: 15899984125911393376/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=15899984125911393376
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 34172
+  sha256: 0966934b28398a49478586b6487c59e6c48d33841543701d8030a8ddcbcabdc5
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/15899984125911393376/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1323-majlis-93914
+  source_id: '17522750719889774090'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه هاي آذرماه و دي ماه 1323 كل كشور
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-09-30'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113063'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=17522750719889774090
+  path: 17522750719889774090/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=17522750719889774090
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 35984
+  sha256: f6e09f9ace95be7c7a9919312d97a833e01a176ef31dd77bff3094cef2c7127a
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/17522750719889774090/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1323-majlis-93906
+  source_id: '8428534769351430256'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه كل كشور بابت دو ماهه شهريور و مهر 1323
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-07-02'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113036'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8428534769351430256
+  path: 8428534769351430256/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8428534769351430256
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 56536
+  sha256: 8a0acabfa591cbcc3135690e72b0f29683f4bd13dcd0936cfa2db3ead3a0a21b
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1323-majlis-93906
+  source_id: '8428534769351430256'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه كل كشور بابت دو ماهه شهريور و مهر 1323
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-07-02'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113036'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8428534769351430256
+  path: 8428534769351430256/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/113036.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 66704
+  sha256: c856229f79270772fc8a11160e6e3d75f0eeba8ef60de66433e32361a4dab737
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/8428534769351430256/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1323-majlis-93906
+  source_id: '8428534769351430256'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه كل كشور بابت دو ماهه شهريور و مهر 1323
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-07-02'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113036'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=8428534769351430256
+  path: 8428534769351430256/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=8428534769351430256
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 24162
+  sha256: e685640e6572fa5abeb62c98fd6b5293b77a15cc614c07bd948e063996629ded
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/8428534769351430256/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true
+- document_id: ir-budget-1323-majlis-93902
+  source_id: '9915991216179835246'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه كل كشور بابت دو ماهه تير و مرداد 1323
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-04-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113017'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9915991216179835246
+  path: 9915991216179835246/gazette-scans.zip
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9915991216179835246
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 46823
+  sha256: b02c8682f214a57348e1fa41a151edc1d1b0560fba6727fa80703a9a789738d1
+  pdf_pages: null
+  scan_page: null
+  archive_path: null
+  availability_evidence: Captured source ordinals and original bytes preserved in manifest.yaml; completeness relative to
+    printed document is not guaranteed.
+  bundle_pages: 1
+  bundle_manifest: manifest.yaml
+- document_id: ir-budget-1323-majlis-93902
+  source_id: '9915991216179835246'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه كل كشور بابت دو ماهه تير و مرداد 1323
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-04-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113017'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9915991216179835246
+  path: 9915991216179835246/gazette.pdf
+  source_url: https://qavanin.ir/Pdfs/newspapers/113017.pdf
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 55881
+  sha256: 9d4d4bb6189eb77a5f57b221cf2a983091bc1599e7a7c4de73b87802e7f953b2
+  pdf_pages: 1
+  scan_page: null
+  archive_path: qavanin/9915991216179835246/gazette.pdf
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+- document_id: ir-budget-1323-majlis-93902
+  source_id: '9915991216179835246'
+  title: قانون اجازه پرداخت دو دوازدهم هزينه كل كشور بابت دو ماهه تير و مرداد 1323
+  document_type: interim_spending
+  category: Interim spending
+  scope: Interim
+  edition: IRDARA Qavanin
+  language: fa
+  approved_on: '1323-04-27'
+  authority: مجلس شوراي ملي
+  qavanin_document_id: '113017'
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9915991216179835246
+  path: 9915991216179835246/original.html
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9915991216179835246
+  acquisition: Original bytes captured by IRDARA/Qavanin on 2027-01-01; copied from BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 25059
+  sha256: ca6baaa658668703fe8b8b166f56ec744f91b0927bb733f15ce7db88bb7b42ed
+  pdf_pages: null
+  scan_page: null
+  archive_path: qavanin/9915991216179835246/original.html
+  availability_evidence: Source capture verified by SHA-256, attachment index 165840a5ad30db3a0452. HTML may reflect later
+    amendments; scan or PDF coverage may differ from the legal text.
+  preferred: true
+  later_amendments_mentioned: true

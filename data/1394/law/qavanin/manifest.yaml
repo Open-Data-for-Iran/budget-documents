@@ -1,0 +1,110 @@
+schema_version: 1
+fiscal_year: 1394
+kind: law
+source: qavanin
+files:
+- path: 9164655159055716057/gazette-scans.zip
+  document_id: ir-budget-1394-law
+  source_id: '9164655159055716057'
+  title: قانون بودجه سال 1394 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9164655159055716057
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9164655159055716057
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: gazette_scan_bundle
+  format: zip
+  bytes: 1307366
+  sha256: fde80e37459faa5ca3e5b6dbe71fa6f834d8ce01b8b7562690d7890ba0918602
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed.
+  scan_page: null
+  approved_on: '1393-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '247109'
+  bundle_pages: 18
+  bundle_manifest: manifest.yaml
+- path: 9164655159055716057/gazette.pdf
+  document_id: ir-budget-1394-law
+  source_id: '9164655159055716057'
+  title: قانون بودجه سال 1394 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Pdfs/newspapers/247109.pdf
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9164655159055716057
+  acquisition: Original file captured from Qavanin via IRDARA; copied from the BudgetIR raw archive.
+  role: gazette_pdf
+  format: pdf
+  bytes: 1396401
+  sha256: 4d18f68f1313d7ec66568d21c5bd42fad81c528bbd4e1ee22940275cf4742135
+  pdf_pages: 18
+  scan_page: null
+  approved_on: '1393-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '247109'
+  archive_path: qavanin/9164655159055716057/gazette.pdf
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified.
+- path: 9164655159055716057/letter-scans.zip
+  document_id: ir-budget-1394-law
+  source_id: '9164655159055716057'
+  title: قانون بودجه سال 1394 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9164655159055716057
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9164655159055716057
+  acquisition: Local lossless ZIP bundle of original captured Qavanin page images.
+  role: letter_scan_bundle
+  format: zip
+  bytes: 224852
+  sha256: 66fed37451fe70f0dcc9d97ec8ac8c7932be92e4b862cf75f7a75ed1654ccb36
+  pdf_pages: null
+  archive_path: null
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. ZIP created locally; original
+    file URLs and hashes are preserved inside manifest.yaml. Captured source ordinals are preserved; completeness relative
+    to the original document is not guaranteed. Only source pages 1 and 75 are present in this captured series; intermediate
+    ordinals 2–74 are explicitly listed as uncaptured in the internal manifest.
+  scan_page: null
+  approved_on: '1393-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '247109'
+  bundle_pages: 2
+  uncaptured_page_numbers: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74]
+  bundle_manifest: manifest.yaml
+- path: 9164655159055716057/original.html
+  document_id: ir-budget-1394-law
+  source_id: '9164655159055716057'
+  title: قانون بودجه سال 1394 كل كشور
+  document_type: budget_law
+  category: Annual law text
+  scope: National
+  edition: IRDARA Qavanin
+  language: fa
+  source_url: https://qavanin.ir/Law/TreeText/?IDS=9164655159055716057
+  source_page: https://qavanin.ir/Law/TreeText/?IDS=9164655159055716057
+  acquisition: Original Qavanin TreeText HTML captured through IRDARA; copied unmodified from the BudgetIR raw archive.
+  role: legal_text
+  format: html
+  bytes: 710364
+  sha256: 7daa855d1dac302a24f943c963ebcbb5836a6beeef32cc86cd66197b225a4135
+  pdf_pages: null
+  scan_page: null
+  approved_on: '1393-12-24'
+  authority: مجلس شوراي اسلامي
+  qavanin_document_id: '247109'
+  archive_path: qavanin/9164655159055716057/original.html
+  availability_evidence: Previously captured from Qavanin; current retrieval not reverified. Captured legal text may reflect
+    subsequent amendments, not necessarily the original enacted wording.
+  preferred: true
+  later_amendments_mentioned: true

@@ -1,0 +1,34 @@
+schema_version: 1
+fiscal_year: 1334
+kind: law
+source: majlis-law-collection
+files:
+- path: 1334-annual-law-scan-scan1334/document.pdf
+  document_id: ir-budget-1334-law
+  source_id: 1334-annual-law-scan-scan1334
+  title: Majlis_18_2.pdf, PDF pp. 64–82
+  document_type: budget_law
+  category: Annual law scan
+  scope: National
+  edition: New
+  language: fa
+  source_url: null
+  source_page: https://mashruteh.org/wiki/index.php/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87%3AMajlis_18_2.pdf
+  acquisition: Copied byte-for-byte from BudgetIR raw archive; PDF is a locally extracted page range when parent provenance
+    is recorded.
+  role: law_book_excerpt
+  format: pdf
+  bytes: 951542
+  sha256: ac888defd45076336533c61424f4aec86026fa362102e6bf3a060bf246244260
+  pdf_pages: 19
+  archive_path: mashruteh/1334-annual-law-scan-scan1334/document.pdf
+  availability_evidence: Full parent PDF now archived in Khazen; excerpt-to-parent page correspondence verified.
+  scan_page: null
+  parent_pdf_filename: Majlis_18_2.pdf
+  parent_pdf_url: https://mashruteh.org/wiki/images/2/27/Majlis_18_2.pdf
+  parent_pdf_sha256: 41ffccbddc1172cc3ec2b91d208051b2d4623ed715fedbffdc44c951e0457a84
+  parent_pdf_pages: 64-82
+  parent_page_verification: All specified physical PDF pages match the archived parent rendered at 36 dpi grayscale (same
+    dimensions and pixels); page ranges are 1-based inclusive.
+  retrieval_source: mashruteh
+  retrieval_url: https://mashruteh.info/wiki/images/2/27/Majlis_18_2.pdf
