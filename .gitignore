@@ -11,3 +11,6 @@ __pycache__/
 .cache/
 .DS_Store
 Thumbs.db
+/dist/
+/build/
+*.egg-info/

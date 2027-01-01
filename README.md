@@ -61,21 +61,39 @@ Use `main_volume_candidates` to find possible budget books. Check `enacted_annex
 
 The Git repository contains the source manifests, indexes, reports, documentation and tools. The complete distribution also includes the original files under `data/`. The planned [GitHub catalogue](https://github.com/OD4IR/budget-documents) and [Hugging Face dataset](https://huggingface.co/datasets/OD4IR/budget-documents) are unpublished. Remote downloads require an available dataset and access to it.
 
+See the [CLI and Python API guide](docs/USAGE.md) for installation, filters and examples. To explore the local catalogue, run these commands from a checkout.
+
+```sh
+uv run budget-documents summary
+uv run budget-documents search --year 1402 --annex 2 --limit 5
+uv run budget-documents coverage --years 1390-1404 --json
+```
+
+Use the same filters in Python after installing the package with `uv sync --locked`.
+
+```python
+from budget_documents import Catalogue
+
+catalogue = Catalogue(".")
+laws = catalogue.search(year=1403, kind="law", format="pdf")
+print(catalogue.summary(source="mporg"))
+```
+
 From a Git checkout with [uv](https://docs.astral.sh/uv/) installed, validate the catalogue and preview a selection locally.
 
 ```sh
-uv run --locked src/build_index.py --check
-uv run --locked src/download.py --year 1403 --dry-run
+uv run --locked budget-documents check
+uv run --locked budget-documents download --year 1403 --dry-run
 ```
 
 Once the dataset is available, choose any of the following commands. Omit filters to restore the complete snapshot. Filters combine by intersection.
 
 ```sh
-uv run src/download.py --year 1403
-uv run src/download.py --years 1390-1404 --kind law
-uv run src/download.py --source mporg --document-type bill_annex
-uv run src/download.py
-uv run src/build_index.py --check --full
+uv run budget-documents download --year 1403
+uv run budget-documents download --years 1390-1404 --kind law
+uv run budget-documents download --source mporg --document-type bill_annex
+uv run budget-documents download
+uv run budget-documents check --full
 ```
 
 Use `--repo OWNER/DATASET` or `HF_DATASET_ID` to override the planned destination. Use `--revision` to select a matching dataset tag or commit. The downloader pins a single revision, verifies hashes, skips valid files and stops on mismatches. The local manifests define which bytes are expected. The Hub cache may need additional space. See the [schema](docs/SCHEMA.md) for available filters and fields.

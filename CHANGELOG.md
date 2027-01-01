@@ -6,3 +6,4 @@
 - Include annual coverage, interim monthly evidence, quality flags and a rights register.
 - Separate Git metadata validation from complete archive verification.
 - Add selective downloads and a manual private publication workflow.
+- Provide the installable budget_documents Python API and budget-documents CLI, with JSON output, searchable metadata and offline previews.

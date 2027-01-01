@@ -18,7 +18,7 @@ wheels = [
 [[package]]
 name = "budget-documents"
 version = "0.1.0rc1"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "duckdb" },
     { name = "huggingface-hub" },

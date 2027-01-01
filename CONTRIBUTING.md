@@ -5,16 +5,18 @@
 | `data/` | Original assets, scan bundles and source manifests grouped by year |
 | `metadata/` | Generated coverage and issue reports, curated monthly review and rights register |
 | `docs/` | Source history, known issues and rights guidance |
-| `src/` | Catalogue builder and validator |
+| `src/` | [Python API and CLI](docs/USAGE.md), with compatibility launchers |
 | Repository root | Dataset card, contribution guide and both file indexes |
 
 Paths in the index start with `data/` and resolve from the publication root. Older audit snapshots used paths beginning with a year. Prefix those historical paths with `data/` and verify the file hash before joining records. Historical acquisition scripts in the parent archive assume the old layout.
 
+The package lives in `src/budget_documents/`. The CLI delegates to `Catalogue`. Keep CLI formatting and argument parsing in `cli.py`, manifest validation in `manifests.py`, column definitions in `schema.py`, coverage and issue calculations in `reports.py`, file output in `indexes.py` and network operations in `hub.py`. Update the release file list in `hub.py` when adding modules.
+
 Run these commands from the publication directory with uv installed.
 
 ```powershell
-uv run --locked src/build_index.py
-uv run --locked src/build_index.py --check
+uv run --locked budget-documents build
+uv run --locked budget-documents check
 uv run --locked python -m unittest discover -s tests
 ```
 
@@ -26,10 +28,10 @@ The builder reads missing scan numbers from verified bundle sequences and compar
 
 ## Release workflow
 
-1. Run `uv run src/build_index.py --check` and the offline unit tests on the Git checkout. Only `manifest.yaml` files under `data/` should enter Git. Keep all original files in the complete local copy and retain an independent backup.
-2. For a complete snapshot, run `uv run src/build_index.py --check --full` to check byte counts, SHA-256, ZIP members and page hashes. Review [rights](docs/RIGHTS.md) before distributing any material. A successful check confirms consistency only.
-3. Run `uv run src/publish.py` for a local preview. The script includes only declared assets, manifests and named release files. It excludes Git history, local configuration and caches.
-4. After approval, authenticate with `hf auth login`. For an existing private dataset with an initial commit, use `uv run src/publish.py --upload OWNER/DATASET`. This sends the entire selection in one commit and refuses remote-only files, except Git configuration files. It never creates repositories, deletes files or changes visibility.
+1. Run `uv run budget-documents check` and the offline unit tests on the Git checkout. Only `manifest.yaml` files under `data/` should enter Git. Keep all original files in the complete local copy and retain an independent backup.
+2. For a complete snapshot, run `uv run budget-documents check --full` to check byte counts, SHA-256, ZIP members and page hashes. Review [rights](docs/RIGHTS.md) before distributing any material. A successful check confirms consistency only.
+3. Run `uv run budget-documents publish` for a local preview. The script includes only declared assets, manifests and named release files. It excludes Git history, local configuration and caches.
+4. After approval, authenticate with `hf auth login`. For an existing private dataset with an initial commit, use `uv run budget-documents publish --upload OWNER/DATASET`. This sends the entire selection in one commit and refuses remote-only files, except Git configuration files. It never creates repositories, deletes files or changes visibility.
 5. Check the dataset viewer and restore sample files into a fresh checkout. Use matching version tags for both repositories when releasing. Update the card, changelog, project version and citation together.
 
 Archive acquisition and historical audit scripts belong to BudgetIR. The standalone project does not import them.
