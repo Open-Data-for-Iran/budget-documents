@@ -1,9 +1,10 @@
 """Command-line interface for budget_documents."""
+
 import argparse
-from importlib.metadata import PackageNotFoundError, version
 import json
-from pathlib import Path
 import sys
+from importlib.metadata import PackageNotFoundError, version
+from pathlib import Path
 from zipfile import BadZipFile
 
 import duckdb
@@ -12,7 +13,7 @@ import yaml
 from huggingface_hub.errors import HFValidationError
 
 from .catalogue import Catalogue, Filters
-from .schema import KINDS, FORMATS
+from .schema import FORMATS, KINDS
 
 
 def year_range(value):
@@ -41,12 +42,14 @@ def parser():
     common.add_argument("--root", type=Path, help="catalogue directory (default: current directory)")
     common.add_argument("--json", action="store_true", help="write machine-readable JSON")
     app = argparse.ArgumentParser(
-        prog="budget-documents", parents=[common],
+        prog="budget-documents",
+        parents=[common],
         description="Explore, validate and distribute Iranian budget documents.",
         epilog="Examples:\n  budget-documents search --year 1403 --kind law\n"
-               "  budget-documents coverage --years 1390-1404 --json\n"
-               "  budget-documents download --source mporg --dry-run",
-        formatter_class=argparse.RawDescriptionHelpFormatter)
+        "  budget-documents coverage --years 1390-1404 --json\n"
+        "  budget-documents download --source mporg --dry-run",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
     app.add_argument("--version", action="version", version=f"%(prog)s {release}")
     commands = app.add_subparsers(dest="command", required=True)
     for name, description in [
@@ -59,23 +62,31 @@ def parser():
         ("download", "Restore verified assets from a Hub revision."),
         ("publish", "Preview a release locally or update an existing private dataset."),
     ]:
-        cmd = commands.add_parser(name, allow_abbrev=False, parents=[common], help=description, description=description)
+        cmd = commands.add_parser(
+            name, allow_abbrev=False, parents=[common], help=description, description=description
+        )
         if name in {"build", "check"}:
             cmd.add_argument("--full", action="store_true", help="also verify original files and ZIP pages")
             if name == "build":
                 cmd.add_argument("--check", action="store_true", help=argparse.SUPPRESS)
             continue
         if name == "publish":
-            cmd.add_argument("--upload", metavar="OWNER/DATASET", help="explicitly upload to this private dataset")
+            cmd.add_argument(
+                "--upload", metavar="OWNER/DATASET", help="explicitly upload to this private dataset"
+            )
             continue
         years = cmd.add_mutually_exclusive_group()
         years.add_argument("--year", type=positive, help="Solar Hijri fiscal year")
-        years.add_argument("--years", type=year_range, metavar="FIRST-LAST", help="inclusive fiscal year range")
+        years.add_argument(
+            "--years", type=year_range, metavar="FIRST-LAST", help="inclusive fiscal year range"
+        )
         if name == "coverage":
             continue
         cmd.add_argument("--kind", choices=sorted(set(KINDS.values())))
         cmd.add_argument("--source", help="source key, e.g. qavanin or mporg")
-        cmd.add_argument("--document-type", choices=sorted(KINDS), metavar="TYPE", help="e.g. budget_law or bill_annex")
+        cmd.add_argument(
+            "--document-type", choices=sorted(KINDS), metavar="TYPE", help="e.g. budget_law or bill_annex"
+        )
         cmd.add_argument("--format", choices=sorted(FORMATS))
         cmd.add_argument("--annex", dest="annex_number", type=positive, help="annex number")
         cmd.add_argument("--record-id", help="exact source:identifier")
@@ -85,7 +96,9 @@ def parser():
         if name == "download":
             cmd.add_argument("--repo", help="dataset ID (default: HF_DATASET_ID or OD4IR/budget-documents)")
             cmd.add_argument("--revision", default="main", help="branch, tag or commit")
-            cmd.add_argument("--dry-run", action="store_true", help="inspect local files, never contact the Hub")
+            cmd.add_argument(
+                "--dry-run", action="store_true", help="inspect local files, never contact the Hub"
+            )
     return app
 
 
@@ -97,7 +110,9 @@ def run(args):
     if command == "build":
         return cat.build(full=args.full)
     if command == "publish":
-        return cat.publish(upload=args.upload)
+        if args.upload:
+            return cat.publish(upload=args.upload, progress=lambda msg: print(msg, file=sys.stderr))
+        return cat.publish(upload=None)
     filters = {k: v for k, v in vars(args).items() if k in Filters.__annotations__ and v is not None}
     if args.years:
         filters["year"] = args.years
@@ -108,7 +123,7 @@ def run(args):
     if command == "coverage":
         return cat.coverage(**filters)
     rows = cat.search(**filters) if command == "search" else cat.issues(**filters)
-    return rows[:args.limit]
+    return rows[: args.limit]
 
 
 def display(command, data):
@@ -129,8 +144,10 @@ def display(command, data):
         print("YEAR  FILES  PDFS  SCANS  LAW ANNEXES     COVERAGE")
         for r in data:
             annexes = r["enacted_annex_numbers"] or "-"
-            print(f"{r['fiscal_year']}  {r['assets']:5}  {r['pdfs']:4}  {r['scan_images']:5}  "
-                  f"{annexes:<14}  {r['coverage_status']}")
+            print(
+                f"{r['fiscal_year']}  {r['assets']:5}  {r['pdfs']:4}  {r['scan_images']:5}  "
+                f"{annexes:<14}  {r['coverage_status']}"
+            )
     elif command == "issues":
         for r in data:
             print(f"{r['issue']}  {r['publication_path']}\n  {r['detail']}")
@@ -152,7 +169,15 @@ def main(argv=None):
             print(json.dumps(result, ensure_ascii=False))
         else:
             display(args.command, result)
-    except (ValueError, OSError, BadZipFile, yaml.YAMLError, duckdb.Error, httpx.HTTPError, HFValidationError) as exc:
+    except (
+        ValueError,
+        OSError,
+        BadZipFile,
+        yaml.YAMLError,
+        duckdb.Error,
+        httpx.HTTPError,
+        HFValidationError,
+    ) as exc:
         print(f"budget-documents: {exc}", file=sys.stderr)
         return 1
     return 0

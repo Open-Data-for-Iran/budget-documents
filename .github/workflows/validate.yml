@@ -2,15 +2,38 @@ name: Validate catalogue
 on: [push, pull_request]
 permissions:
   contents: read
+env:
+  HF_HUB_OFFLINE: "1"
 jobs:
   catalogue:
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13", "3.14"]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@v6
-      - run: uv run --locked --python 3.12 budget-documents check
-      - run: uv run --locked --python 3.12 python -m unittest discover -s tests
-
-      - run: uv run --locked --python 3.12 budget-documents summary --json
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --locked --python ${{ matrix.python }}
+      - run: uv run --locked budget-documents check
+      - run: uv run --locked python -m unittest discover -s tests
+      - run: uv run --locked budget-documents summary --json
+      - name: Verify regenerated reports
+        run: |
+          uv run --locked budget-documents build
+          uv run --locked budget-documents check
+          git diff --exit-code -- index.csv metadata/coverage.csv metadata/issues.csv
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+      - run: uv run --locked --python 3.12 ruff check src tests
+      - run: uv run --locked --python 3.12 ruff format --check src tests
+      - run: uv build --wheel

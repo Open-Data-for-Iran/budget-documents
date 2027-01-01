@@ -1,6 +1,6 @@
 """File quality observations and annual coverage derived from catalogue rows."""
-from collections import Counter, defaultdict
 
+from collections import Counter, defaultdict
 
 # Final pages with invalid compressed streams in both MuPDF and Poppler.
 # Bind each observation to the original bytes, even if a file moves.
@@ -24,16 +24,28 @@ def annotate_issues(rows):
     for row in rows:
         flags = []
 
-        def report(code, pages, detail, related=None):
+        def report(code, pages, detail, related=None, *, row=row, flags=flags):
             flags.append(code)
-            issues.append(dict(fiscal_year=row["fiscal_year"], publication_path=row["publication_path"],
-                               sha256=row["sha256"], issue=code, pages=pages, detail=detail,
-                               related_path=related))
+            issues.append(
+                dict(
+                    fiscal_year=row["fiscal_year"],
+                    publication_path=row["publication_path"],
+                    sha256=row["sha256"],
+                    issue=code,
+                    pages=pages,
+                    detail=detail,
+                    related_path=related,
+                )
+            )
 
         if page := STREAM_ERRORS.get(row["sha256"]):
             if row["pdf_pages"] != page:
                 raise ValueError(f"Unexpected terminal page for {row['publication_path']}")
-            report("pdf_stream_error", page, "Final page renders blank in MuPDF and Poppler. Content loss unknown.")
+            report(
+                "pdf_stream_error",
+                page,
+                "Final page renders blank in MuPDF and Poppler. Content loss unknown.",
+            )
         if missing := row["uncaptured_pages"]:
             report("scan_gap", missing, "Source page numbers absent from the captured sequence.")
         pair = pairs.get((row["record_id"], (row["role"] or "").split("_")[0]), {})
@@ -41,9 +53,12 @@ def annotate_issues(rows):
             pdf, scans = pair["pdf"], pair["zip"]
             if pdf["pdf_pages"] != scans["bundle_pages"]:
                 other = scans if row is pdf else pdf
-                report("length_difference", None,
-                       f"PDF page count {pdf['pdf_pages']}, scan count {scans['bundle_pages']}. Check alignment.",
-                       other["publication_path"])
+                report(
+                    "length_difference",
+                    None,
+                    f"PDF page count {pdf['pdf_pages']}, scan count {scans['bundle_pages']}. Check alignment.",
+                    other["publication_path"],
+                )
         row["quality_flags"] = "; ".join(flags) or None
     return issues
 
@@ -73,13 +88,18 @@ def annual_coverage(rows):
         def values(items, field):
             return "; ".join(map(str, sorted({x[field] for x in items if x[field] is not None})))
 
-        def national(kind):
+        def national(kind, assets=assets):
             return [x for x in assets if x["document_type"] == kind and x["scope"] == "National"]
 
         laws = national("budget_law")
         sections = national("law_section")
-        main = [x for x in laws if x["format"] == "pdf" and x["role"] == "publication"
-                and x["source"] in {"mporg", "mporg-archive", "majlis-law-collection"}]
+        main = [
+            x
+            for x in laws
+            if x["format"] == "pdf"
+            and x["role"] == "publication"
+            and x["source"] in {"mporg", "mporg-archive", "majlis-law-collection"}
+        ]
         if any(x["format"] in {"pdf", "zip"} for x in laws):
             status = "annual_law_printed_representation"
         elif laws:
@@ -92,25 +112,46 @@ def annual_coverage(rows):
             status = "no_annual_law_identified"
 
         result = dict(
-            fiscal_year=year, coverage_status=status,
-            source_count=len({x["source"] for x in assets}), sources=values(assets, "source"),
-            assets=len(assets), pdfs=formats["pdf"], html=formats["html"], scan_bundles=formats["zip"],
+            fiscal_year=year,
+            coverage_status=status,
+            source_count=len({x["source"] for x in assets}),
+            sources=values(assets, "source"),
+            assets=len(assets),
+            pdfs=formats["pdf"],
+            html=formats["html"],
+            scan_bundles=formats["zip"],
             scan_images=sum(x["bundle_pages"] or 0 for x in assets),
-            pdf_pages=sum(x["pdf_pages"] or 0 for x in assets), bytes=sum(x["bytes"] for x in assets),
-            national_law_assets=len(laws), national_law_records=len({x["record_id"] for x in laws}),
+            pdf_pages=sum(x["pdf_pages"] or 0 for x in assets),
+            bytes=sum(x["bytes"] for x in assets),
+            national_law_assets=len(laws),
+            national_law_records=len({x["record_id"] for x in laws}),
             law_pdf_pages=sum(x["pdf_pages"] or 0 for x in laws),
-            national_law_sources=values(laws, "source"), law_sections=len(sections),
-            main_volume_status=("published_main_volume_candidate" if main else
-                                "law_sections_only" if sections else "no_separate_main_volume_identified"),
+            national_law_sources=values(laws, "source"),
+            law_sections=len(sections),
+            main_volume_status=(
+                "published_main_volume_candidate"
+                if main
+                else "law_sections_only"
+                if sections
+                else "no_separate_main_volume_identified"
+            ),
             main_volume_candidates=values(main, "publication_path"),
             combined_tables_annex_assets=types["tables_and_annexes"],
-            national_bill_assets=len(national("budget_bill")), proposed_budget_assets=types["proposed_budget"],
-            circular_assets=types["circular"], implementation_rules_assets=types["implementation_rules"],
+            national_bill_assets=len(national("budget_bill")),
+            proposed_budget_assets=types["proposed_budget"],
+            circular_assets=types["circular"],
+            implementation_rules_assets=types["implementation_rules"],
             interim_assets=types["interim_spending"],
-            interim_html_records=len({x["record_id"] for x in assets
-                                      if x["document_type"] == "interim_spending" and x["format"] == "html"}),
+            interim_html_records=len(
+                {
+                    x["record_id"]
+                    for x in assets
+                    if x["document_type"] == "interim_spending" and x["format"] == "html"
+                }
+            ),
             institutional_assets=sum(x["scope"] == "Institution" for x in assets),
-            flagged_assets=sum(bool(x["quality_flags"]) for x in assets), notes=YEAR_NOTES.get(year),
+            flagged_assets=sum(bool(x["quality_flags"]) for x in assets),
+            notes=YEAR_NOTES.get(year),
         )
         for prefix, kind in (("enacted", "annex"), ("bill", "bill_annex"), ("circular", "circular_annex")):
             annexes = [x for x in assets if x["document_type"] == kind]

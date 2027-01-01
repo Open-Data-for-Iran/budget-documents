@@ -8,16 +8,16 @@ The following final pages render blank in both MuPDF and Poppler with invalid co
 
 | Fiscal year | Enacted law volume | Physical PDF page |
 | --- | --- | ---: |
-| 1393 | [Annex 2](../data/1393/law/mporg/ea1e31c3-d9e3-4f13-93be-240a994f374b/original.pdf) | 180 |
-| 1394 | [Annex 4](../data/1394/law/mporg-archive/annex-04/GBUD1394-P4.pdf) | 694 |
-| 1397 | [Annex 4, part 1](../data/1397/law/mporg/45c68c63-ea3e-4120-b7a6-1dc368a42ac1/original.pdf) | 428 |
-| 1397 | [Annex 1](../data/1397/law/mporg/f77d7699-39e5-46b5-8acd-397ec7129154/original.pdf) | 322 |
+| 1393 | [Annex 2 manifest](../data/1393/law/mporg/manifest.yaml) | 180 |
+| 1394 | [Annex 4 manifest](../data/1394/law/mporg-archive/manifest.yaml) | 694 |
+| 1397 | [Annex 4, part 1 manifest](../data/1397/law/mporg/manifest.yaml) | 428 |
+| 1397 | [Annex 1 manifest](../data/1397/law/mporg/manifest.yaml) | 322 |
 
 The earlier rendering audit sampled pages. The later inventory check opened all 726 PDFs and confirmed the recorded page counts. Opening a PDF successfully does not establish that each page can be rendered.
 
 ## Missing images and differing lengths
 
-The [1394 Qavanin letter scans](../data/1394/law/qavanin/9164655159055716057/letter-scans.zip) contain only source pages 1 and 75. Pages **2–74** were never captured. The manifest lists all 73 missing ordinals. Preserve the original numbering. Gaps beyond the last observed page cannot be detected this way.
+The 1394 Qavanin letter scans ([manifest](../data/1394/law/qavanin/manifest.yaml)) contain only source pages 1 and 75. Pages **2–74** were never captured. The manifest lists all 73 missing ordinals. Preserve the original numbering. Gaps beyond the last observed page cannot be detected this way.
 
 Four Qavanin letter pairs have different lengths. A letter may contain just a transmittal or a selection of pages. Compare the content before matching scans to PDF pages. Each side of a pair has its own `length_difference` row with a link to the other path.
 

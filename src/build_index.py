@@ -1,6 +1,7 @@
 """Compatibility launcher for the original script interface."""
-from pathlib import Path
+
 import sys
+from pathlib import Path
 
 from budget_documents.cli import main
 

@@ -1,6 +1,6 @@
 ---
 name: Document correction or missing source
-about: Report a catalogue error, missing volume or rights concern
+about: Report a catalogue error or missing volume
 ---
 
 Fiscal year and document type

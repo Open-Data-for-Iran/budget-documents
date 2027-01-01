@@ -47,4 +47,4 @@ Current scopes are National, Institution, Interim and Proceedings. Roles include
 - [Coverage](../metadata/coverage.csv) groups files by fiscal year. Counts include editions. Lists of sources, candidate paths and annex numbers use semicolons.
 - [Interim months](../metadata/interim-month-coverage.csv) uses fiscal year and month number as a composite key.
 - [Issues](../metadata/issues.csv) can contain multiple observations for one path and hash. A related path identifies the counterpart in a length comparison.
-- [Rights](../metadata/rights.csv) has one reviewed entry per path and hash. See [evidence categories](RIGHTS.md).
+- [Rights](../metadata/rights.csv) has one entry per path and hash. The publication_status field accepts pending, approved or withheld. Approval requires a nonempty decision_basis. See [evidence categories](RIGHTS.md).

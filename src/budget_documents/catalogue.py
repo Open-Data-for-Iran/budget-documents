@@ -1,6 +1,7 @@
 """Public operations for a local budget-documents checkout."""
-from collections import Counter
+
 import os
+from collections import Counter
 from pathlib import Path
 from typing import TypedDict, Unpack
 
@@ -17,6 +18,7 @@ type Row = dict[str, str | int | bool | None]
 
 class Filters(TypedDict, total=False):
     """Exact filters except for an inclusive year range and substring query."""
+
     year: Year
     kind: str
     source: str
@@ -27,8 +29,7 @@ class Filters(TypedDict, total=False):
     query: str
 
 
-def select(rows: list[Row], *, year: Year | None = None, query: str | None = None,
-           **fields) -> list[Row]:
+def select(rows: list[Row], *, year: Year | None = None, query: str | None = None, **fields) -> list[Row]:
     """Apply the same filters to indexed rows and manifest-backed downloads."""
     unknown = fields.keys() - Filters.__annotations__.keys()
     if unknown:
@@ -36,8 +37,12 @@ def select(rows: list[Row], *, year: Year | None = None, query: str | None = Non
     bounds = None
     if year is not None:
         bounds = (year, year) if type(year) is int else year
-        if (not isinstance(bounds, tuple) or len(bounds) != 2
-                or not all(type(v) is int for v in bounds) or not 0 < bounds[0] <= bounds[1]):
+        if (
+            not isinstance(bounds, tuple)
+            or len(bounds) != 2
+            or not all(type(v) is int for v in bounds)
+            or not 0 < bounds[0] <= bounds[1]
+        ):
             raise ValueError("Use a positive year or an inclusive (first, last) tuple")
     matches = []
     for row in rows:
@@ -45,8 +50,10 @@ def select(rows: list[Row], *, year: Year | None = None, query: str | None = Non
             continue
         if any(row[key] != value for key, value in fields.items()):
             continue
-        if query and not any(query.casefold() in row[key].casefold()
-                             for key in ("title", "record_id", "document_id", "publication_path")):
+        if query and not any(
+            query.casefold() in row[key].casefold()
+            for key in ("title", "record_id", "document_id", "publication_path")
+        ):
             continue
         matches.append(row)
     return matches
@@ -54,14 +61,19 @@ def select(rows: list[Row], *, year: Year | None = None, query: str | None = Non
 
 def _summary(rows):
     years = sorted({r["fiscal_year"] for r in rows})
-    return dict(assets=len(rows), records=len({r["record_id"] for r in rows}),
-                documents=len({r["document_id"] for r in rows}),
-                unique_files=len({r["sha256"] for r in rows}),
-                bytes=sum(r["bytes"] for r in rows),
-                years=len(years), first_year=min(years, default=None), last_year=max(years, default=None),
-                pdf_pages=sum(r["pdf_pages"] or 0 for r in rows),
-                scan_images=sum(r["bundle_pages"] or 0 for r in rows),
-                formats=dict(Counter(r["format"] for r in rows)))
+    return dict(
+        assets=len(rows),
+        records=len({r["record_id"] for r in rows}),
+        documents=len({r["document_id"] for r in rows}),
+        unique_files=len({r["sha256"] for r in rows}),
+        bytes=sum(r["bytes"] for r in rows),
+        years=len(years),
+        first_year=min(years, default=None),
+        last_year=max(years, default=None),
+        pdf_pages=sum(r["pdf_pages"] or 0 for r in rows),
+        scan_images=sum(r["bundle_pages"] or 0 for r in rows),
+        formats=dict(Counter(r["format"] for r in rows)),
+    )
 
 
 class Catalogue:
@@ -79,7 +91,7 @@ class Catalogue:
             result = db.execute("SELECT * FROM read_parquet(?) ORDER BY publication_path", [str(index)])
             if tuple(c[0] for c in result.description) != FIELDS:
                 raise ValueError("Unexpected index schema. Rebuild the catalogue.")
-            rows = [dict(zip(FIELDS, row)) for row in result.fetchall()]
+            rows = [dict(zip(FIELDS, row, strict=True)) for row in result.fetchall()]
         return select(rows, **filters)
 
     def summary(self, **filters: Unpack[Filters]) -> dict:
@@ -109,26 +121,55 @@ class Catalogue:
         """Check metadata and generated outputs. Full mode also requires every asset."""
         return self._process(full=full, check=True)
 
-    def download(self, *, repo: str | None = None, revision: str = "main",
-                 dry_run: bool = False, **filters: Unpack[Filters]) -> dict:
+    def download(
+        self,
+        *,
+        repo: str | None = None,
+        revision: str = "main",
+        dry_run: bool = False,
+        **filters: Unpack[Filters],
+    ) -> dict:
         """Verify selected files and fetch missing ones unless dry_run is set."""
         from .hub import restore
 
-        rows = select(collect(self.root), **filters)
+        all_rows = collect(self.root)
+        rows = select(all_rows, **filters)
         if not rows:
             raise ValueError("No matching records")
         repo = repo or os.getenv("HF_DATASET_ID", "OD4IR/budget-documents")
-        return restore(rows, repo, revision, root=self.root, dry_run=dry_run)
+        unavailable = 0
+        if (self.root / "metadata/rights.csv").exists() or not dry_run:
+            from .indexes import publication_decisions
 
-    def publish(self, *, upload: str | None = None) -> dict:
+            decisions = publication_decisions(self.root, all_rows)
+            available = [
+                row
+                for row in rows
+                if decisions[row["publication_path"]] == "approved"
+                or (self.root / row["publication_path"]).exists()
+            ]
+            unavailable = len(rows) - len(available)
+            if not dry_run:
+                if not available:
+                    raise ValueError("No approved files available for download. See metadata/rights.csv.")
+                rows = available
+        report = restore(rows, repo, revision, root=self.root, dry_run=dry_run)
+        return dict(report, unavailable=unavailable)
+
+    def publish(self, *, upload: str | None = None, progress=None) -> dict:
         """Preview locally. Only an explicit private dataset ID enables an upload."""
-        from .hub import release_files, upload as send
+        from .hub import release_files
+        from .publication import upload as send
 
         rows = collect(self.root, full=True)
         write_indexes(self.root, rows, check=True)
-        paths = release_files(rows, self.root)
-        report = dict(files=len(paths), bytes=sum((self.root / name).stat().st_size for name in paths),
-                      preview=not upload)
+        paths, decisions = release_files(rows, self.root)
+        report = dict(
+            files=len(paths),
+            bytes=sum((self.root / name).stat().st_size for name in paths),
+            preview=not upload,
+            assets=dict(Counter(decisions.values())),
+        )
         if upload:
-            report["commit"] = str(send(upload, paths, self.root))
+            report.update(send(upload, paths, self.root, progress=progress))
         return report

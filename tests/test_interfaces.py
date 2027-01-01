@@ -1,8 +1,8 @@
 import io
 import json
+import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
-import unittest
 from unittest.mock import patch
 
 from budget_documents import Catalogue
@@ -25,12 +25,23 @@ class InterfaceTests(unittest.TestCase):
     def test_index_queries_and_json(self):
         rows = self.catalogue.search(year=1402, query="بودجه", format="pdf", annex_number=2)
         self.assertTrue(rows)
-        payload = self.invoke("search", "--year", "1402", "--annex", "2", "-q", "بودجه",
-                              "--format", "pdf", "--json", "--limit", "1")
+        payload = self.invoke(
+            "search",
+            "--year",
+            "1402",
+            "--annex",
+            "2",
+            "-q",
+            "بودجه",
+            "--format",
+            "pdf",
+            "--json",
+            "--limit",
+            "1",
+        )
         self.assertIn("بودجه", payload)
         self.assertEqual(json.loads(payload), rows[:1])
-        self.assertEqual(self.catalogue.summary(year=1402)["assets"],
-                         len(self.catalogue.search(year=1402)))
+        self.assertEqual(self.catalogue.summary(year=1402)["assets"], len(self.catalogue.search(year=1402)))
         self.assertEqual(json.loads(self.invoke("--json", "summary")), self.catalogue.summary())
 
     def test_coverage(self):
@@ -42,7 +53,9 @@ class InterfaceTests(unittest.TestCase):
     def test_issues_include_counterparts(self):
         rows = self.catalogue.issues(year=1399, format="pdf")
         self.assertTrue(any(r["related_path"].endswith(".zip") for r in rows if r["related_path"]))
-        self.assertEqual(json.loads(self.invoke("issues", "--year", "1399", "--format", "pdf", "--json")), rows)
+        self.assertEqual(
+            json.loads(self.invoke("issues", "--year", "1399", "--format", "pdf", "--json")), rows
+        )
 
     def test_invalid_or_empty_filters(self):
         with self.assertRaises(ValueError):
@@ -70,8 +83,8 @@ class InterfaceTests(unittest.TestCase):
 
     @patch("budget_documents.hub.HfApi")
     def test_download_preview_without_documents(self, api):
-        from tempfile import TemporaryDirectory
         from shutil import copyfile
+        from tempfile import TemporaryDirectory
 
         with TemporaryDirectory() as folder:
             source = ROOT / "data/1394/law/qavanin/manifest.yaml"

@@ -21,15 +21,15 @@ configs:
 
 # BudgetIR · اسناد بودجه ایران
 
-**1303–1406 Solar Hijri · 104 fiscal years · 1,332 files · 4.39 GB**
+**1303–1406 Solar Hijri · 104 fiscal years · 1,332 catalogued files · 4.39 GB in the source archive**
 
 BudgetIR collects Persian-language budget laws, bills, annexes, preparation circulars, implementation rules and supporting material from Iran. Use the catalogue to locate a particular edition, compare published tables across years or select page images for Persian OCR research.
 
-**Release candidate v0.1 · Inventory reviewed 2027-01-01.** See the [rights and attribution guide](docs/RIGHTS.md) and [file-level evidence register](metadata/rights.csv) before reuse. No collection-wide license has been established.
+**v0.1.0 · Inventory reviewed 2027-01-01.** See the [rights and attribution guide](docs/RIGHTS.md) and [file-level evidence register](metadata/rights.csv) before reuse. The catalogue describes the full archive. Original files require separate distribution approval. The initial v0.1.0 selection contains metadata and tools only.
 
 ## دربارهٔ مجموعه
 
-این مجموعه شامل قوانین و لوایح بودجهٔ ایران، پیوست‌ها، بخشنامه‌های تهیه و تنظیم بودجه، ضوابط اجرایی و اسناد پشتیبان از سال ۱۳۰۳ تا ۱۴۰۶ هجری شمسی است. برای هر سال دست‌کم یک سند در دسترس است. در برخی سال‌ها فقط مجوزهای موقت پرداخت شناسایی شده‌اند و ممکن است جداول یا پیوست‌های بودجه در مجموعه موجود نباشند.
+این مجموعه شامل قوانین و لوایح بودجهٔ ایران، پیوست‌ها، بخشنامه‌های تهیه و تنظیم بودجه، ضوابط اجرایی و اسناد پشتیبان از سال ۱۳۰۳ تا ۱۴۰۶ هجری شمسی است. برای هر سال دست‌کم یک سند در فهرست ثبت شده است. انتشار اصل اسناد به بررسی جداگانهٔ مجوز بازنشر نیاز دارد. در برخی سال‌ها فقط مجوزهای موقت پرداخت شناسایی شده‌اند و ممکن است جداول یا پیوست‌های بودجه در مجموعه موجود نباشند.
 
 برای جست‌وجوی اسناد از [فهرست پرونده‌ها](index.csv) و برای بررسی وضعیت هر سال از [جدول پوشش سالانه](metadata/coverage.csv) استفاده کنید. شمارهٔ پیوست در ستون `annex_number` و شمارهٔ بخش در ستون `part_number` آمده است. پیش از استخراج داده یا آموزش مدل، [مشکلات شناخته‌شده](docs/KNOWN_ISSUES.md) و وضعیت حقوق بازنشر را بررسی کنید.
 
@@ -59,7 +59,7 @@ Use `main_volume_candidates` to find possible budget books. Check `enacted_annex
 
 ## Work with the catalogue
 
-The Git repository contains the source manifests, indexes, reports, documentation and tools. The complete distribution also includes the original files under `data/`. The planned [GitHub catalogue](https://github.com/OD4IR/budget-documents) and [Hugging Face dataset](https://huggingface.co/datasets/OD4IR/budget-documents) are unpublished. Remote downloads require an available dataset and access to it.
+The Git repository contains the source manifests, indexes, reports, documentation and tools. The intended project locations are the [GitHub catalogue](https://github.com/OD4IR/budget-documents) and [Hugging Face dataset](https://huggingface.co/datasets/OD4IR/budget-documents). The Hub distribution includes only approved original files. The catalogue works offline.
 
 See the [CLI and Python API guide](docs/USAGE.md) for installation, filters and examples. To explore the local catalogue, run these commands from a checkout.
 
@@ -86,50 +86,33 @@ uv run --locked budget-documents check
 uv run --locked budget-documents download --year 1403 --dry-run
 ```
 
-Once the dataset is available, choose any of the following commands. Omit filters to restore the complete snapshot. Filters combine by intersection.
+Once approved files are hosted, use the commands below to restore those files. Filters combine by intersection. The downloader skips unavailable files in mixed selections and reports an error if none can be restored or verified.
 
 ```sh
 uv run budget-documents download --year 1403
 uv run budget-documents download --years 1390-1404 --kind law
 uv run budget-documents download --source mporg --document-type bill_annex
 uv run budget-documents download
-uv run budget-documents check --full
 ```
 
 Use `--repo OWNER/DATASET` or `HF_DATASET_ID` to override the planned destination. Use `--revision` to select a matching dataset tag or commit. The downloader pins a single revision, verifies hashes, skips valid files and stops on mismatches. The local manifests define which bytes are expected. The Hub cache may need additional space. See the [schema](docs/SCHEMA.md) for available filters and fields.
 
-## Download one document
+## Check availability
 
-The Hub viewer is configured to read [index.parquet](index.parquet) as one split named `documents`. Each row points to one downloadable file. [index.csv](index.csv) has the same columns. Load identifiers as strings to preserve long numeric IDs.
-
-With Python 3.12+, install `huggingface_hub` and `duckdb`. Set `HF_DATASET_ID` to the dataset repository name including its owner. The example downloads the catalogue and one 1402 tables and annexes volume at the same revision.
+The Hub viewer reads [index.parquet](index.parquet) as one split named `documents`. [index.csv](index.csv) has the same columns. Load identifiers as strings to preserve long numeric IDs. Match each row to [the register](metadata/rights.csv) by both path and checksum. An indexed path may exist only in the curator’s archive.
 
 ```python
-import hashlib
-import os
-from pathlib import Path
-
 import duckdb
-from huggingface_hub import HfApi, hf_hub_download
 
-repo = os.environ["HF_DATASET_ID"]
-revision = HfApi().dataset_info(repo).sha
-
-def fetch(name):
-    return Path(hf_hub_download(repo, name, repo_type="dataset", revision=revision))
-
-index = fetch("index.parquet")
-path, expected = duckdb.execute("""
-    SELECT publication_path, sha256 FROM read_parquet(?)
-    WHERE fiscal_year = 1402 AND document_type = 'tables_and_annexes'
-      AND source = 'mporg' AND format = 'pdf'
-    ORDER BY publication_path LIMIT 1
-""", [str(index)]).fetchone()
-pdf = fetch(path)
-with pdf.open("rb") as stream:
-    if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
-        raise ValueError("File checksum mismatch")
-print(pdf)
+approved = duckdb.sql("""
+    SELECT i.fiscal_year, i.title, i.publication_path
+    FROM 'index.parquet' AS i
+    JOIN read_csv('metadata/rights.csv', all_varchar = true) AS r
+      USING (publication_path, sha256)
+    WHERE r.publication_status = 'approved'
+    ORDER BY i.publication_path
+""").fetchall()
+print(len(approved))
 ```
 
 ## Reading the catalogue
@@ -155,6 +138,17 @@ The collection draws on Qavanin (765 files), MPORG website (231), Majlis law col
 
 Treat archived HTML as untrusted input and extract text without executing scripts. Check legal text against a specific printed edition before using it as OCR ground truth. Deduplicate by hash and keep related document groups and overlapping excerpts together when creating evaluation splits.
 
-**Rights and attribution.** The catalogue records provenance. It grants no blanket permission to redistribute source documents. Review terms for each original work, reproduction and host before reuse. Metadata licensing remains undecided. Cite BudgetIR with the repository revision, then identify each original publication by title, fiscal year, source, record ID and file hash.
+### Licensing
+
+| Material | Terms |
+| --- | --- |
+| Software, tests and automation | [MIT](LICENSE) |
+| Original catalogue metadata, indexes, manifests and reports | [CC0 1.0](LICENSES/CC0-1.0.txt) |
+| Original documentation, including this card | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| Third-party documents, extracts, scans and quoted material | [Source-specific rights](docs/RIGHTS.md) |
+
+برای کد از مجوز MIT، برای فراداده‌های تولیدشده در پروژه از CC0 و برای مستندات از CC BY 4.0 استفاده شده است. این مجوزها شامل اصل اسناد گردآوری‌شده نمی‌شوند.
+
+For documentation credit OD4IR contributors, *BudgetIR — Iranian Budget Documents*, v0.1.0, link to the source and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and describe changes. We welcome citations of the metadata. Identify original publications separately by title, fiscal year, source, record ID and file hash.
 
 See [maintenance instructions](CONTRIBUTING.md) to reproduce the indexes and coverage report.

@@ -1,6 +1,6 @@
 # Rights and attribution · حقوق بازنشر و ذکر منبع
 
-[حقوق و منبع هر پرونده](../metadata/rights.csv) را با مسیر و هش پرونده تطبیق دهید. مجوز متن مشروطه را نمی‌توان به همهٔ تصاویر، اسکن‌ها و نسخه‌های چاپی تعمیم داد. وضعیت حقوق بازنشر کل مجموعه هنوز مشخص نشده است.
+[حقوق و منبع هر پرونده](../metadata/rights.csv) را با مسیر و هش پرونده تطبیق دهید. مجوز متن مشروطه را نمی‌توان به همهٔ تصاویر، اسکن‌ها و نسخه‌های چاپی تعمیم داد. وضعیت بازنشر هر سند در ستون publication_status ثبت شده است.
 
 The [evidence register](../metadata/rights.csv) is a reviewed snapshot. Join it to [index.csv](../index.csv) on both `publication_path` and `sha256`. A URL can point to evidence or a place to investigate. A notice on a parent publication is evidence about that edition. It does not settle rights in every component or jurisdiction. Recheck the register after changing files.
 
@@ -19,9 +19,19 @@ Credit **Mashruteh contributors** with the page title and original URL in the in
 
 ## Government sources
 
-- `page_rights_reserved` flags 257 archived Qavanin HTML pages. Each contains a footer reserving rights to the presidential legal affairs office's legislation department. Inspect [one captured page](../data/1403/law/qavanin/1672510491539672950/original.html) as plain text. Evaluate the underlying law separately from site markup, annotations and compilation.
+- `page_rights_reserved` flags 257 archived Qavanin HTML pages. Each contains a footer reserving rights to the presidential legal affairs office's legislation department. Inspect [a captured page manifest](../data/1403/law/qavanin/manifest.yaml) for source details. Evaluate the underlying law separately from site markup, annotations and compilation.
 - `unverified` covers 508 Qavanin PDFs and scan bundles, 338 MPORG website and archive files and 83 Majlis HTML extracts. No blanket redistribution grant was verified. For ZIPs, review the original page sources in the internal manifest. For mirrors, check the underlying publication and the retrieved edition.
 
 [WIPO Lex's English text of Iran's copyright law](https://www.wipo.int/wipolex/en/text/495363) distinguishes customary quotation with attribution in Article 7 from the 30-year economic-rights term in Article 16 for certain works, including those belonging to legal persons. Verify the applicable law, ownership and publication or public presentation date of the specific edition before relying on expiry. A fiscal year alone cannot establish that date. Public access and citation alone do not establish authorization to distribute entire files.
 
-The dataset card retains an unknown overall license. This review does not assign a license to BudgetIR metadata or grant rights in third-party files.
+## Project licenses and distribution decisions
+
+The [MIT license](../LICENSE) covers software, including tests and automation. OD4IR contributors dedicate original catalogue metadata, YAML entries, indexes and generated metadata reports under [CC0 1.0](../LICENSES/CC0-1.0.txt). Original prose in the dataset card, contribution guide, changelog and guides is licensed under [CC BY 4.0](../LICENSES/CC-BY-4.0.txt). Attribute the OD4IR contributors, title and source, link the license and indicate modifications. These terms cover only the project's own contributions. Third-party source material retains its own terms. The overall dataset card uses `license: unknown` because rights vary by source.
+
+Each path and SHA-256 pair has a separate `publication_status`. The evidence categories above are observations. They do not constitute approval.
+
+- `pending` means review is outstanding. Only catalogue information is released.
+- `withheld` means the original is excluded by decision.
+- `approved` allows the uploader to include the original. Record supporting evidence in `decision_basis`, including the applicable terms and attribution, before approving.
+
+A replacement file requires fresh review. Keep the register free of private correspondence. Removing a previously approved file from a later selection does not remove it from old releases. The uploader stops if it finds remote-only files.

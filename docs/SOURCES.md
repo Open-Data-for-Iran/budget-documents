@@ -76,7 +76,7 @@ Relationships and duplicates: several added files are byte-identical to files re
 
 Access note (2026-12-31): the live MPORG site was unreachable for part of the day and then returned; every download was verified as an `application/pdf` response and hashed. Wayback CDX was reachable with browser user-agent requests. The historical library files are kept under `mporg-archive` in the publication, distinct from `mporg`. The library portal is known but the historical individual download URLs have not been verified. Do not publish until redistribution rights have been reviewed.
 
-No remote publication has been performed. Metadata schema is provisional.
+The [schema](SCHEMA.md) describes the v0.1.0 catalogue. See [distribution decisions](RIGHTS.md) for release eligibility.
 
 ### Qavanin direct national-budget expansion (2027-01-01)
 
