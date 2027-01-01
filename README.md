@@ -25,11 +25,11 @@ configs:
 
 BudgetIR collects Persian-language budget laws, bills, annexes, preparation circulars, implementation rules and supporting material from Iran. Use the catalogue to locate a particular edition, compare published tables across years or select page images for Persian OCR research.
 
-**v0.1.0 · Inventory reviewed 2027-01-01.** See the [rights and attribution guide](docs/RIGHTS.md) and [file-level evidence register](metadata/rights.csv) before reuse. The catalogue describes the full archive. Original files require separate distribution approval. The initial v0.1.0 selection contains metadata and tools only.
+**v0.1.0 · Inventory reviewed 2027-01-01.** See the [rights and attribution guide](docs/RIGHTS.md) and [file-level evidence register](metadata/rights.csv) before reuse. The v0.1.0 Hugging Face selection includes all 1,332 original files. Source-specific rights and attribution requirements still apply.
 
 ## دربارهٔ مجموعه
 
-این مجموعه شامل قوانین و لوایح بودجهٔ ایران، پیوست‌ها، بخشنامه‌های تهیه و تنظیم بودجه، ضوابط اجرایی و اسناد پشتیبان از سال ۱۳۰۳ تا ۱۴۰۶ هجری شمسی است. برای هر سال دست‌کم یک سند در فهرست ثبت شده است. انتشار اصل اسناد به بررسی جداگانهٔ مجوز بازنشر نیاز دارد. در برخی سال‌ها فقط مجوزهای موقت پرداخت شناسایی شده‌اند و ممکن است جداول یا پیوست‌های بودجه در مجموعه موجود نباشند.
+این مجموعه شامل قوانین و لوایح بودجهٔ ایران، پیوست‌ها، بخشنامه‌های تهیه و تنظیم بودجه، ضوابط اجرایی و اسناد پشتیبان از سال ۱۳۰۳ تا ۱۴۰۶ هجری شمسی است. برای هر سال دست‌کم یک سند در فهرست ثبت شده است. هر ۱٬۳۳۲ پرونده برای انتشار در نسخهٔ ۰٫۱٫۰ در هاگینگ‌فیس انتخاب شده‌اند. شرایط بازنشر و ذکر منبع هر پرونده همچنان به منبع آن بستگی دارد. در برخی سال‌ها فقط مجوزهای موقت پرداخت شناسایی شده‌اند و ممکن است جداول یا پیوست‌های بودجه در مجموعه موجود نباشند.
 
 برای جست‌وجوی اسناد از [فهرست پرونده‌ها](index.csv) و برای بررسی وضعیت هر سال از [جدول پوشش سالانه](metadata/coverage.csv) استفاده کنید. شمارهٔ پیوست در ستون `annex_number` و شمارهٔ بخش در ستون `part_number` آمده است. پیش از استخراج داده یا آموزش مدل، [مشکلات شناخته‌شده](docs/KNOWN_ISSUES.md) و وضعیت حقوق بازنشر را بررسی کنید.
 

@@ -28,6 +28,8 @@ Credit **Mashruteh contributors** with the page title and original URL in the in
 
 The [MIT license](../LICENSE) covers software, including tests and automation. OD4IR contributors dedicate original catalogue metadata, YAML entries, indexes and generated metadata reports under [CC0 1.0](../LICENSES/CC0-1.0.txt). Original prose in the dataset card, contribution guide, changelog and guides is licensed under [CC BY 4.0](../LICENSES/CC-BY-4.0.txt). Attribute the OD4IR contributors, title and source, link the license and indicate modifications. These terms cover only the project's own contributions. Third-party source material retains its own terms. The overall dataset card uses `license: unknown` because rights vary by source.
 
+The project maintainer approved all 1,332 catalogued files for inclusion in the v0.1.0 Hugging Face distribution. This decision does not establish permission from third-party rights holders or change the evidence recorded above.
+
 Each path and SHA-256 pair has a separate `publication_status`. The evidence categories above are observations. They do not constitute approval.
 
 - `pending` means review is outstanding. Only catalogue information is released.
